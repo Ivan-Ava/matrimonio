@@ -6,7 +6,7 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:matrimonio-ivan-jessica-20270626@invito
 SEQUENCE:0
-DTSTAMP:20261201T204350Z
+DTSTAMP:20261202T111046Z
 DTSTART:20270626T090000Z
 DTEND:20270626T210000Z
 SUMMARY:Matrimonio di Ivan & Jessica
@@ -20,7 +20,9 @@ DESCRIPTION:Rito civile alle 11 al Parco Pandora\, Via Nuova 29\, Segromign
  o in Monte (Capannori).\nA seguire pranzo e festa al Bardotto\, Via delle 
  Pinete\, Nozzano (Lucca).\nSe piove\, il rito si terrà nella sala del Pal
  azzo comunale di Capannori\, Piazza Aldo Moro 1.\nConferme entro il 31 mag
- gio: Ivan 328 966 7303\, Jessica 348 324 1927.
+ gio: Ivan 328 966 7303\, Jessica 348 324 1927.\nInvito: https://ivan-ava.g
+ ithub.io/matrimonio/
+URL:https://ivan-ava.github.io/matrimonio/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
