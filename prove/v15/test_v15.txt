@@ -1,0 +1,374 @@
+OK      struttura HTML, id unici, script valido (HTMLParser + node --check)
+OK      nessun alert/confirm/prompt/window.open
+OK      nessun attributo style in linea
+OK      nessuna risorsa esterna da caricare (font, immagini, script)
+OK      peso del file sotto 600 KB
+OK      lingua italiana dichiarata
+OK      un solo titolo principale h1
+OK      numeri di telefono cliccabili corretti
+OK      nessun IBAN nella pagina
+OK      pagina esclusa dai motori di ricerca
+OK      collegamento Google Maps con place_id per parco
+OK      collegamento Google Maps con place_id per comune
+OK      collegamento Google Maps con place_id per bardotto
+OK      anteprima del link: og:image e og:url con l'indirizzo del sito
+OK      calendario: il file .ics contiene il link all'invito
+OK      320px: la busta compare alla prima apertura
+OK      320px: busta senza scorrimento orizzontale
+OK      320px: pagina senza scorrimento orizzontale
+OK      320px: nessun elemento esce dai cartoncini
+OK      320px: nessun testo tagliato in tasti e titoli
+OK      320px: caratteri incorporati caricati
+OK      320px: nessuna richiesta verso internet
+OK      320px: console senza errori
+OK      360px: la busta compare alla prima apertura
+OK      360px: busta senza scorrimento orizzontale
+OK      360px: pagina senza scorrimento orizzontale
+OK      360px: nessun elemento esce dai cartoncini
+OK      360px: nessun testo tagliato in tasti e titoli
+OK      360px: caratteri incorporati caricati
+OK      360px: nessuna richiesta verso internet
+OK      360px: console senza errori
+OK      375px: la busta compare alla prima apertura
+OK      375px: busta senza scorrimento orizzontale
+OK      375px: pagina senza scorrimento orizzontale
+OK      375px: nessun elemento esce dai cartoncini
+OK      375px: nessun testo tagliato in tasti e titoli
+OK      375px: caratteri incorporati caricati
+OK      375px: nessuna richiesta verso internet
+OK      375px: console senza errori
+OK      390px: la busta compare alla prima apertura
+OK      390px: busta senza scorrimento orizzontale
+OK      390px: pagina senza scorrimento orizzontale
+OK      390px: nessun elemento esce dai cartoncini
+OK      390px: nessun testo tagliato in tasti e titoli
+OK      390px: caratteri incorporati caricati
+OK      390px: nessuna richiesta verso internet
+OK      390px: console senza errori
+OK      414px: la busta compare alla prima apertura
+OK      414px: busta senza scorrimento orizzontale
+OK      414px: pagina senza scorrimento orizzontale
+OK      414px: nessun elemento esce dai cartoncini
+OK      414px: nessun testo tagliato in tasti e titoli
+OK      414px: caratteri incorporati caricati
+OK      414px: nessuna richiesta verso internet
+OK      414px: console senza errori
+OK      430px: la busta compare alla prima apertura
+OK      430px: busta senza scorrimento orizzontale
+OK      430px: pagina senza scorrimento orizzontale
+OK      430px: nessun elemento esce dai cartoncini
+OK      430px: nessun testo tagliato in tasti e titoli
+OK      430px: caratteri incorporati caricati
+OK      430px: nessuna richiesta verso internet
+OK      430px: console senza errori
+OK      768px: la busta compare alla prima apertura
+OK      768px: busta senza scorrimento orizzontale
+OK      768px: pagina senza scorrimento orizzontale
+OK      768px: nessun elemento esce dai cartoncini
+OK      768px: nessun testo tagliato in tasti e titoli
+OK      768px: caratteri incorporati caricati
+OK      768px: nessuna richiesta verso internet
+OK      768px: console senza errori
+OK      1024px: la busta compare alla prima apertura
+OK      1024px: busta senza scorrimento orizzontale
+OK      1024px: pagina senza scorrimento orizzontale
+OK      1024px: nessun elemento esce dai cartoncini
+OK      1024px: nessun testo tagliato in tasti e titoli
+OK      1024px: caratteri incorporati caricati
+OK      1024px: nessuna richiesta verso internet
+OK      1024px: console senza errori
+OK      1440px: la busta compare alla prima apertura
+OK      1440px: busta senza scorrimento orizzontale
+OK      1440px: pagina senza scorrimento orizzontale
+OK      1440px: nessun elemento esce dai cartoncini
+OK      1440px: nessun testo tagliato in tasti e titoli
+OK      1440px: caratteri incorporati caricati
+OK      1440px: nessuna richiesta verso internet
+OK      1440px: console senza errori
+OK      busta: contenuto bloccato e pagina ferma finche' e' chiusa
+OK      busta: il fuoco della tastiera e' sulla busta, senza anello visibile
+OK      busta: barra del browser bordeaux
+OK      busta: testo per il telefono
+OK      busta: Tab porta al sigillo
+OK      busta: Invio la apre e l'invito appare
+OK      busta: dopo l'apertura il fuoco va sui nomi
+OK      busta: barra del browser color avorio dopo l'apertura
+OK      busta: ricorda l'apertura e riparte dall'alto
+OK      busta: alla seconda visita non ricompare
+OK      busta: alla seconda visita l'invito appare comunque
+OK      busta: «Rivedi la busta» la mostra di nuovo
+OK      busta: Esc la apre
+OK      busta: anche il tasto «Tocca il sigillo» la apre
+OK      busta: console senza errori
+OK      busta: testo per il computer con il mouse
+OK      movimento ridotto: la busta si apre subito, senza animazione
+OK      movimento ridotto: invito subito visibile, nessun luccichio
+OK      tema scuro: la busta resta bordeaux
+OK      tema scuro: fondo bordeaux scurissimo, cartoncini bianchi, testi chiari
+OK      tema scuro: barra del browser scura
+OK      tema: data-theme=light vince sul sistema scuro
+OK      tema chiaro: fondo avorio
+OK      tema: data-theme=dark vince sul sistema chiaro
+OK      link personale #cari-mario-e-lucia: «Cari Mario e Lucia,» plurale
+OK      link personale #caro-marco: «Caro Marco,» singolare
+OK      link personale #cara-zia-anna: «Cara zia Anna,» singolare
+OK      link personale #cara-famiglia-rossi: «Cara famiglia Rossi,» plurale
+OK      link personale #famiglia-rossi: «Famiglia Rossi,» plurale
+OK      link personale #care-anna-e-giulia-de-santis: «Care Anna e Giulia de Santis,» plurale
+OK      link personale #marco: «Marco,» singolare
+OK      link personale #mario-e-lucia: «Mario e Lucia,» plurale
+OK      link personale #x-43617261207a6961204e69636f: «Cara zia Nicolò,» singolare
+OK      link personale #x-43617269204e69636f6cc3b220: «Cari Nicolò e Zoë,» plurale
+OK      link personale #Care-Anna-e-Giulia-De-Santis: «Care Anna e Giulia De Santis,» plurale
+OK      link personale #x-3c696d67207372633d78206f6e: «<img src=x onerror=alert(1)>,» singolare
+OK      link non valido o riservato ignorato: #giornata
+OK      link non valido o riservato ignorato: #conferma
+OK      link non valido o riservato ignorato: #%E0%A4
+OK      link non valido o riservato ignorato: #aaaaaaaaaaaaaaaaaaaaaaaa
+OK      link non valido o riservato ignorato: #cari-
+OK      link non valido o riservato ignorato: #x-zz
+OK      link non valido o riservato ignorato: #x-4361726ff
+OK      link personali: console senza errori
+OK      conferma: i tasti scrivono a Ivan e a Jessica
+OK      conferma: messaggio predefinito completo
+OK      conferma: senza nome non parte e chiede il nome
+OK      conferma: scrivendo il nome l'avviso sparisce
+OK      conferma: contatori, allergie e pensiero finiscono nel messaggio (anche emoji e &)
+OK      conferma: i numeri restano tra 0 e 20
+OK      conferma: un numero negativo vale 0
+OK      conferma: un campo vuoto vale 0
+OK      conferma: «Purtroppo no» nasconde i contatori e lo scrive nel messaggio
+OK      conferma: tornando a «Sì» i contatori ricompaiono
+OK      conferma: con il nome il tasto apre WhatsApp
+OK      conferma: WhatsApp si apre fuori dalla pagina
+OK      Google Calendar: data, ora, titolo e luogo corretti
+OK      Outlook: data, ora e luogo corretti
+OK      iPhone: il file .ics e' accanto alla pagina
+OK      calendario: nessuna nota per iPhone fuori da una cornice
+OK      matrimonio-ivan-jessica.ics: solo fine riga CRLF
+OK      matrimonio-ivan-jessica.ics: righe ripiegate entro 75 byte
+OK      matrimonio-ivan-jessica.ics: un solo evento
+OK      matrimonio-ivan-jessica.ics: sabato 26 giugno 2027 dalle 11:00 alle 23:00 ora italiana
+OK      matrimonio-ivan-jessica.ics: luogo «Parco Pandora»
+OK      matrimonio-ivan-jessica.ics: titolo dell'evento
+OK      matrimonio-ivan-jessica.ics: promemoria il giorno prima e 2 ore prima
+OK      matrimonio-ivan-jessica.ics: stesso UID, numero di revisione 0
+OK      matrimonio-ivan-jessica.ics: descrizione con i numeri per le conferme
+OK      matrimonio-ivan-jessica-comune.ics: solo fine riga CRLF
+OK      matrimonio-ivan-jessica-comune.ics: righe ripiegate entro 75 byte
+OK      matrimonio-ivan-jessica-comune.ics: un solo evento
+OK      matrimonio-ivan-jessica-comune.ics: sabato 26 giugno 2027 dalle 11:00 alle 23:00 ora italiana
+OK      matrimonio-ivan-jessica-comune.ics: luogo «Palazzo comunale di Capannori»
+OK      matrimonio-ivan-jessica-comune.ics: titolo dell'evento
+OK      matrimonio-ivan-jessica-comune.ics: promemoria il giorno prima e 2 ore prima
+OK      matrimonio-ivan-jessica-comune.ics: stesso UID, numero di revisione 1
+OK      matrimonio-ivan-jessica-comune.ics: descrizione con i numeri per le conferme
+OK      mappe su iPhone 13: «Portami lì» apre maps.apple.com
+OK      mappe su Pixel 5: «Portami lì» apre www.google.com
+OK      mappe su computer: «Portami lì» apre www.google.com
+OK      mappe: 9 collegamenti alternativi che si aprono fuori
+OK      mappe: Waze porta alle coordinate di parco
+OK      mappe: Waze porta alle coordinate di comune
+OK      mappe: Waze porta alle coordinate di bardotto
+OK      piano B (costruito con --sede comune): avviso, luogo e mappe del Palazzo comunale; parco nascosto
+OK      piano B (costruito con --sede comune): tragitto dal Comune
+OK      piano B (costruito con --sede comune): niente «rito all’aperto» né consigli sul sole, resta quello sui prati del Bardotto
+OK      piano B (costruito con --sede comune): calendario con il Palazzo comunale
+OK      piano B (cambiando una sola riga): avviso, luogo e mappe del Palazzo comunale; parco nascosto
+OK      piano B (cambiando una sola riga): tragitto dal Comune
+OK      piano B (cambiando una sola riga): niente «rito all’aperto» né consigli sul sole, resta quello sui prati del Bardotto
+OK      piano B (cambiando una sola riga): calendario con il Palazzo comunale
+OK      piano B: console senza errori
+OK      generatore: compare la sezione, senza busta
+OK      generatore: spiegazione con l'esempio del link e il tasto «Guarda l’invito»
+OK      generatore: indirizzo fisso sul sito ufficiale
+OK      generatore: senza nomi chiede almeno un invitato
+OK      generatore: il tasto si chiama «Guarda l’invito»
+OK      generatore: «Guarda l’invito» mostra busta e invito come li vedra' la zia Anna
+OK      generatore: dopo «Guarda l’invito» la pagina e' sull'invito
+OK      generatore: l'invito guardato dopo torna al plurale
+OK      generatore: avvisi giusti per «Cari Mario e Lucia»
+OK      generatore: avvisi giusti per «Cara zia Anna»
+OK      generatore: avvisi giusti per «Caro Marco»
+OK      generatore: avvisi giusti per «Cara famiglia Rossi»
+OK      generatore: avvisi giusti per «Nicolò»
+OK      generatore: avvisi giusti per «Cari Anna e Luca»
+OK      generatore: avvisi giusti per «Care Giulia e Sara»
+OK      generatore: avvisi giusti per «Care Anna e Giulia De Santis»
+OK      generatore: avvisi giusti per «Carissimi zii»
+OK      generatore: avvisi giusti per «Cara famiglia Bianchi»
+OK      generatore: avvisi giusti per «Cara Anna e Marco»
+OK      generatore: avvisi giusti per «Cari mario e lucia»
+OK      generatore: avvisi giusti per «Gentile signora Rossi»
+OK      generatore: avvisi giusti per «Cari Nicolò e Zoë»
+OK      generatore: con l'indirizzo una voce per ogni riga piena, senza avviso
+OK      generatore: «Cari Mario e Lucia» → #cari-mario-e-lucia (plurale)
+OK      generatore: «Cara zia Anna» → #cara-zia-anna (singolare)
+OK      generatore: «Caro Marco» → #caro-marco (singolare)
+OK      generatore: «Cara famiglia Rossi» → #cara-famiglia-rossi (plurale)
+OK      generatore: «Nicolò» → #x-4e69636f6cc3b2 (singolare)
+OK      generatore: «Cari Anna e Luca» → #cari-anna-e-luca (plurale)
+OK      generatore: «Care Giulia e Sara» → #care-giulia-e-sara (plurale)
+OK      generatore: «Care Anna e Giulia De Santis» → #Care-Anna-e-Giulia-De- (plurale)
+OK      generatore: «Carissimi zii» → #carissimi-zii (plurale)
+OK      generatore: «Cara famiglia Bianchi» → #cara-famiglia-bianchi (plurale)
+OK      generatore: «Cara Anna e Marco» → #cara-anna-e-marco (plurale)
+OK      generatore: «Cari mario e lucia» → #Cari-mario-e-lucia (plurale)
+OK      generatore: «Gentile signora Rossi» → #Gentile-signora-Rossi (singolare)
+OK      generatore: «Cari Nicolò e Zoë» → #x-43617269204e69636f6c (plurale)
+OK      generatore: «Copia il messaggio» copia il testo giusto
+OK      generatore: ricorda l'elenco; indirizzo giusto dopo la riapertura
+OK      generatore: un vecchio indirizzo di Claude salvato nel telefono viene ignorato
+OK      generatore: il link #cari-mario-e-lucia riapre «Cari Mario e Lucia,»
+OK      generatore: il link #cara-zia-anna riapre «Cara zia Anna,»
+OK      generatore: il link #caro-marco riapre «Caro Marco,»
+OK      generatore: il link #cara-famiglia-rossi riapre «Cara famiglia Rossi,»
+OK      generatore: il link #x-4e69636f6cc3b2 riapre «Nicolò,»
+OK      generatore: il link #cari-anna-e-luca riapre «Cari Anna e Luca,»
+OK      generatore: il link #care-giulia-e-sara riapre «Care Giulia e Sara,»
+OK      generatore: il link #Care-Anna-e-Giulia-De- riapre «Care Anna e Giulia De Santis,»
+OK      generatore: il link #carissimi-zii riapre «Carissimi zii,»
+OK      generatore: il link #cara-famiglia-bianchi riapre «Cara famiglia Bianchi,»
+OK      generatore: il link #cara-anna-e-marco riapre «Cara Anna e Marco,»
+OK      generatore: il link #Cari-mario-e-lucia riapre «Cari mario e lucia,»
+OK      generatore: il link #Gentile-signora-Rossi riapre «Gentile signora Rossi,»
+OK      generatore: il link #x-43617269204e69636f6c riapre «Cari Nicolò e Zoë,»
+OK      generatore: console pulita e nessuna richiesta esterna
+OK      rimando a 320px: tasto verso il sito ufficiale, niente scorrimento, caratteri caricati
+OK      rimando a 320px: «Ivan & Jessica» su una sola riga
+OK      rimando a 320px: console pulita e nessuna richiesta esterna
+OK      rimando a 390px: tasto verso il sito ufficiale, niente scorrimento, caratteri caricati
+OK      rimando a 390px: «Ivan & Jessica» su una sola riga
+OK      rimando a 390px: console pulita e nessuna richiesta esterna
+OK      rimando a 1366px: tasto verso il sito ufficiale, niente scorrimento, caratteri caricati
+OK      rimando a 1366px: «Ivan & Jessica» su una sola riga
+OK      rimando a 1366px: console pulita e nessuna richiesta esterna
+OK      rimando: #cari-mario-e-lucia → #cari-mario-e-lucia
+OK      rimando: #Care-Anna-e-Giulia-De-S → #Care-Anna-e-Giulia-De-Santis
+OK      rimando: #x-4e69636f6cc3b2 → #x-4e69636f6cc3b2
+OK      rimando: #%3Cscript%3E → (senza nome)
+OK      busta per nome: un link personale nuovo mostra la busta anche se l'invito era gia' stato aperto
+OK      busta per nome: riaprendo lo stesso link la busta non ricompare
+OK      busta per nome: un altro nome la mostra di nuovo
+OK      busta per nome: l'invito senza nome resta gia' aperto
+OK      busta per nome: console senza errori
+OK      testi (senza nome): apostrofi tipografici ovunque
+OK      testi (senza nome): «Oppure con Google Maps…»
+OK      testi (senza nome): etichetta «Adulti in tutto»
+OK      testi (senza nome): niente «Il sole di giugno»
+OK      testi (senza nome): niente «basta premere invia»
+OK      testi (senza nome): niente «Apri con»
+OK      testi (senza nome): niente «un’unica strada»
+OK      testi (senza nome): frase d'apertura nuova
+OK      testi #cari-mario-e-lucia: apostrofi tipografici ovunque
+OK      testi #cari-mario-e-lucia: «Oppure con Google Maps…»
+OK      testi #cari-mario-e-lucia: etichetta «Adulti in tutto»
+OK      testi #cari-mario-e-lucia: niente «Il sole di giugno»
+OK      testi #cari-mario-e-lucia: niente «basta premere invia»
+OK      testi #cari-mario-e-lucia: niente «Apri con»
+OK      testi #cari-mario-e-lucia: niente «un’unica strada»
+OK      testi #cari-mario-e-lucia: frase d'apertura nuova
+OK      testi #caro-marco: apostrofi tipografici ovunque
+OK      testi #caro-marco: «Oppure con Google Maps…»
+OK      testi #caro-marco: etichetta «Adulti in tutto»
+OK      testi #caro-marco: niente «Il sole di giugno»
+OK      testi #caro-marco: niente «basta premere invia»
+OK      testi #caro-marco: niente «Apri con»
+OK      testi #caro-marco: niente «un’unica strada»
+OK      testi #caro-marco: frase d'apertura nuova
+OK      testi #cara-famiglia-rossi: apostrofi tipografici ovunque
+OK      testi #cara-famiglia-rossi: «Oppure con Google Maps…»
+OK      testi #cara-famiglia-rossi: etichetta «Adulti in tutto»
+OK      testi #cara-famiglia-rossi: niente «Il sole di giugno»
+OK      testi #cara-famiglia-rossi: niente «basta premere invia»
+OK      testi #cara-famiglia-rossi: niente «Apri con»
+OK      testi #cara-famiglia-rossi: niente «un’unica strada»
+OK      testi #cara-famiglia-rossi: frase d'apertura nuova
+OK      testi #crea: apostrofi tipografici ovunque
+OK      testi #crea: «Oppure con Google Maps…»
+OK      testi #crea: etichetta «Adulti in tutto»
+OK      testi #crea: niente «Il sole di giugno»
+OK      testi #crea: niente «basta premere invia»
+OK      testi #crea: niente «Apri con»
+OK      testi #crea: niente «un’unica strada»
+OK      testi #crea: frase d'apertura nuova
+OK      altri adulti #caro-marco: campo nascosto con 1 adulti
+OK      altri adulti #caro-marco: con un adulto in più compare «Nomi degli altri adulti»
+OK      altri adulti #caro-marco: i nomi finiscono nel messaggio
+OK      altri adulti #caro-marco: tornando a 1 il campo sparisce e non entra nel messaggio
+OK      altri adulti #caro-marco: con «Purtroppo no» non compare
+OK      altri adulti #cari-mario-e-lucia: campo nascosto con 2 adulti
+OK      altri adulti #cari-mario-e-lucia: con un adulto in più compare «Nomi degli altri adulti»
+OK      altri adulti #cari-mario-e-lucia: i nomi finiscono nel messaggio
+OK      altri adulti #cari-mario-e-lucia: tornando a 2 il campo sparisce e non entra nel messaggio
+OK      altri adulti #cari-mario-e-lucia: con «Purtroppo no» non compare
+OK      altri adulti (senza nome): campo nascosto con 1 adulti
+OK      altri adulti (senza nome): con un adulto in più compare «Nomi degli altri adulti»
+OK      altri adulti (senza nome): i nomi finiscono nel messaggio
+OK      altri adulti (senza nome): tornando a 1 il campo sparisce e non entra nel messaggio
+OK      altri adulti (senza nome): con «Purtroppo no» non compare
+OK      altri adulti: console senza errori
+OK      pagina «Crea i link»: compare la sezione, senza busta
+OK      pagina «Crea i link»: spiegazione con l'esempio del link e il tasto «Guarda l’invito»
+OK      pagina «Crea i link»: indirizzo fisso sul sito ufficiale
+OK      pagina «Crea i link»: senza nomi chiede almeno un invitato
+OK      pagina «Crea i link»: il tasto si chiama «Guarda l’invito»
+OK      pagina «Crea i link»: «Guarda l’invito» mostra busta e invito come li vedra' la zia Anna
+OK      pagina «Crea i link»: dopo «Guarda l’invito» la pagina e' sull'invito
+OK      pagina «Crea i link»: l'invito guardato dopo torna al plurale
+OK      pagina «Crea i link»: avvisi giusti per «Cari Mario e Lucia»
+OK      pagina «Crea i link»: avvisi giusti per «Cara zia Anna»
+OK      pagina «Crea i link»: avvisi giusti per «Caro Marco»
+OK      pagina «Crea i link»: avvisi giusti per «Cara famiglia Rossi»
+OK      pagina «Crea i link»: avvisi giusti per «Nicolò»
+OK      pagina «Crea i link»: avvisi giusti per «Cari Anna e Luca»
+OK      pagina «Crea i link»: avvisi giusti per «Care Giulia e Sara»
+OK      pagina «Crea i link»: avvisi giusti per «Care Anna e Giulia De Santis»
+OK      pagina «Crea i link»: avvisi giusti per «Carissimi zii»
+OK      pagina «Crea i link»: avvisi giusti per «Cara famiglia Bianchi»
+OK      pagina «Crea i link»: avvisi giusti per «Cara Anna e Marco»
+OK      pagina «Crea i link»: avvisi giusti per «Cari mario e lucia»
+OK      pagina «Crea i link»: avvisi giusti per «Gentile signora Rossi»
+OK      pagina «Crea i link»: avvisi giusti per «Cari Nicolò e Zoë»
+OK      pagina «Crea i link»: con l'indirizzo una voce per ogni riga piena, senza avviso
+OK      pagina «Crea i link»: «Cari Mario e Lucia» → #cari-mario-e-lucia (plurale)
+OK      pagina «Crea i link»: «Cara zia Anna» → #cara-zia-anna (singolare)
+OK      pagina «Crea i link»: «Caro Marco» → #caro-marco (singolare)
+OK      pagina «Crea i link»: «Cara famiglia Rossi» → #cara-famiglia-rossi (plurale)
+OK      pagina «Crea i link»: «Nicolò» → #x-4e69636f6cc3b2 (singolare)
+OK      pagina «Crea i link»: «Cari Anna e Luca» → #cari-anna-e-luca (plurale)
+OK      pagina «Crea i link»: «Care Giulia e Sara» → #care-giulia-e-sara (plurale)
+OK      pagina «Crea i link»: «Care Anna e Giulia De Santis» → #Care-Anna-e-Giulia-De- (plurale)
+OK      pagina «Crea i link»: «Carissimi zii» → #carissimi-zii (plurale)
+OK      pagina «Crea i link»: «Cara famiglia Bianchi» → #cara-famiglia-bianchi (plurale)
+OK      pagina «Crea i link»: «Cara Anna e Marco» → #cara-anna-e-marco (plurale)
+OK      pagina «Crea i link»: «Cari mario e lucia» → #Cari-mario-e-lucia (plurale)
+OK      pagina «Crea i link»: «Gentile signora Rossi» → #Gentile-signora-Rossi (singolare)
+OK      pagina «Crea i link»: «Cari Nicolò e Zoë» → #x-43617269204e69636f6c (plurale)
+OK      pagina «Crea i link»: «Copia il messaggio» copia il testo giusto
+OK      pagina «Crea i link»: ricorda l'elenco; indirizzo giusto dopo la riapertura
+OK      pagina «Crea i link»: un vecchio indirizzo di Claude salvato nel telefono viene ignorato
+OK      pagina «Crea i link»: console pulita e nessuna richiesta esterna
+OK      pagina «Crea i link» a 320px: nessuno scorrimento orizzontale
+OK      pagina «Crea i link» a 390px: nessuno scorrimento orizzontale
+OK      pagina «Crea i link» a 1366px: nessuno scorrimento orizzontale
+OK      pagina «Crea i link» dentro la cornice di Claude: anteprima senza errori
+OK      cornice (senza stessa origine): tasto .ics nascosto e nota per Google Calendar
+OK      cornice (senza stessa origine): nessun errore anche senza memoria del browser
+OK      cornice (con stessa origine): tasto .ics nascosto e nota per Google Calendar
+OK      cornice (con stessa origine): nessun errore anche senza memoria del browser
+OK      accessibilita': ogni tasto e collegamento ha un nome
+OK      accessibilita': ogni campo ha la sua etichetta
+OK      accessibilita': niente di cliccabile nascosto ai lettori di schermo
+OK      stampa: busta e tasti non vengono stampati
+OK      contrasto testo tenue su carta: 6.0:1 (minimo 4,5)
+OK      contrasto oro scuro su carta: 5.3:1 (minimo 4,5)
+OK      contrasto bordeaux su carta: 11.7:1 (minimo 4,5)
+OK      contrasto bianco su bordeaux (tasti): 11.7:1 (minimo 4,5)
+OK      contrasto testo su fondo avorio: 6.3:1 (minimo 4,5)
+OK      contrasto testo chiaro su fondo scuro: 13.1:1 (minimo 4,5)
+OK      contrasto testo della busta: 8.1:1 (minimo 4,5)
+OK      contrasto data dorata della busta: 6.8:1 (minimo 4,5)
+OK      contrasto bordeaux su rosa (nota pioggia): 10.3:1 (minimo 4,5)
+OK      contrasto testo su rosa: 7.7:1 (minimo 4,5)
+373/373 prove superate, 0 non superate

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ivan &amp; Jessica · Invito di matrimonio</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5a1022">
+<link rel="icon" href="@@FAVICON@@">
+<style>
+/* Pagina di rimando: chi apre il vecchio link di Claude trova solo la strada per l'invito ufficiale su GitHub. */
+/*@@FONTS@@*/
+*{box-sizing:border-box;margin:0;padding:0}
+*,*::before,*::after{font-variant-numeric:lining-nums!important}
+html,body{height:100%}
+body{min-height:100%;display:grid;place-items:center;padding:max(24px,env(safe-area-inset-top)) 20px max(24px,env(safe-area-inset-bottom));
+  background:radial-gradient(130% 85% at 50% 30%,#7d1932 0%,#5a1022 46%,#33060f 100%);color:#f3e3d1;
+  font-family:'Cormorant Garamond',Garamond,serif;text-align:center;-webkit-font-smoothing:antialiased}
+.scena{display:flex;flex-direction:column;align-items:center;max-width:460px}
+.sigillo-svg{display:block;width:84px;height:84px;filter:drop-shadow(0 3px 6px rgba(20,0,6,.4))}
+.nomi{font:400 clamp(38px,13vw,72px)/1.25 'Pinyon Script',cursive;padding:0 .35em;margin-top:10px;
+  background:linear-gradient(100deg,#7d5b22 0%,#b08a43 22%,#e7d29a 44%,#c9a457 60%,#9c7531 80%,#d9bd78 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.amp{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:.8em}
+.data{font:600 14px/1 'Cormorant Garamond',serif;letter-spacing:.34em;color:#e6d29b;padding-left:.34em;margin-top:2px}
+.testo{font:italic 500 21px/1.45 'Cormorant Garamond',serif;margin:30px 0 18px}
+.apri{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 34px;border-radius:999px;
+  background:#fbf6ee;color:#5a1022;font:600 19px/1.1 'Cormorant Garamond',serif;letter-spacing:.04em;text-decoration:none;
+  box-shadow:0 6px 20px rgba(20,0,6,.35);transition:transform .15s,background .2s}
+.apri:hover{background:#fff}
+.apri:active{transform:translateY(1px)}
+.apri:focus-visible{outline:2px solid #e6d29b;outline-offset:4px}
+.indirizzo{font:500 16px/1.4 'Cormorant Garamond',serif;color:rgba(243,227,209,.85);margin-top:14px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main class="scena">
+  @@SIGILLO@@
+  <h1 class="nomi">Ivan <span class="amp">&amp;</span> Jessica</h1>
+  <p class="data">26 · 06 · 2027</p>
+  <p class="testo">L’invito di Ivan e Jessica è qui:</p>
+  <a class="apri" id="apri" href="@@URL@@" target="_blank" rel="noopener">Apri l’invito</a>
+  <p class="indirizzo">@@URL_TESTO@@</p>
+</main>
+<script>
+{
+'use strict';
+// chi arriva con un link personale (#cari-mario-e-lucia) lo ritrova uguale sul sito ufficiale
+const apri = document.getElementById('apri');
+const nome = String(location.hash || '');
+if (/^#[A-Za-z0-9-]{1,200}$/.test(nome)) apri.href = apri.href.split('#')[0] + nome;
+}
+</script>
+</body>
+</html>

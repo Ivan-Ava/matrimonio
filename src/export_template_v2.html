@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Ivan &amp; Jessica · 26 giugno 2027</title>
+<style>
+/*@@FONTS@@*/
+:root{
+  --carta:#ffffff;--avorio:#f3ece3;--inchiostro:#2a1c1f;--inchiostro2:#57474a;--tenue:#6f5f62;
+  --bordeaux:#6e1427;--bordeaux2:#4a0b19;--rosa:#f8eef0;--oro:#8a6427;--oro2:#b08a43;--oro3:#e6d29b;--filo:#dcc9a6;
+  --serif:'Cormorant Garamond',Garamond,serif;--corsivo:'Pinyon Script',cursive;
+  --lamina:linear-gradient(100deg,#7d5b22 0%,#b08a43 22%,#e7d29a 44%,#c9a457 60%,#9c7531 80%,#d9bd78 100%);
+  --lamina-scura:linear-gradient(100deg,#6f4f1c 0%,#a07a35 22%,#d6bb76 44%,#b18c45 60%,#8a6629 80%,#c2a05c 100%);
+  --fondo-busta:radial-gradient(130% 85% at 50% 30%,#7d1932 0%,#5a1022 46%,#33060f 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+*,*::before,*::after{font-variant-numeric:lining-nums!important}
+body{background:#ddd;font-family:var(--serif);color:var(--inchiostro);-webkit-font-smoothing:antialiased}
+.oro{background:var(--lamina);-webkit-background-clip:text;background-clip:text;color:transparent}
+.oro-scuro{background:var(--lamina-scura);-webkit-background-clip:text;background-clip:text;color:transparent}
+.amp{font-family:var(--serif);font-style:italic;font-weight:400;font-size:.8em}
+.rametto{display:block;height:auto}
+.sigillo-svg{display:block;width:100%;height:100%}
+.svg-oro{display:block;margin:0 auto;overflow:visible}
+
+/* ---------- busta riutilizzabile (copertina PDF e anteprima del link) ---------- */
+.env{position:relative;width:var(--w);height:calc(var(--w) * .66)}
+.env-dentro{position:absolute;inset:0;border-radius:6px;background:linear-gradient(#e9dccb,#dccbb5)}
+.env-corpo{position:absolute;inset:0;border-radius:4px;background:linear-gradient(#f9f3ea,#efe5d6)}
+.env-tasca{position:absolute;inset:0;filter:drop-shadow(0 -1px 1px rgba(80,40,20,.10))}
+.env-tasca i{position:absolute;inset:0;display:block}
+.env-tasca .lato-s{clip-path:polygon(0 0,52% 54%,0 100%);background:linear-gradient(90deg,#f6efe4,#efe5d6)}
+.env-tasca .lato-d{clip-path:polygon(100% 0,48% 54%,100% 100%);background:linear-gradient(270deg,#f6efe4,#efe5d6)}
+.env-tasca .fondo{clip-path:polygon(0 100%,50% 47%,100% 100%);background:linear-gradient(#f3eadc,#fbf6ee)}
+.env-patta{position:absolute;left:0;right:0;top:0;height:60%;filter:drop-shadow(0 2px 2.5px rgba(74,38,20,.24))}
+.env-patta i{position:absolute;inset:0;display:block;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(#fdf9f2,#efe4d3)}
+.env-sigillo{position:absolute;left:50%;top:60%;width:calc(var(--w) * .26);height:calc(var(--w) * .26);transform:translate(-50%,-50%);filter:drop-shadow(0 3px 5px rgba(30,0,8,.35))}
+.env-ombra{position:absolute;left:4%;right:4%;bottom:-16px;height:22px;background:radial-gradient(50% 50% at 50% 50%,rgba(20,0,5,.45),rgba(20,0,5,0))}
+
+/* ---------- immagine per WhatsApp: 1080 x 1350 ---------- */
+#png{position:relative;width:1080px;height:1350px;background:var(--avorio);padding:44px;overflow:hidden}
+#png .cartoncino{position:relative;height:100%;background:#fff;box-shadow:0 2px 4px rgba(70,35,25,.06),0 20px 50px rgba(70,35,25,.12);
+  display:flex;flex-direction:column;align-items:center;text-align:center;padding:62px 70px 0}
+#png .cartoncino::before{content:"";position:absolute;inset:16px;border:1.5px solid var(--filo)}
+#png .cartoncino::after{content:"";position:absolute;inset:23px;border:1px solid var(--filo);opacity:.7}
+#png .arco-salici{width:470px;height:auto;display:block;margin-bottom:-14px}
+#png .nomi{font:400 122px/1.18 var(--corsivo);padding:0 .3em}
+#png .annuncio{font:600 25px/1.3 var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--bordeaux);margin-top:4px;padding-left:.2em}
+#png .felici{font:italic 500 33px/1.35 var(--serif);color:var(--inchiostro2);margin-top:10px}
+#png .rametto{width:300px;margin:26px 0 22px}
+#png .data{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;width:640px}
+#png .data-g,#png .data-m{font:600 27px/1 var(--serif);letter-spacing:.24em;text-transform:uppercase;color:var(--inchiostro2);padding:22px 0;border-top:1.5px solid var(--filo);border-bottom:1.5px solid var(--filo)}
+#png .data-g{text-align:right;padding-right:24px}
+#png .data-m{text-align:left;padding-left:24px}
+#png .data-n{font:600 112px/1 var(--serif);color:var(--bordeaux);padding:0 26px;border-left:1.5px solid var(--filo);border-right:1.5px solid var(--filo)}
+#png .anno{font:600 27px/1 var(--serif);letter-spacing:.42em;color:var(--oro);margin:18px 0 6px;padding-left:.42em}
+#png .ora{font:italic 500 36px/1.3 var(--serif);color:var(--inchiostro2)}
+#png .luogo{margin-top:20px}
+#png .luogo strong{display:block;font:600 46px/1.15 var(--serif);color:var(--inchiostro)}
+#png .luogo span{display:block;font:500 27px/1.35 var(--serif);color:var(--tenue);letter-spacing:.03em;margin-top:4px}
+#png .pioggia{font:italic 500 25px/1.35 var(--serif);color:var(--tenue);margin-top:8px}
+#png .pioggia b{font-weight:600;color:var(--bordeaux);font-style:normal}
+#png .seguito{font:italic 500 33px/1.35 var(--serif);color:var(--inchiostro2);margin-top:20px}
+#png .seguito strong{font-weight:600;color:var(--inchiostro)}
+#png .rsvp{margin-top:auto;margin-bottom:72px;padding-top:22px;border-top:1.5px solid var(--filo);width:720px}
+#png .rsvp-t{font:600 23px/1.3 var(--serif);letter-spacing:.2em;text-transform:uppercase;color:var(--bordeaux);padding-left:.2em}
+#png .rsvp-n{font:500 31px/1.4 var(--serif);color:var(--inchiostro);margin-top:6px}
+#png .rsvp-n b{font-weight:600}
+
+/* ---------- anteprima del link: 1200 x 630 ---------- */
+#og{position:relative;width:1200px;height:630px;background:var(--fondo-busta);overflow:hidden;display:flex;flex-direction:column;align-items:center;color:#f3e3d1}
+#og .nomi{font:400 92px/1.2 var(--corsivo);margin-top:26px;padding:0 .35em}
+#og .sub{font:600 22px/1 var(--serif);letter-spacing:.34em;color:var(--oro3);text-transform:uppercase;margin-top:2px;padding-left:.34em}
+#og .env{--w:440px;margin-top:34px}
+#og .data{position:absolute;left:0;right:0;bottom:30px;text-align:center;font:600 24px/1 var(--serif);letter-spacing:.3em;color:var(--oro3);padding-left:.3em}
+
+/* ---------- PDF A5 ---------- */
+@page{size:148mm 210mm;margin:0}
+.pdf{display:none}
+@media print{
+  body{background:#fff}
+  #png,#og{display:none}
+  .pdf{display:block}
+}
+.pagina{position:relative;width:148mm;height:210mm;overflow:hidden;break-after:page;page-break-after:always}
+.pagina:last-child{break-after:auto;page-break-after:auto}
+.copertina{background:var(--fondo-busta);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#f3e3d1}
+.copertina .nomi{font:400 58px/1.25 var(--corsivo);padding:0 .35em}
+.copertina .data{font:600 13px/1 var(--serif);letter-spacing:.34em;color:var(--oro3);margin-top:4px;padding-left:.34em}
+.copertina .env{--w:118mm;margin:30px 0 26px}
+.copertina .scorri{font:600 10.5px/1 var(--serif);letter-spacing:.28em;text-transform:uppercase;color:rgba(243,227,209,.8);padding-left:.28em}
+.copertina .scorri::after{content:"";display:block;width:1px;height:26px;margin:12px auto 0;background:linear-gradient(rgba(230,210,155,.9),rgba(230,210,155,0))}
+
+.pg-invito{background:#fff;display:flex;flex-direction:column;align-items:center;text-align:center;padding:16mm 13mm 12mm}
+.pg-invito::before{content:"";position:absolute;inset:6mm;border:1px solid var(--filo)}
+.pg-invito::after{content:"";position:absolute;inset:7.6mm;border:.6px solid var(--filo);opacity:.7}
+.pg-invito .arco-salici{width:82mm;height:auto;display:block;margin-bottom:-4px}
+.pg-invito .verso{font:italic 500 14px/1.45 var(--serif);color:var(--inchiostro2);max-width:76mm;margin-bottom:6px}
+.pg-invito .nomi{font:400 54px/1.1 var(--corsivo);padding:0 .3em}
+.pg-invito .nomi .e{display:block;font:italic 400 34px/.95 var(--serif);color:var(--bordeaux);margin:2px 0 3px}
+.pg-invito .nomi .nome{display:block}
+.pg-invito .annuncio{font:600 10.5px/1.3 var(--serif);letter-spacing:.18em;text-transform:uppercase;color:var(--bordeaux);margin-top:8px;padding-left:.18em}
+.pg-invito .felici{font:500 14.5px/1.45 var(--serif);color:var(--inchiostro2);margin-top:3px}
+.pg-invito .rametto{width:42mm;margin:12px 0 10px}
+.pg-invito .data{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;width:92mm}
+.pg-invito .data-g,.pg-invito .data-m{font:600 11px/1 var(--serif);letter-spacing:.24em;text-transform:uppercase;color:var(--inchiostro2);padding:10px 0;border-top:1px solid var(--filo);border-bottom:1px solid var(--filo)}
+.pg-invito .data-g{text-align:right;padding-right:10px}
+.pg-invito .data-m{text-align:left;padding-left:10px}
+.pg-invito .data-n{font:600 46px/1 var(--serif);color:var(--bordeaux);padding:0 12px;border-left:1px solid var(--filo);border-right:1px solid var(--filo)}
+.pg-invito .anno{font:600 12px/1 var(--serif);letter-spacing:.42em;color:var(--oro);margin:9px 0 3px;padding-left:.42em}
+.pg-invito .ora{font:italic 500 16px/1.4 var(--serif);color:var(--inchiostro2)}
+.pg-invito .luogo{margin-top:8px}
+.pg-invito .luogo strong{display:block;font:600 20px/1.2 var(--serif)}
+.pg-invito .luogo span{display:block;font:500 12.5px/1.4 var(--serif);color:var(--tenue);letter-spacing:.03em}
+.pg-invito .seguito{font:italic 500 14.5px/1.45 var(--serif);color:var(--inchiostro2);margin-top:9px}
+
+.pg-dettagli{background:#fff;padding:13mm 12mm 10mm;font-size:12.5px;line-height:1.45}
+.pg-dettagli::before{content:"";position:absolute;inset:6mm;border:1px solid var(--filo)}
+.pg-dettagli h2{font:600 21px/1.2 var(--serif);color:var(--bordeaux);text-align:center}
+.pg-dettagli .rametto{width:34mm;margin:5px auto 10px}
+.tappa{display:grid;grid-template-columns:minmax(0,1fr) 23mm;gap:0 5mm;align-items:center;padding:0 0 9px}
+.tappa+.tappa{border-top:1px solid #efe4d1;padding-top:9px}
+.tappa-ora{font:600 12px/1 var(--serif);letter-spacing:.16em;text-transform:uppercase;color:var(--oro)}
+.tappa h3{font:600 16.5px/1.25 var(--serif);color:var(--inchiostro);margin-top:3px}
+.tappa p{color:var(--inchiostro2)}
+.tappa p strong{color:var(--inchiostro);font-weight:600}
+.tappa .nota{font-size:11.5px;color:var(--tenue);margin-top:3px}
+.tappa .nota b{color:var(--bordeaux);font-weight:600}
+.tappa .nota a{color:var(--bordeaux)}
+.qr{display:block;text-align:center;text-decoration:none;color:var(--bordeaux)}
+.qr svg{display:block;width:23mm;height:23mm}
+.qr span{display:block;font:600 9.5px/1.2 var(--serif);letter-spacing:.06em;margin-top:3px}
+.sezione{margin-top:12px}
+.conferma-box{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:7px}
+.persona{display:grid;grid-template-columns:20mm minmax(0,1fr);gap:3mm;align-items:center;border:1px solid #e6d8bf;border-radius:10px;padding:2.5mm}
+.persona .qr svg{width:20mm;height:20mm}
+.persona b{display:block;font:600 14px/1.2 var(--serif);color:var(--inchiostro)}
+.persona a{color:var(--bordeaux);text-decoration:none;font-weight:600;white-space:nowrap}
+.persona small{display:block;font-size:10.5px;color:var(--tenue);line-height:1.3;margin-top:2px}
+.entro{text-align:center;color:var(--inchiostro2)}
+.entro strong{color:var(--inchiostro)}
+.info{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:5px 7mm;margin-top:6px}
+.info li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:6px;font-size:11.5px;line-height:1.4;color:var(--inchiostro2)}
+.info li strong{color:var(--bordeaux);font-weight:600}
+.foglia-elenco{width:14px;height:12px;margin-top:3px}
+.firma-pdf{text-align:center;margin-top:10px}
+.firma-pdf .f{font:400 30px/1.2 var(--corsivo);padding:0 .3em}
+.firma-pdf .d{font:600 10px/1 var(--serif);letter-spacing:.32em;color:var(--oro);padding-left:.32em}
+</style>
+</head>
+<body>
+
+<!-- =============== immagine per WhatsApp =============== -->
+<section id="png">
+  <div class="cartoncino">
+    @@ARCO@@
+    <p class="nomi oro-scuro">Ivan <span class="amp">&amp;</span> Jessica</p>
+    <p class="annuncio">annunciano il loro matrimonio</p>
+    <p class="felici">e sarebbero felici di avervi accanto nel giorno del loro sì</p>
+    @@RAMETTO_A@@
+    <div class="data"><span class="data-g">Sabato</span><span class="data-n">26</span><span class="data-m">Giugno</span></div>
+    <p class="anno">2027</p>
+    <p class="ora">ore 11:00</p>
+    <p class="luogo"><strong>Parco Pandora</strong><span>Via Nuova 29 · Segromigno in Monte · Capannori</span></p>
+    <p class="pioggia"><b>Se piove:</b> sala del Palazzo comunale, Piazza Aldo Moro 1, Capannori</p>
+    <p class="seguito">A seguire, pranzo e festa al <strong>Bardotto</strong>, Nozzano</p>
+    <div class="rsvp">
+      <p class="rsvp-t">Conferma entro lunedì 31 maggio</p>
+      <p class="rsvp-n">Ivan <b>328 966 7303</b> · Jessica <b>348 324 1927</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- =============== anteprima del link =============== -->
+<section id="og">
+  <p class="nomi oro">Ivan <span class="amp">&amp;</span> Jessica</p>
+  <p class="sub">si sposano</p>
+  <div class="env">
+    <div class="env-ombra"></div>
+    <div class="env-corpo"></div>
+    <div class="env-tasca"><i class="lato-s"></i><i class="lato-d"></i><i class="fondo"></i></div>
+    <div class="env-patta"><i></i></div>
+    <div class="env-sigillo">@@SIGILLO_OG@@</div>
+  </div>
+  <p class="data">Sabato 26 giugno 2027 · ore 11 · Capannori</p>
+</section>
+
+<!-- =============== PDF A5 =============== -->
+<div class="pdf">
+  <section class="pagina copertina">
+    <svg class="svg-oro" width="470" height="92" viewBox="0 0 470 92" role="img" aria-label="Ivan e Jessica"><defs><linearGradient id="gCop" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7d5b22"/><stop offset=".22" stop-color="#b08a43"/><stop offset=".44" stop-color="#e7d29a"/><stop offset=".6" stop-color="#c9a457"/><stop offset=".8" stop-color="#9c7531"/><stop offset="1" stop-color="#d9bd78"/></linearGradient></defs><text x="235" y="62" text-anchor="middle" fill="url(#gCop)" font-family="Pinyon Script" font-size="58">Ivan <tspan font-family="Cormorant Garamond" font-style="italic" font-size="46">&amp;</tspan> Jessica</text></svg>
+    <p class="data">26 · 06 · 2027</p>
+    <div class="env">
+      <div class="env-ombra"></div>
+      <div class="env-corpo"></div>
+      <div class="env-tasca"><i class="lato-s"></i><i class="lato-d"></i><i class="fondo"></i></div>
+      <div class="env-patta"><i></i></div>
+      <div class="env-sigillo">@@SIGILLO_PDF@@</div>
+    </div>
+    <p class="scorri">Scorri per aprire l’invito</p>
+  </section>
+
+  <section class="pagina pg-invito">
+    @@ARCO_PDF@@
+    <p class="verso">Come i rami di salice che, intrecciandosi, si fanno più forti, le nostre vite hanno scelto un’unica strada.</p>
+    <div class="nomi"><svg class="svg-oro" width="300" height="62" viewBox="0 0 300 62" role="img" aria-label="Ivan"><defs><linearGradient id="gN1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6f4f1c"/><stop offset=".22" stop-color="#a07a35"/><stop offset=".44" stop-color="#d6bb76"/><stop offset=".6" stop-color="#b18c45"/><stop offset=".8" stop-color="#8a6629"/><stop offset="1" stop-color="#c2a05c"/></linearGradient></defs><text x="150" y="46" text-anchor="middle" fill="url(#gN1)" font-family="Pinyon Script" font-size="54">Ivan</text></svg><span class="e">&amp;</span><svg class="svg-oro" width="300" height="62" viewBox="0 0 300 62" role="img" aria-label="Jessica"><defs><linearGradient id="gN2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6f4f1c"/><stop offset=".22" stop-color="#a07a35"/><stop offset=".44" stop-color="#d6bb76"/><stop offset=".6" stop-color="#b18c45"/><stop offset=".8" stop-color="#8a6629"/><stop offset="1" stop-color="#c2a05c"/></linearGradient></defs><text x="150" y="46" text-anchor="middle" fill="url(#gN2)" font-family="Pinyon Script" font-size="54">Jessica</text></svg></div>
+    <p class="annuncio">annunciano il loro matrimonio</p>
+    <p class="felici">e sarebbero felici di avervi accanto nel giorno del loro sì</p>
+    @@RAMETTO_B@@
+    <div class="data"><span class="data-g">Sabato</span><span class="data-n">26</span><span class="data-m">Giugno</span></div>
+    <p class="anno">2027</p>
+    <p class="ora">ore 11:00</p>
+    <p class="luogo"><strong>Parco Pandora</strong><span>Segromigno in Monte · Capannori</span></p>
+    <p class="seguito">A seguire, pranzo e festa al Bardotto, fino a sera</p>
+  </section>
+
+  <section class="pagina pg-dettagli">
+    <h2>La giornata</h2>
+    @@RAMETTO_C@@
+    <div class="tappa">
+      <div>
+        <p class="tappa-ora">Ore 11:00</p>
+        <h3>Il sì</h3>
+        <p><strong>Parco Pandora</strong>, sotto le cupole di salice<br>Via Nuova 29, Segromigno in Monte, Capannori</p>
+        <p class="nota"><b>Se piove</b> ci sposeremo nella sala del Palazzo comunale di Capannori, in Piazza Aldo Moro 1, sempre alle 11: <a href="@@MAPPA_COMUNE@@">mappa</a>. Ve lo diremo su WhatsApp entro giovedì 24 giugno.</p>
+      </div>
+      <a class="qr" href="@@MAPPA_PARCO@@">@@QR_PARCO@@<span>Mappa del parco</span></a>
+    </div>
+    <div class="tappa">
+      <div>
+        <p class="tappa-ora">A seguire</p>
+        <h3>Pranzo e festa</h3>
+        <p><strong>Il Bardotto</strong>, nella campagna di Nozzano, fino a sera<br>Via delle Pinete, Nozzano, Lucca</p>
+        <p class="nota">Circa 20 km dal parco, una quarantina di minuti in auto.</p>
+      </div>
+      <a class="qr" href="@@MAPPA_BARDOTTO@@">@@QR_BARDOTTO@@<span>Mappa del Bardotto</span></a>
+    </div>
+
+    <div class="sezione">
+      <h2>Ci sarete?</h2>
+      @@RAMETTO_D@@
+      <p class="entro">Ci farebbe piacere saperlo entro <strong>lunedì 31 maggio 2027</strong>, con un messaggio o una telefonata.</p>
+      <div class="conferma-box">
+        <div class="persona"><a class="qr" href="@@WA_IVAN@@">@@QR_IVAN@@</a><div><b>Ivan</b><a href="tel:+@@TEL_IVAN@@">328 966 7303</a><small>Inquadra il codice per scrivergli su WhatsApp</small></div></div>
+        <div class="persona"><a class="qr" href="@@WA_JESSICA@@">@@QR_JESSICA@@</a><div><b>Jessica</b><a href="tel:+@@TEL_JESSICA@@">348 324 1927</a><small>Inquadra il codice per scriverle su WhatsApp</small></div></div>
+      </div>
+    </div>
+
+    <div class="sezione">
+      <ul class="info">
+        <li>@@FOGLIA@@<p><strong>Un tocco di bordeaux:</strong> è il colore del nostro giorno.</p></li>
+        <li>@@FOGLIA@@<p><strong>Sul prato:</strong> meglio scarpe comode o tacchi larghi.</p></li>
+        <li>@@FOGLIA@@<p><strong>I più piccoli</strong> sono i benvenuti: al Bardotto ci sono prati e animali.</p></li>
+        <li>@@FOGLIA@@<p><strong>Il regalo:</strong> il dono più bello sarà avervi con noi.</p></li>
+      </ul>
+    </div>
+    <div class="firma-pdf"><svg class="svg-oro" width="260" height="44" viewBox="0 0 260 44" role="img" aria-label="Ivan e Jessica"><defs><linearGradient id="gFi" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6f4f1c"/><stop offset=".22" stop-color="#a07a35"/><stop offset=".44" stop-color="#d6bb76"/><stop offset=".6" stop-color="#b18c45"/><stop offset=".8" stop-color="#8a6629"/><stop offset="1" stop-color="#c2a05c"/></linearGradient></defs><text x="130" y="31" text-anchor="middle" fill="url(#gFi)" font-family="Pinyon Script" font-size="30">Ivan <tspan font-family="Cormorant Garamond" font-style="italic" font-size="24">&amp;</tspan> Jessica</text></svg><p class="d">26 · 06 · 2027</p></div>
+  </section>
+</div>
+</body>
+</html>
