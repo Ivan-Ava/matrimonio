@@ -12,6 +12,7 @@ Il sito ufficiale, l'unico da mandare agli invitati, è **https://ivan-ava.githu
 | «Ivan & Jessica · Crea i link personali» | una pagina di Claude | solo a Ivan e Jessica, per creare e mandare i link con il nome |
 | «Ivan & Jessica · Invito di matrimonio» | una pagina di Claude (il vecchio link) | a chi ha ancora il vecchio link: lo porta al sito, con il nome se c'era |
 | Immagine per WhatsApp e PDF | `out/v15/consegna/` | da tenere sul telefono e mandare o stampare |
+| «Ivan & Jessica · Lista degli invitati» | una pagina di Claude, privata | solo a Ivan e Jessica: inviti, risposte, totali, Excel (vedi sotto) |
 
 Il sito contiene 4 file, quelli di `out/v15/sito/`:
 - `index.html`: l'invito;
@@ -75,6 +76,44 @@ A lavoro provato:
 - i 4 file di `out/<versione>/sito/` vanno nel ramo `main`;
 - i file di lavoro nuovi vanno nel ramo `sorgenti` (gli zip no: si rifanno con `prepara_consegna.py`);
 - si riscaricano i due rami, si confrontano i file e si apre il sito.
+
+## Lista degli invitati
+
+La pagina privata **«Ivan & Jessica · Lista degli invitati»** è su Claude:
+https://claude.ai/artifact/85EpvDAz2VbhGPW3tFuS6X (slug `39477764-5ce4-4521-99ec-32a875aae8a4`).
+Non va mai sul sito degli invitati: contiene allergie e telefoni.
+
+- **I dati** stanno nell'archivio della pagina su Claude (capacità `db`), collezione `inviti`, un documento per invito:
+  `testo` (saluto e nomi come in «Crea i link personali»), `gruppo`, `telefono`, `prevAdulti`/`prevBambini` (posti previsti),
+  `inviato`, `risposta` (`si`/`no`/vuoto), `rispostaIl`, `nome`, `adulti`, `bambini`, `altri`, `allergie`, `pensiero`, `note`,
+  `promemoria`, `creato`, `modificato`. Su GitHub c'è solo il codice: nessun dato.
+- **Chi la vede:** regola dell'archivio `read`/`write` = `interact`. La aggiornano il proprietario e chi riceve la pagina
+  con un permesso di modifica; chi ha solo la visione non vede niente.
+- **Capacità dichiarate:** `db` (con la regola sopra), `user`, `downloads` (per l'Excel).
+- **Link e messaggi** non sono riscritti: `build_lista.py` prende con `grab()` le funzioni dell'invito
+  (`scomponi`, `leggiOspite`, `codiceOspite`, `riga` e i testi dei messaggi) dal modello dell'invito e controlla
+  che siano identiche a quelle di «Crea i link personali» v15.
+- **Le risposte** si leggono dal messaggio che l'invito prepara su WhatsApp (Nome, Presenza, Adulti, Altri adulti,
+  Bambini, Allergie o intolleranze, pensiero), anche con le intestazioni di WhatsApp quando si copiano più messaggi.
+
+File:
+- `src/lista_template_v1.html`, `src/lista_template_v2.html`: i modelli (v2 = v1 senza `autofocus`, che nella cornice di Claude dava errori).
+- `build/build_lista.py`: costruisce la pagina; `build/patch_lista_v2.py`: le modifiche della v2.
+- `build/test_lista.py` con `build/mock_claude_lista.js` (un finto `window.claude`, con archivio in memoria): le prove.
+- `out/lista/<versione>/lista_invitati_<versione>.html`: la pagina pubblicata su Claude.
+- `prove/lista/<versione>/`: esito delle prove, tutti i testi da rileggere e alcune schermate.
+
+```
+cd build
+python3 -I build_lista.py v2 --template ../src/lista_template_v2.html
+python3 -I valida.py ../out/lista/v2/lista_invitati_v2.html
+python3 -I test_lista.py ../out/lista/v2/lista_invitati_v2.html --invito ../out/v15/invito_ivan_jessica_v15.html \
+  --generatore ../out/v15/generatore/crea_link_ivan_jessica_v15.html \
+  --report ../prove/lista/v2/test_lista_v2.txt --testi ../prove/lista/v2/testi_lista_v2.txt
+```
+
+Una modifica nuova diventa `patch_lista_v3.py` (da `lista_template_v2.html` a `lista_template_v3.html`) e si costruisce come `v3`.
+Poi si ripubblica la stessa pagina di Claude (stesso slug): i dati restano, perché stanno nell'archivio e non nel file.
 
 ## Se piove
 

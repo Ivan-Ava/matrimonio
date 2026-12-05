@@ -1,0 +1,285 @@
+=== PAGINA (con 12 inviti di prova) ===
+I&J
+I&J
+Lista degli invitati
+
+Ivan & Jessica
+sabato 26 giugno 2027
+
+Tutto salvato
+
+Totali
+
+8di 12
+inviti mandati
+
+5di 8
+risposte arrivate
+
+8
+adulti confermati
+
+3
+bambini confermati
+
+4 sì
+1 no
+3 in attesa
+4 da mandare
+2 con allergie
+
+Contando anche chi deve ancora rispondere: circa 19 adulti e 8 bambini.
+
+Risposte entro lunedì 31 maggio 2027: mancano 177 giorni.
+
+Aggiungi inviti
+Incolla una risposta
+Riepilogo
+Scarica Excel
+Inviti
+
+12 inviti
+
+In ordine di aggiunta
+Per nome
+Per data di invio
+Per risposta
+Tutti i gruppi
+Amiche
+Amici
+Colleghi
+Famiglia di Ivan
+Famiglia di Jessica
+Vicini
+Tutti
+Da mandare
+In attesa
+Sì
+No
+Con allergie
+Cari Mario e Lucia
+Sì
+Famiglia di Ivan · inviato il 15 nov · risposta del 23 nov · Mario Rossi e Lucia Bianchi
+2 adulti · 1 bambino
+Allergie: glutine
+«Che bello! Non vediamo l’ora di festeggiare con voi.»
+Cara zia Anna
+Sì
+Famiglia di Jessica · inviato il 15 nov · risposta del 20 nov · Anna Verdi
+1 adulto · 0 bambini
+Caro Marco
+No
+Amici · inviato il 17 nov · risposta del 25 nov · Marco Neri
+«Purtroppo sarò all’estero, vi abbraccio forte.»
+Cara famiglia Rossi
+In attesa
+Famiglia di Ivan · inviato il 19 nov
+Promemoria
+Care Anna e Giulia De Santis
+In attesa
+Amiche · inviato il 2 dic
+Carissimi nonni Pietro e Rosa
+Sì
+Famiglia di Jessica · inviato il 10 nov · risposta del 13 nov · Pietro e Rosa
+2 adulti · 0 bambini
+Allergie: lattosio, frutta a guscio
+Note: Un tavolo vicino all’ingresso, per la nonna
+Gentili signori Bianchi
+Da mandare
+Vicini
+Invia su WhatsApp
+Ciao Giò
+Da mandare
+Colleghi
+Invia su WhatsApp
+Cari Luca, Sara e i bambini
+Da mandare
+Amici
+Note: Chiedere quanti anni hanno i bimbi
+Invia su WhatsApp
+Caro Federico
+In attesa
+Colleghi · inviato il 26 nov
+Cari Paolo e Chiara
+Sì
+Amici · inviato il 21 nov · risposta del 1° dic · Paolo Gialli e Chiara Blu
+3 adulti · 2 bambini
+Cara Francesca
+Da mandare
+Amiche
+Invia su WhatsApp
+
+Questa pagina è privata: la vede solo chi ha il vostro permesso. Ogni modifica si salva da sola ed è subito uguale su telefono e computer.
+
+Lista degli invitati · versione 1
+
+=== SCHEDA DI UN INVITO (in attesa) ===
+In attesa
+
+Cara famiglia Rossi
+Invito
+Saluto e nomi
+
+Cara famiglia Rossi,
+
+Sotto la busta: «per la famiglia Rossi». Invito per più persone.
+
+Questo invito è già stato mandato: se cambi saluto e nomi cambia anche il link.
+
+Gruppo (facoltativo)
+Telefono (facoltativo)
+
+Con il numero, WhatsApp apre subito la chat giusta.
+
+Posti previsti (per la stima, prima della risposta)
+
+Adulti
+−
++
+Bambini
+−
++
+Invio
+Data di invio
+Oggi
+Togli
+Invia su WhatsApp
+Copia il messaggio
+Copia il link
+Guarda l’invito
+
+https://ivan-ava.github.io/matrimonio/#cara-famiglia-rossi
+
+Manda un promemoria
+
+Un messaggio gentile con il link dell’invito, per chi non ha ancora risposto.
+
+Risposta
+Incolla la risposta di WhatsApp
+Messaggio di risposta
+
+I campi qui sotto si compilano da soli.
+
+La risposta
+Non ancora
+Sì, con gioia
+Purtroppo no
+Note
+Note
+Elimina l’invito
+Fatto
+
+=== AGGIUNGI INVITI ===
+Aggiungi inviti
+Invitati, uno per riga
+
+Come in «Crea i link personali»: metti il saluto davanti (Caro, Cara, Cari, Care, Carissimi, Gentile…). Se manca, uso «Cari» per più persone, «Cara famiglia» per una famiglia e solo il nome per una persona.
+
+Gruppo per tutti (facoltativo)
+
+Cari Mario e Lucia,
+
+È già nella lista: non lo aggiungo. Per due inviti con lo stesso nome, aggiungi il cognome.
+
+Cari marco e luisa,
+
+Sotto la busta: «per marco e luisa» · 2 adulti previsti
+
+Controllate le maiuscole: «marco luisa».
+
+Caro Mario e Lucia,
+
+Sotto la busta: «per Mario e Lucia» · 2 adulti previsti
+
+Il saluto «Caro» è al singolare, ma i nomi sono più di uno: forse «Cari» o «Care»?
+
+Cara famiglia Verdi,
+
+Sotto la busta: «per la famiglia Verdi» · 2 adulti previsti
+
+Annulla
+Aggiungi 3 inviti
+
+=== INCOLLA UNA RISPOSTA (messaggio scritto a mano) ===
+Incolla una risposta
+Messaggio di conferma
+
+Su WhatsApp tieni premuto il messaggio, scegli «Copia» e incollalo qui.
+
+Non riconosco una risposta dell’invito. Incolla il messaggio intero, da «Ciao Ivan e Jessica!» in giù. Se la risposta è scritta a mano, apri l’invito dalla lista e compila tu i campi.
+
+Annulla
+Registra la risposta
+
+=== RIEPILOGO: SITUAZIONE ===
+Lista degli invitati di Ivan e Jessica
+Situazione al 5 dicembre 2026
+
+Inviti in lista: 12
+Inviti mandati: 8
+Risposte arrivate: 5 (4 sì, 1 no)
+In attesa di risposta: 3
+Da mandare: 4
+
+Adulti confermati: 8
+Bambini confermati: 3
+Persone confermate: 11
+Stima con chi deve ancora rispondere: 19 adulti e 8 bambini
+
+Allergie e intolleranze:
+- Mario Rossi e Lucia Bianchi: glutine
+- Pietro e Rosa: lattosio, frutta a guscio
+
+=== RIEPILOGO: PER IL RISTORANTE ===
+Matrimonio di Ivan e Jessica, sabato 26 giugno 2027
+
+Adulti: 8
+Bambini: 3
+Totale: 11 persone
+
+Allergie e intolleranze:
+- Mario Rossi e Lucia Bianchi: glutine
+- Pietro e Rosa: lattosio, frutta a guscio
+
+Mancano ancora 7 risposte: i numeri possono cambiare.
+
+=== PROMEMORIA SU WHATSAPP (Cari Mario e Lucia) ===
+Cari Mario e Lucia,
+un piccolo promemoria per il nostro matrimonio di sabato 26 giugno 2027: ci farebbe piacere sapere se ci sarete.
+
+Potete rispondere dall’invito, qui:
+https://ivan-ava.github.io/matrimonio/#cari-mario-e-lucia
+
+Vi chiediamo una risposta entro lunedì 31 maggio.
+Un abbraccio,
+Ivan e Jessica
+
+=== PROMEMORIA SU WHATSAPP (Cara zia Anna) ===
+Cara zia Anna,
+un piccolo promemoria per il nostro matrimonio di sabato 26 giugno 2027: ci farebbe piacere sapere se ci sarai.
+
+Puoi rispondere dall’invito, qui:
+https://ivan-ava.github.io/matrimonio/#cara-zia-anna
+
+Ti chiediamo una risposta entro lunedì 31 maggio.
+Un abbraccio,
+Ivan e Jessica
+
+=== PROMEMORIA DOPO IL 31 MAGGIO (Cari Mario e Lucia) ===
+Cari Mario e Lucia,
+un piccolo promemoria per il nostro matrimonio di sabato 26 giugno 2027: ci farebbe piacere sapere se ci sarete.
+
+Potete rispondere dall’invito, qui:
+https://ivan-ava.github.io/matrimonio/#cari-mario-e-lucia
+
+Ci servirebbe una risposta appena potete.
+Un abbraccio,
+Ivan e Jessica
+
+=== AVVISO FUORI DA CLAUDE ===
+Questa lista si apre solo da Claude
+La lista è salvata nella pagina su Claude. Aprila da Claude, con l’account di Ivan o con quello di chi l’ha ricevuta per modificarla.
+
+=== AVVISO SENZA PERMESSO ===
+Questa lista è privata
+La vedono e la aggiornano solo Ivan e Jessica.

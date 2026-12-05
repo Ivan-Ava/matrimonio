@@ -1,0 +1,1913 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ivan &amp; Jessica · Lista degli invitati</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5a1022">
+<link rel="icon" href="@@FAVICON@@">
+<style>
+/* VOICE: tenero ed elegante come l'invito, ordinato come un registro: poche tinte, filetti sottili, molta aria.
+   IDEA: il registro degli ospiti su cartoncino bianco con filetto d'oro, gemello dell'invito e della sua busta.
+   PICTURE: la lista stessa; in cima il cartiglio dei totali, numeri grandi bordeaux tra filetti d'oro e la barra delle risposte.
+   COLOUR: avorio #f3ece3, carta bianca, bordeaux #6e1427, oro #8a6427 e #b08a43, filo #dcc9a6; di notte fondo bordeaux #1b0910.
+   TYPE: Pinyon Script per «Ivan & Jessica», Cormorant Garamond per tutto il resto, cifre allineate.
+   LAYOUT: computer: totali in una riga, quattro comandi, poi il foglio a colonne; telefono: totali 2×2, comandi 2×2, una scheda per invito. */
+/*@@FONTS@@*/
+:root{
+  color-scheme:light;
+  --fondo:#f3ece3;--fondo2:#e9dfd2;--fuori:#5b4a4d;--fuori-titolo:#6e1427;--vetro:rgba(255,255,255,.55);
+  --carta:#ffffff;--carta2:#fffdfa;--crema:#fcf8f3;--inchiostro:#2a1c1f;--inchiostro2:#57474a;--tenue:#6f5f62;--spento:#a3928f;
+  --bordeaux:#6e1427;--bordeaux2:#4a0b19;--rosa:#f8eef0;--grigio:#efe7e3;--no:#cdbab4;
+  --oro:#8a6427;--oro2:#b08a43;--oro3:#e6d29b;--filo:#dcc9a6;--filo2:#ece1ce;--campo:#d6c3a2;
+  --ombra:0 1px 2px rgba(70,35,25,.06),0 12px 34px rgba(70,35,25,.11);
+  --serif:'Cormorant Garamond','Cormorant',Garamond,'Times New Roman',serif;
+  --corsivo:'Pinyon Script','Snell Roundhand','Apple Chancery',cursive;
+  --lamina:linear-gradient(100deg,#7d5b22 0%,#b08a43 22%,#e7d29a 44%,#c9a457 60%,#9c7531 80%,#d9bd78 100%);
+  --lamina-scura:linear-gradient(100deg,#6f4f1c 0%,#a07a35 22%,#d6bb76 44%,#b18c45 60%,#8a6629 80%,#c2a05c 100%);
+  --lamina-fuori:var(--lamina-scura);
+  --bagliore:rgba(255,255,255,.62);
+}
+:root[data-theme=dark]{--fondo:#1b0910;--fondo2:#26101a;--fuori:#ead9cf;--fuori-titolo:#f6e9dc;--vetro:rgba(255,255,255,.07);--bagliore:rgba(122,23,48,.5);--lamina-fuori:var(--lamina);--ombra:0 1px 2px rgba(0,0,0,.35),0 16px 44px rgba(0,0,0,.5)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--fondo:#1b0910;--fondo2:#26101a;--fuori:#ead9cf;--fuori-titolo:#f6e9dc;--vetro:rgba(255,255,255,.07);--bagliore:rgba(122,23,48,.5);--lamina-fuori:var(--lamina);--ombra:0 1px 2px rgba(0,0,0,.35),0 16px 44px rgba(0,0,0,.5)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+*{box-sizing:border-box;min-width:0}
+*,*::before,*::after{font-variant-numeric:lining-nums!important}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html.modale{overflow:hidden}
+body{margin:0;min-height:100vh;background:radial-gradient(1100px 600px at 50% 0,var(--bagliore),transparent 72%) no-repeat,linear-gradient(var(--fondo),var(--fondo2)) var(--fondo2);color:var(--inchiostro);font:500 18px/1.5 var(--serif);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--bordeaux);text-decoration-color:rgba(110,20,39,.35);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--bordeaux);outline-offset:3px;border-radius:6px}
+p,h1,h2,h3,ul,ol,dl,dd{margin:0}
+h1,h2,h3{font-weight:600}
+.nascosto{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.fuori-vista{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none}
+.pagina{max-width:1180px;margin:0 auto;padding:max(14px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(34px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+.carta{position:relative;background:var(--carta);border-radius:3px;box-shadow:var(--ombra);padding:clamp(22px,4vw,36px) clamp(16px,4vw,38px);margin:0 0 14px}
+.carta::before{content:"";position:absolute;inset:8px;border:1px solid var(--filo);pointer-events:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:10px 18px;border-radius:999px;border:1px solid var(--oro2);background:#fff;color:var(--bordeaux);font:600 17.5px/1.15 var(--serif);letter-spacing:.01em;text-decoration:none;text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s,border-color .2s,transform .15s}
+.btn:hover{background:#fbf5f1}
+.btn:active{transform:translateY(1px)}
+.btn.primario{background:var(--bordeaux);border-color:var(--bordeaux);color:#fff}
+.btn.primario:hover{background:var(--bordeaux2);border-color:var(--bordeaux2)}
+.btn[disabled]{opacity:.45;cursor:default;transform:none}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.piccolo{min-height:44px;padding:6px 14px;font-size:16.5px}
+.link{background:none;border:0;padding:0;font:inherit;color:var(--bordeaux);text-decoration:underline;text-decoration-color:rgba(110,20,39,.4);text-underline-offset:3px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="pagina">
+
+<style>
+.testa{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:0 14px;padding:2px 2px 16px;color:var(--fuori)}
+.testa .sigillo-svg{width:clamp(54px,12vw,70px);height:auto;filter:drop-shadow(0 4px 8px rgba(42,5,16,.18))}
+.testa h1{font:600 clamp(31px,6.6vw,44px)/1.05 var(--serif);color:var(--fuori-titolo);letter-spacing:-.01em;text-wrap:balance}
+.sotto-titolo{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;margin-top:2px}
+.firma{font:400 clamp(25px,5.6vw,31px)/1.3 var(--corsivo);background:var(--lamina-fuori);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .3em 0 .12em;margin-left:-.12em}
+.data-nozze{font:italic 500 17px/1.3 var(--serif);white-space:nowrap}
+.sync{display:inline-flex;align-items:center;gap:8px;font:500 15.5px/1.2 var(--serif);color:var(--fuori);background:var(--vetro);border:1px solid var(--filo);border-radius:999px;padding:7px 13px;align-self:start;margin-top:8px;white-space:nowrap}
+.sync .pallino{width:8px;height:8px;border-radius:50%;background:var(--oro2);flex:none}
+.sync[data-stato=salvo] .pallino{background:var(--bordeaux);animation:pulsa 1s ease-in-out infinite alternate}
+.sync[data-stato=errore] .pallino{background:#b3261e}
+.sync[data-stato=carico] .pallino{background:var(--spento)}
+@keyframes pulsa{from{opacity:.35}to{opacity:1}}
+@media (max-width:620px){.testa{grid-template-columns:auto minmax(0,1fr)}.sync{grid-column:2;justify-self:start;font-size:15px;padding:5px 12px}}
+</style>
+<header class="testa">
+  @@SIGILLO@@
+  <div class="testa-testi">
+    <h1>Lista degli invitati</h1>
+    <p class="sotto-titolo"><span class="firma">Ivan &amp; Jessica</span><span class="data-nozze">sabato 26 giugno 2027</span></p>
+  </div>
+  <p class="sync" id="sync" data-stato="carico" role="status"><span class="pallino" aria-hidden="true"></span><span id="syncTesto">Apro la lista…</span></p>
+</header>
+
+<style>
+.cifre{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));text-align:center}
+.cifra{padding:4px 8px 8px;border-left:1px solid var(--filo)}
+.cifra:first-child{border-left:0}
+.cifra .n{display:block;font:600 clamp(42px,8.4vw,62px)/1 var(--serif);color:var(--bordeaux);font-variant-numeric:lining-nums tabular-nums!important;white-space:nowrap}
+.cifra .di{font:italic 500 clamp(17px,3.4vw,21px)/1 var(--serif);color:var(--oro);margin-left:.28em}
+.cifra .l{display:block;font:500 16.5px/1.25 var(--serif);color:var(--inchiostro2);margin-top:8px;text-wrap:balance}
+@media (max-width:640px){.cifre{grid-template-columns:1fr 1fr}.cifra:nth-child(3){border-left:0}.cifra:nth-child(n+3){border-top:1px solid var(--filo);padding-top:14px;margin-top:8px}}
+.barra{display:flex;height:12px;border-radius:999px;overflow:hidden;margin:22px auto 12px;max-width:760px;background:repeating-linear-gradient(135deg,#f7f1e7 0 5px,#ede1cc 5px 10px);box-shadow:inset 0 0 0 1px var(--filo)}
+.barra span{display:block;height:100%;width:0;transition:width .8s cubic-bezier(.2,.7,.2,1)}
+.b-si{background:var(--bordeaux)}
+.b-no{background:var(--no)}
+.b-attesa{background:var(--lamina)}
+.legenda{list-style:none;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;font:500 16.5px/1.3 var(--serif);color:var(--inchiostro2)}
+.legenda li{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.pt{display:inline-block;width:11px;height:11px;border-radius:50%;flex:none}
+.pt.si{background:var(--bordeaux)}
+.pt.no{background:var(--no)}
+.pt.attesa{background:var(--lamina)}
+.pt.mandare{background:repeating-linear-gradient(135deg,#f7f1e7 0 2px,#e1d1b6 2px 4px);box-shadow:inset 0 0 0 1px var(--filo)}
+.pt.allergie{background:#fff;box-shadow:inset 0 0 0 2px var(--bordeaux)}
+.legenda .link{padding:10px 4px;margin:-10px -4px}
+.stima,.scadenza{text-align:center;font:italic 500 17px/1.45 var(--serif);color:var(--inchiostro2);margin:12px auto 0;max-width:62ch;text-wrap:balance}
+.scadenza strong,.stima strong{font-style:normal;font-weight:600;color:var(--bordeaux)}
+.comandi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 14px}
+@media (max-width:720px){.comandi{grid-template-columns:1fr 1fr}}
+@media (max-width:440px){.comandi .btn:nth-child(-n+2){grid-column:1/-1}}
+.comandi .btn{padding-left:12px;padding-right:12px}
+</style>
+<section class="carta totali" aria-labelledby="tTot">
+  <h2 class="nascosto" id="tTot">Totali</h2>
+  <div class="cifre">
+    <p class="cifra"><span class="n"><span id="tMandati">–</span><span class="di" id="tMandatiDi"></span></span><span class="l" id="tMandatiL">inviti mandati</span></p>
+    <p class="cifra"><span class="n"><span id="tRisposte">–</span><span class="di" id="tRisposteDi"></span></span><span class="l" id="tRisposteL">risposte arrivate</span></p>
+    <p class="cifra"><span class="n" id="tAdulti">–</span><span class="l" id="tAdultiL">adulti confermati</span></p>
+    <p class="cifra"><span class="n" id="tBambini">–</span><span class="l" id="tBambiniL">bambini confermati</span></p>
+  </div>
+  <div class="barra" id="barra" role="img" aria-label="Risposte"><span class="b-si" id="bSi"></span><span class="b-no" id="bNo"></span><span class="b-attesa" id="bAttesa"></span></div>
+  <ul class="legenda">
+    <li><i class="pt si" aria-hidden="true"></i><span id="lSi">0 sì</span></li>
+    <li><i class="pt no" aria-hidden="true"></i><span id="lNo">0 no</span></li>
+    <li><i class="pt attesa" aria-hidden="true"></i><span id="lAttesa">0 in attesa</span></li>
+    <li><i class="pt mandare" aria-hidden="true"></i><span id="lMandare">0 da mandare</span></li>
+    <li id="lAllergieLi" hidden><i class="pt allergie" aria-hidden="true"></i><button type="button" class="link" id="lAllergie"></button></li>
+  </ul>
+  <p class="stima" id="stima" hidden></p>
+  <p class="scadenza" id="scadenza"></p>
+</section>
+
+<nav class="comandi" aria-label="Comandi">
+  <button type="button" class="btn primario" id="bAggiungi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Aggiungi inviti</button>
+  <button type="button" class="btn" id="bIncolla"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.4a8 8 0 0 1-11.7 7.1L4 20l1.5-4.1A8 8 0 1 1 20 11.4Z"/><path d="M8.5 11.5l2.2 2.2 4.6-4.6"/></svg>Incolla una risposta</button>
+  <button type="button" class="btn" id="bRiepilogo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg>Riepilogo</button>
+  <button type="button" class="btn" id="bExcel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg>Scarica Excel</button>
+</nav>
+
+<style>
+.elenco{padding-top:clamp(20px,3vw,30px)}
+.elenco-testa{display:flex;align-items:baseline;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;margin-bottom:12px}
+.elenco-testa h2{font:600 clamp(25px,4.6vw,30px)/1.1 var(--serif);color:var(--bordeaux)}
+.conteggio{font:italic 500 17px/1.3 var(--serif);color:var(--tenue)}
+.strumenti{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;margin-bottom:10px}
+@media (max-width:560px){.strumenti{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cerca{grid-column:1/-1}}
+@media (max-width:480px){.strumenti{grid-template-columns:minmax(0,1fr)}}
+.cerca{position:relative}
+.cerca svg{position:absolute;left:14px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--tenue);pointer-events:none}
+input[type=text],input[type=search],input[type=tel],input[type=date],input[type=number],select,textarea{width:100%;min-height:48px;font:500 18px/1.35 var(--serif);color:var(--inchiostro);background:var(--carta2);border:1px solid var(--campo);border-radius:12px;padding:11px 14px;-webkit-appearance:none;appearance:none}
+input::placeholder,textarea::placeholder{color:var(--spento);opacity:1}
+input[type=search]::-webkit-search-decoration{-webkit-appearance:none}
+input[type=date]{min-width:0;line-height:1.2}
+input::-webkit-calendar-picker-indicator{opacity:.45;cursor:pointer}
+.cerca input{padding-left:42px}
+select{padding-right:38px;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%238a6427' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:13px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--bordeaux);outline-offset:1px;border-color:transparent}
+textarea{display:block;resize:vertical;min-height:96px}
+.filtri{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 8px;margin:0 -2px 4px}
+.filtri::-webkit-scrollbar{display:none}
+.filtro{flex:none;min-height:44px;padding:6px 16px;border-radius:999px;border:1px solid var(--campo);background:#fff;color:var(--inchiostro2);font:600 16.5px/1 var(--serif);cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.filtro[aria-pressed=true]{background:var(--bordeaux);border-color:var(--bordeaux);color:#fff}
+.intest{display:none}
+.righe{list-style:none;margin:0;padding:0}
+.riga{border-top:1px solid var(--filo2);animation:entra .35s ease both}
+.riga:first-child{border-top:0}
+@keyframes entra{from{opacity:0}to{opacity:1}}
+.apri{display:block;width:100%;margin:0;padding:14px 6px;background:none;border:0;border-radius:10px;font:inherit;color:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.apri:hover{background:var(--crema)}
+.vt{display:none}
+.vc{display:grid;gap:3px}
+.vc-1{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.saluto{font:600 19.5px/1.25 var(--serif);color:var(--inchiostro);overflow-wrap:anywhere}
+.meta,.sotto{font:500 15.5px/1.35 var(--serif);color:var(--tenue)}
+.sotto{display:block;margin-top:1px}
+.numeri{font:600 17px/1.35 var(--serif);color:var(--inchiostro2)}
+.all{font:600 16.5px/1.35 var(--serif);color:var(--bordeaux);overflow-wrap:anywhere}
+.pens{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:italic 500 16.5px/1.4 var(--serif);color:var(--inchiostro2)}
+.nota{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:500 16px/1.4 var(--serif);color:var(--inchiostro2)}
+.nota b{font-weight:600;color:var(--tenue)}
+.trattino{color:var(--spento)}
+.rapida{padding:0 6px 14px}
+.rapida:empty{display:none}
+.rapida .btn{width:100%}
+.solo-pc{display:none}
+.chip{display:inline-flex;align-items:center;min-height:27px;padding:2px 11px;border-radius:999px;font:600 15.5px/1.2 var(--serif);white-space:nowrap;flex:none}
+.chip.si{background:var(--bordeaux);color:#fff}
+.chip.no{background:var(--grigio);color:var(--tenue)}
+.chip.attesa{background:#fbf6ea;color:var(--oro);box-shadow:inset 0 0 0 1px var(--oro2)}
+.chip.mandare{color:var(--tenue);background:repeating-linear-gradient(135deg,#fff 0 4px,#f6efe3 4px 8px);box-shadow:inset 0 0 0 1px var(--filo)}
+@media (min-width:1040px){
+  .intest,.riga{display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:0 8px;align-items:center}
+  .intest{position:sticky;top:0;z-index:2;background:var(--carta);border-bottom:1px solid var(--filo);margin:0 -6px;padding:0 6px}
+  .vt,.vt-h{display:grid;grid-template-columns:minmax(0,2.1fr) 92px 114px 56px 66px minmax(0,1.15fr) minmax(0,1.5fr);gap:0 14px;align-items:start}
+  .vt .sotto{white-space:normal}
+  .rapida:empty{display:block}
+  .vt-h{padding:10px 6px;font:600 15px/1.25 var(--serif);color:var(--tenue)}
+  .vt-h .num,.vt .num{text-align:right}
+  .vt .num{font:600 18px/1.3 var(--serif);color:var(--inchiostro2);font-variant-numeric:lining-nums tabular-nums!important}
+  .vt>span{font-size:17px;line-height:1.35}
+  .vt .t-invio,.vt .t-risp{white-space:nowrap}
+  .vc{display:none}
+  .apri{padding:12px 6px}
+  .rapida{padding:0}
+  .solo-pc{display:inline}
+  .solo-tel{display:none}
+}
+.vuoto{text-align:center;padding:6px 4px 4px}
+.vuoto .rametto{display:block;width:min(220px,62%);height:auto;margin:2px auto 14px}
+.vuoto-titolo{font:600 25px/1.2 var(--serif);color:var(--bordeaux);margin-bottom:14px}
+.passi{list-style:none;padding:0;display:grid;gap:12px;max-width:560px;margin:0 auto 20px;text-align:left}
+.passi li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start;font-size:18px;line-height:1.45;color:var(--inchiostro2)}
+.passi strong{color:var(--bordeaux);font-weight:600}
+.foglia-elenco{width:22px;height:18px;margin-top:5px}
+.messaggio-lista{text-align:center;padding:24px 8px;font:italic 500 18px/1.45 var(--serif);color:var(--tenue)}
+.avviso-pagina{background:var(--rosa);border-radius:14px;padding:16px 18px;font:500 17.5px/1.5 var(--serif);color:var(--inchiostro2);text-align:center}
+.avviso-pagina strong{display:block;color:var(--bordeaux);font-size:20px;margin-bottom:4px}
+.piede{text-align:center;color:var(--fuori);font:italic 500 16.5px/1.5 var(--serif);padding:8px 12px 0;max-width:640px;margin:0 auto;text-wrap:balance}
+.piede .versione{font-style:normal;font-size:14.5px;opacity:.8;margin-top:6px}
+</style>
+<section class="carta elenco" aria-labelledby="tElenco">
+  <div class="elenco-testa">
+    <h2 id="tElenco">Inviti</h2>
+    <p class="conteggio" id="conteggio" aria-live="polite"></p>
+  </div>
+  <div class="strumenti" id="strumenti">
+    <div class="cerca"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg><input id="cerca" type="search" placeholder="Cerca un nome" aria-label="Cerca un nome" autocomplete="off" spellcheck="false"></div>
+    <select id="ordine" aria-label="Ordine della lista">
+      <option value="aggiunti">In ordine di aggiunta</option>
+      <option value="nome">Per nome</option>
+      <option value="invio">Per data di invio</option>
+      <option value="stato">Per risposta</option>
+    </select>
+    <select id="gruppo" aria-label="Gruppo" hidden></select>
+  </div>
+  <div class="filtri" id="filtri" role="group" aria-label="Mostra">
+    <button type="button" class="filtro" data-filtro="tutti" aria-pressed="true">Tutti</button>
+    <button type="button" class="filtro" data-filtro="mandare" aria-pressed="false">Da mandare</button>
+    <button type="button" class="filtro" data-filtro="attesa" aria-pressed="false">In attesa</button>
+    <button type="button" class="filtro" data-filtro="si" aria-pressed="false">Sì</button>
+    <button type="button" class="filtro" data-filtro="no" aria-pressed="false">No</button>
+    <button type="button" class="filtro" data-filtro="allergie" aria-pressed="false">Con allergie</button>
+  </div>
+  <div class="intest" id="intest" aria-hidden="true">
+    <span class="vt-h"><span>Saluto e nomi</span><span>Invio</span><span>Risposta</span><span class="num">Adulti</span><span class="num">Bambini</span><span>Allergie o intolleranze</span><span>Note</span></span><span></span>
+  </div>
+  <ul class="righe" id="righe" aria-labelledby="tElenco"></ul>
+  <div class="vuoto" id="vuoto" hidden>
+    @@RAMETTO@@
+    <p class="vuoto-titolo">La lista è ancora vuota</p>
+    <ul class="passi">
+      <li>@@FOGLIA@@<p><strong>Aggiungi gli inviti</strong> con il saluto davanti, come in «Crea i link personali»: anche tutti insieme, uno per riga.</p></li>
+      <li>@@FOGLIA@@<p><strong>Mandali da qui</strong> su WhatsApp: il messaggio è già scritto e la data di invio si segna da sola.</p></li>
+      <li>@@FOGLIA@@<p><strong>Incolla le risposte</strong> che arrivano: la pagina le legge, trova l’invito giusto e aggiorna i totali.</p></li>
+    </ul>
+    <button type="button" class="btn primario" id="bPrimi">Aggiungi i primi inviti</button>
+  </div>
+  <p class="messaggio-lista" id="nessuno" hidden>Nessun invito corrisponde. <button type="button" class="link" id="bAzzera">Mostra tutti</button></p>
+  <p class="messaggio-lista" id="caricamento">Apro la lista…</p>
+  <div class="avviso-pagina" id="avvisoPagina" hidden></div>
+</section>
+<datalist id="gruppi"></datalist>
+
+<footer class="piede">
+  <p>Questa pagina è privata: la vede solo chi ha il vostro permesso. Ogni modifica si salva da sola ed è subito uguale su telefono e computer.</p>
+  <p class="versione">Lista degli invitati · versione 2</p>
+</footer>
+</div>
+
+<style>
+dialog.foglio{border:0;padding:0;margin:auto;width:min(680px,calc(100% - 28px));max-width:none;max-height:calc(100% - 28px);border-radius:8px;background:var(--carta);color:var(--inchiostro);box-shadow:0 30px 90px rgba(25,4,10,.5);overflow:hidden}
+dialog.foglio[open]{display:flex;flex-direction:column}
+dialog.foglio::backdrop{background:rgba(32,7,14,.6)}
+.f-testa{display:flex;align-items:flex-start;gap:12px;padding:18px 16px 14px 22px;border-bottom:1px solid var(--filo);flex:none}
+.f-titoli{flex:1}
+.f-testa h2{font:600 clamp(24px,5vw,29px)/1.15 var(--serif);color:var(--bordeaux);text-wrap:balance;overflow-wrap:anywhere}
+.f-sopra{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:6px;font:500 15px/1.2 var(--serif);color:var(--tenue)}
+.chiudi{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--filo);background:#fff;color:var(--inchiostro2);display:grid;place-items:center;cursor:pointer;padding:0}
+.chiudi svg{width:18px;height:18px}
+.f-corpo{flex:1;overflow-y:auto;padding:18px 22px 6px;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.f-piede{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:flex-end;padding:12px 18px max(12px,env(safe-area-inset-bottom));border-top:1px solid var(--filo);background:var(--carta2)}
+.f-piede .spingi{margin-right:auto}
+@media (max-width:600px){dialog.foglio{width:100%;height:100%;max-height:100%;margin:0;border-radius:0}.f-testa{padding-top:max(16px,env(safe-area-inset-top))}.f-corpo{padding:16px 16px 6px}.f-testa{padding-left:16px}.f-piede{padding-left:14px;padding-right:14px}}
+.sez{padding:2px 0 18px;margin-bottom:18px;border-bottom:1px solid var(--filo2)}
+.sez:last-child{border-bottom:0;margin-bottom:0}
+.sez h3{font:600 21px/1.2 var(--serif);color:var(--bordeaux);margin-bottom:12px}
+.campo{margin:0 0 14px}
+.campo>label,.campo legend,.etichetta{display:block;font:600 16.5px/1.3 var(--serif);color:var(--inchiostro);margin-bottom:6px}
+.facolt{font-weight:500;color:var(--tenue)}
+.aiuto{font:500 15.5px/1.4 var(--serif);color:var(--tenue);margin-top:6px}
+.due{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}
+@media (max-width:520px){.due{grid-template-columns:minmax(0,1fr)}}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{padding:0}
+.pillole{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pillole.coppia{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pillola{position:relative;display:block}
+.pillola input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.pillola span{display:flex;align-items:center;justify-content:center;min-height:48px;padding:6px 10px;border:1px solid var(--campo);border-radius:999px;font:600 16.5px/1.15 var(--serif);color:var(--inchiostro2);text-align:center;text-wrap:balance;transition:background .2s,color .2s,border-color .2s}
+.pillola input:checked+span{background:var(--bordeaux);border-color:var(--bordeaux);color:#fff}
+.pillola input:focus-visible+span{outline:2px solid var(--bordeaux);outline-offset:3px}
+.contatori{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:14px}
+@media (max-width:440px){.contatori{grid-template-columns:minmax(0,1fr)}}
+.contatore{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--filo2);border-radius:14px;padding:7px 7px 7px 14px}
+.contatore .etichetta{margin:0}
+.etichetta .sotto{font-size:14.5px}
+.ctl{display:flex;align-items:center;gap:6px;flex:none}
+.ctl button{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--oro2);background:#fff;color:var(--bordeaux);font:600 24px/1 var(--serif);cursor:pointer;display:grid;place-items:center;padding:0;-webkit-tap-highlight-color:transparent}
+.ctl input{width:52px;min-height:44px;text-align:center;padding:6px 4px;font-weight:600;font-size:21px;border-radius:10px;-moz-appearance:textfield;appearance:textfield}
+.ctl input::-webkit-outer-spin-button,.ctl input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.come{background:var(--crema);border:1px solid var(--filo2);border-radius:14px;padding:12px 14px;margin-top:8px}
+.come-saluto{font:italic 500 20px/1.35 var(--serif);color:var(--bordeaux);overflow-wrap:anywhere}
+.come-per{font:500 15.5px/1.4 var(--serif);color:var(--tenue);margin-top:2px}
+.avvisi p,.errore{font:500 15.5px/1.4 var(--serif);color:var(--bordeaux2);background:var(--rosa);border-radius:10px;padding:8px 11px;margin-top:8px}
+.link-pers{font:500 15px/1.4 var(--serif);color:var(--tenue);overflow-wrap:anywhere;margin-top:10px}
+.data-riga{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center}
+.data-riga .btn{min-height:48px;padding:6px 14px;font-size:16.5px}
+.azioni-invio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.azioni-invio .primario{grid-column:1/-1}
+.azioni-invio .btn{padding-left:10px;padding-right:10px;font-size:16.5px}
+@media (max-width:560px){.azioni-invio{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.azioni-invio .btn:last-child{grid-column:1/-1}}
+.nota-viva{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font:500 15.5px/1.4 var(--serif);color:var(--oro);margin-top:10px}
+.incolla{border:1px solid var(--filo2);border-radius:14px;margin-bottom:14px;background:var(--crema)}
+.incolla summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;font:600 17px/1.2 var(--serif);color:var(--bordeaux)}
+.incolla summary::-webkit-details-marker{display:none}
+.incolla summary svg{width:19px;height:19px;flex:none}
+.incolla[open] summary{border-bottom:1px solid var(--filo2)}
+.incolla-corpo{padding:12px 14px 14px}
+.letto{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;background:var(--crema);border:1px solid var(--filo2);border-radius:14px;padding:14px 16px;margin-top:12px}
+.letto dt{font:500 15.5px/1.4 var(--serif);color:var(--tenue)}
+.letto dd{font:600 17px/1.4 var(--serif);color:var(--inchiostro);overflow-wrap:anywhere;white-space:pre-line}
+.ok{font:500 15.5px/1.4 var(--serif);color:var(--oro);margin-top:8px}
+.conferma-elimina{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:600 16.5px/1.3 var(--serif);color:var(--bordeaux2)}
+.anteprima-aggiungi{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.anteprima-aggiungi li{border:1px solid var(--filo2);border-radius:14px;padding:10px 13px}
+.anteprima-aggiungi .come-saluto{font-size:19px}
+.anteprima-aggiungi li.doppio{opacity:.62}
+.salvato{font:italic 500 15px/1.2 var(--serif);color:var(--oro);white-space:nowrap}
+.testo-riepilogo{white-space:pre-wrap;font:500 17.5px/1.5 var(--serif);background:var(--crema);border:1px solid var(--filo2);border-radius:14px;padding:14px 16px;margin-top:14px;overflow-wrap:anywhere}
+.toast{position:fixed;left:50%;bottom:max(18px,calc(env(safe-area-inset-bottom) + 12px));z-index:1000;display:flex;align-items:center;gap:12px;width:max-content;max-width:min(560px,calc(100% - 24px));padding:10px 10px 10px 18px;border-radius:16px;background:#2a1c1f;color:#fff;font:500 16.5px/1.35 var(--serif);box-shadow:0 14px 40px rgba(20,4,8,.35);transform:translate(-50%,16px);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.toast.su{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast button{flex:none;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;font:600 16px/1 var(--serif);cursor:pointer}
+</style>
+
+<dialog class="foglio" id="dScheda" aria-labelledby="sTitolo">
+  <header class="f-testa">
+    <div class="f-titoli">
+      <p class="f-sopra"><span class="chip mandare" id="sChip">Da mandare</span><span class="salvato" id="sSalvato" aria-live="polite"></span></p>
+      <h2 id="sTitolo">Invito</h2>
+    </div>
+    <button type="button" class="chiudi" data-chiudi aria-label="Chiudi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </header>
+  <div class="f-corpo">
+    <section class="sez" aria-labelledby="sH1">
+      <h3 id="sH1">Invito</h3>
+      <div class="campo">
+        <label for="sTesto">Saluto e nomi</label>
+        <input id="sTesto" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="120">
+        <div class="come"><p class="come-saluto" id="sComeSaluto"></p><p class="come-per" id="sComePer"></p></div>
+        <div class="avvisi" id="sAvvisi"></div>
+        <p class="aiuto" id="sNotaInviato" hidden>Questo invito è già stato mandato: se cambi saluto e nomi cambia anche il link.</p>
+      </div>
+      <div class="due">
+        <div class="campo"><label for="sGruppo">Gruppo <span class="facolt">(facoltativo)</span></label><input id="sGruppo" type="text" list="gruppi" autocomplete="off" maxlength="60" placeholder="Per esempio Amici"></div>
+        <div class="campo"><label for="sTelefono">Telefono <span class="facolt">(facoltativo)</span></label><input id="sTelefono" type="tel" inputmode="tel" autocomplete="off" maxlength="40" placeholder="Numero di cellulare"><p class="aiuto" id="sTelAiuto">Con il numero, WhatsApp apre subito la chat giusta.</p></div>
+      </div>
+      <p class="etichetta">Posti previsti <span class="facolt">(per la stima, prima della risposta)</span></p>
+      <div class="contatori">
+        <div class="contatore"><label class="etichetta" for="sPrevAdulti">Adulti</label><div class="ctl"><button type="button" data-campo="prevAdulti" data-passo="-1" aria-label="Un adulto previsto in meno">−</button><input id="sPrevAdulti" type="number" inputmode="numeric" min="0" max="20"><button type="button" data-campo="prevAdulti" data-passo="1" aria-label="Un adulto previsto in più">+</button></div></div>
+        <div class="contatore"><label class="etichetta" for="sPrevBambini">Bambini</label><div class="ctl"><button type="button" data-campo="prevBambini" data-passo="-1" aria-label="Un bambino previsto in meno">−</button><input id="sPrevBambini" type="number" inputmode="numeric" min="0" max="20"><button type="button" data-campo="prevBambini" data-passo="1" aria-label="Un bambino previsto in più">+</button></div></div>
+      </div>
+    </section>
+    <section class="sez" aria-labelledby="sH2">
+      <h3 id="sH2">Invio</h3>
+      <label class="etichetta" for="sInviato">Data di invio</label>
+      <div class="data-riga"><input id="sInviato" type="date"><button type="button" class="btn" id="sOggi">Oggi</button><button type="button" class="btn" id="sTogli">Togli</button></div>
+      <div class="azioni-invio">
+        <a class="btn primario" id="sWa" href="https://wa.me/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.4a8 8 0 0 1-11.7 7.1L4 20l1.5-4.1A8 8 0 1 1 20 11.4Z"/></svg>Invia su WhatsApp</a>
+        <button type="button" class="btn" id="sCopiaMsg">Copia il messaggio</button>
+        <button type="button" class="btn" id="sCopiaLink">Copia il link</button>
+        <a class="btn" id="sGuarda" href="https://ivan-ava.github.io/matrimonio/" target="_blank" rel="noopener">Guarda l’invito</a>
+      </div>
+      <p class="nota-viva" id="sNotaInvio" hidden><span id="sNotaInvioTesto"></span><button type="button" class="link" id="sNotaInvioAzione"></button></p>
+      <p class="link-pers" id="sLink"></p>
+      <div id="sPromBox" hidden>
+        <a class="btn" id="sProm" href="https://wa.me/" target="_blank" rel="noopener" style="width:100%;margin-top:12px"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7.5V12l3 2"/><circle cx="12" cy="12" r="8.5"/></svg>Manda un promemoria</a>
+        <p class="aiuto" id="sPromData"></p>
+      </div>
+    </section>
+    <section class="sez" aria-labelledby="sH3">
+      <h3 id="sH3">Risposta</h3>
+      <details class="incolla" id="sIncollaBox">
+        <summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.4a8 8 0 0 1-11.7 7.1L4 20l1.5-4.1A8 8 0 1 1 20 11.4Z"/><path d="M8.5 11.5l2.2 2.2 4.6-4.6"/></svg>Incolla la risposta di WhatsApp</summary>
+        <div class="incolla-corpo">
+          <label class="nascosto" for="sIncolla">Messaggio di risposta</label>
+          <textarea id="sIncolla" rows="4" placeholder="Incolla qui il messaggio che inizia con «Ciao Ivan e Jessica!»"></textarea>
+          <p class="aiuto" id="sIncollaEsito">I campi qui sotto si compilano da soli.</p>
+        </div>
+      </details>
+      <p class="ok" id="sIncollaOk" role="status" hidden></p>
+      <fieldset class="campo">
+        <legend class="nascosto">La risposta</legend>
+        <div class="pillole">
+          <label class="pillola"><input type="radio" name="sRisposta" value=""><span>Non ancora</span></label>
+          <label class="pillola"><input type="radio" name="sRisposta" value="si"><span>Sì, con gioia</span></label>
+          <label class="pillola"><input type="radio" name="sRisposta" value="no"><span>Purtroppo no</span></label>
+        </div>
+      </fieldset>
+      <div id="sSeRisposta">
+        <div class="due">
+          <div class="campo"><label for="sRispostaIl">Data della risposta</label><input id="sRispostaIl" type="date"></div>
+          <div class="campo"><label for="sNome">Nome e cognome</label><input id="sNome" type="text" autocomplete="off" autocapitalize="words" maxlength="120"></div>
+        </div>
+        <div id="sSeSi">
+          <div class="contatori">
+            <div class="contatore"><label class="etichetta" for="sAdulti">Adulti <span class="sotto">in tutto</span></label><div class="ctl"><button type="button" data-campo="adulti" data-passo="-1" aria-label="Un adulto in meno">−</button><input id="sAdulti" type="number" inputmode="numeric" min="0" max="20"><button type="button" data-campo="adulti" data-passo="1" aria-label="Un adulto in più">+</button></div></div>
+            <div class="contatore"><label class="etichetta" for="sBambini">Bambini</label><div class="ctl"><button type="button" data-campo="bambini" data-passo="-1" aria-label="Un bambino in meno">−</button><input id="sBambini" type="number" inputmode="numeric" min="0" max="20"><button type="button" data-campo="bambini" data-passo="1" aria-label="Un bambino in più">+</button></div></div>
+          </div>
+          <div class="campo"><label for="sAltri">Nomi degli altri adulti <span class="facolt">(facoltativo)</span></label><input id="sAltri" type="text" autocomplete="off" autocapitalize="words" maxlength="300"></div>
+          <div class="campo"><label for="sAllergie">Allergie o intolleranze</label><input id="sAllergie" type="text" autocomplete="off" maxlength="300" placeholder="Nessuna"></div>
+        </div>
+        <div class="campo"><label for="sPensiero">Un pensiero <span class="facolt">(facoltativo)</span></label><textarea id="sPensiero" rows="3" maxlength="2000"></textarea></div>
+      </div>
+    </section>
+    <section class="sez" aria-labelledby="sH4">
+      <h3 id="sH4">Note</h3>
+      <label class="nascosto" for="sNote">Note</label>
+      <textarea id="sNote" rows="3" maxlength="2000" placeholder="Solo per voi: tavolo, regali, cose da ricordare"></textarea>
+    </section>
+  </div>
+  <footer class="f-piede">
+    <button type="button" class="btn piccolo spingi" id="sElimina">Elimina l’invito</button>
+    <p class="conferma-elimina spingi" id="sConferma" hidden><span>Eliminare questo invito?</span><button type="button" class="btn piccolo primario" id="sEliminaSi">Sì, elimina</button><button type="button" class="btn piccolo" id="sEliminaNo">No</button></p>
+    <button type="button" class="btn primario" data-chiudi>Fatto</button>
+  </footer>
+</dialog>
+
+<dialog class="foglio" id="dAggiungi" aria-labelledby="aTitolo">
+  <header class="f-testa">
+    <div class="f-titoli"><h2 id="aTitolo">Aggiungi inviti</h2></div>
+    <button type="button" class="chiudi" data-chiudi aria-label="Chiudi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </header>
+  <div class="f-corpo">
+    <div class="campo">
+      <label for="aNomi">Invitati, uno per riga</label>
+      <textarea id="aNomi" rows="6" spellcheck="false" autocapitalize="words" placeholder="Cari Mario e Lucia&#10;Cara zia Anna&#10;Caro Marco"></textarea>
+      <p class="aiuto">Come in «Crea i link personali»: metti il saluto davanti (Caro, Cara, Cari, Care, Carissimi, Gentile…). Se manca, uso «Cari» per più persone, «Cara famiglia» per una famiglia e solo il nome per una persona.</p>
+    </div>
+    <div class="campo"><label for="aGruppo">Gruppo per tutti <span class="facolt">(facoltativo)</span></label><input id="aGruppo" type="text" list="gruppi" autocomplete="off" maxlength="60" placeholder="Per esempio Famiglia di Jessica"></div>
+    <ul class="anteprima-aggiungi" id="aAnteprima"></ul>
+  </div>
+  <footer class="f-piede">
+    <button type="button" class="btn" data-chiudi>Annulla</button>
+    <button type="button" class="btn primario" id="aAggiungi" disabled>Aggiungi</button>
+  </footer>
+</dialog>
+
+<dialog class="foglio" id="dIncolla" aria-labelledby="rTitolo">
+  <header class="f-testa">
+    <div class="f-titoli"><h2 id="rTitolo">Incolla una risposta</h2></div>
+    <button type="button" class="chiudi" data-chiudi aria-label="Chiudi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </header>
+  <div class="f-corpo">
+    <div class="campo">
+      <label for="rTesto">Messaggio di conferma</label>
+      <textarea id="rTesto" rows="6" placeholder="Ciao Ivan e Jessica!&#10;Rispondo al vostro invito…"></textarea>
+      <p class="aiuto">Su WhatsApp tieni premuto il messaggio, scegli «Copia» e incollalo qui.</p>
+    </div>
+    <div id="rEsito"></div>
+    <div id="rScelta" hidden>
+      <div class="campo" style="margin-top:14px"><label for="rInvito">È la risposta all’invito</label><select id="rInvito"></select></div>
+      <div class="campo"><label for="rData">Data della risposta</label><input id="rData" type="date"></div>
+      <p class="errore" id="rAvviso" hidden></p>
+    </div>
+  </div>
+  <footer class="f-piede">
+    <button type="button" class="btn" data-chiudi>Annulla</button>
+    <button type="button" class="btn primario" id="rRegistra" disabled>Registra la risposta</button>
+  </footer>
+</dialog>
+
+<dialog class="foglio" id="dRiepilogo" aria-labelledby="qTitolo">
+  <header class="f-testa">
+    <div class="f-titoli"><h2 id="qTitolo">Riepilogo</h2></div>
+    <button type="button" class="chiudi" data-chiudi aria-label="Chiudi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </header>
+  <div class="f-corpo">
+    <fieldset>
+      <legend class="nascosto">Tipo di riepilogo</legend>
+      <div class="pillole coppia">
+        <label class="pillola"><input type="radio" name="qTipo" value="situazione" checked><span>Situazione</span></label>
+        <label class="pillola"><input type="radio" name="qTipo" value="ristorante"><span>Per il ristorante</span></label>
+      </div>
+    </fieldset>
+    <p class="testo-riepilogo" id="qTesto"></p>
+  </div>
+  <footer class="f-piede">
+    <button type="button" class="btn" id="qCopia">Copia</button>
+    <a class="btn primario" id="qWa" href="https://wa.me/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.4a8 8 0 0 1-11.7 7.1L4 20l1.5-4.1A8 8 0 1 1 20 11.4Z"/></svg>Invia su WhatsApp</a>
+  </footer>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastTesto"></span><button type="button" id="toastAzione" hidden></button></div>
+
+<script>
+(() => {
+'use strict';
+/*@@FUNZIONI_LINK@@*/
+
+/* ---------- dati fissi ---------- */
+const URL_INVITO = '@@URL_INVITO@@';
+const SCADENZA = '2027-05-31';
+const NOZZE = '2027-06-26';
+const MAX_NUM = 20;
+const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
+const MESI_BREVI = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'];
+const NOMI_STATO = { mandare: 'Da mandare', attesa: 'In attesa', si: 'Sì', no: 'No' };
+const ORDINE_STATO = { mandare: 0, attesa: 1, si: 2, no: 3 };
+const GRUPPI_BASE = ['Famiglia di Ivan', 'Famiglia di Jessica', 'Amici', 'Colleghi'];
+const NESSUNA = ['nessuna', 'nessuno', 'niente', 'nulla', 'no', 'nessuna allergia', 'nessuna intolleranza', 'nessuna allergia o intolleranza'];
+const PROMEMORIA_P = '[SALUTO],\nun piccolo promemoria per il nostro matrimonio di sabato 26 giugno 2027: ci farebbe piacere sapere se ci sarete.\n\nPotete rispondere dall’invito, qui:\n[LINK]\n\n[ENTRO]\nUn abbraccio,\nIvan e Jessica';
+const PROMEMORIA_S = '[SALUTO],\nun piccolo promemoria per il nostro matrimonio di sabato 26 giugno 2027: ci farebbe piacere sapere se ci sarai.\n\nPuoi rispondere dall’invito, qui:\n[LINK]\n\n[ENTRO]\nUn abbraccio,\nIvan e Jessica';
+const ENTRO = { p: 'Vi chiediamo una risposta entro lunedì 31 maggio.', s: 'Ti chiediamo una risposta entro lunedì 31 maggio.' };
+const ENTRO_DOPO = { p: 'Ci servirebbe una risposta appena potete.', s: 'Ci servirebbe una risposta appena puoi.' };
+const ICONA_WA = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.4a8 8 0 0 1-11.7 7.1L4 20l1.5-4.1A8 8 0 1 1 20 11.4Z"/></svg>';
+
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const memoria = {
+  leggi(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  scrivi(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* non disponibile */ } }
+};
+const attesa = ms => new Promise(r => setTimeout(r, ms));
+
+/* ---------- utilità ---------- */
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const due = n => String(n).padStart(2, '0');
+function iso(d) { return d.getFullYear() + '-' + due(d.getMonth() + 1) + '-' + due(d.getDate()); }
+function oggi() { return iso(new Date()); }
+function daIso(s) { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || '')); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
+function dataOk(s) { const d = daIso(s); return d && iso(d) === s ? s : ''; }
+function dataBreve(s) { const d = daIso(s); if (!d) return ''; return d.getDate() + ' ' + MESI_BREVI[d.getMonth()] + (d.getFullYear() !== new Date().getFullYear() ? ' ' + d.getFullYear() : ''); }
+function dataLunga(s) { const d = daIso(s); return d ? d.getDate() + ' ' + MESI[d.getMonth()] + ' ' + d.getFullYear() : ''; }
+/* data con l'articolo giusto: «il 15 nov», «l’8 nov», «il 1° dic», «dell’11 nov», «al 5 dicembre 2026» */
+function conData(prep, s, lunga) {
+  const d = daIso(s);
+  if (!d) return '';
+  const g = d.getDate();
+  const resto = lunga ? MESI[d.getMonth()] + ' ' + d.getFullYear()
+    : MESI_BREVI[d.getMonth()] + (d.getFullYear() !== new Date().getFullYear() ? ' ' + d.getFullYear() : '');
+  if (g === 1) return prep + ' 1° ' + resto;
+  if (g === 8 || g === 11) return { il: 'l’', del: 'dell’', al: 'all’' }[prep] + g + ' ' + resto;
+  return prep + ' ' + g + ' ' + resto;
+}
+function giorniDa(s) { const d = daIso(s); return d ? Math.round((daIso(oggi()) - d) / 864e5) : null; }
+function testo(v, max) { return String(v == null ? '' : v).replace(/\s+/g, ' ').trim().slice(0, max); }
+function testoLungo(v, max) { return String(v == null ? '' : v).replace(/\r\n?/g, '\n').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim().slice(0, max); }
+function numero(v, def) { const n = parseInt(v, 10); return Number.isFinite(n) ? Math.max(0, Math.min(MAX_NUM, n)) : def; }
+function normalizza(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+function nessuna(s) { const n = normalizza(s); return !n || NESSUNA.includes(n); }
+function plurale(n, uno, molti) { return n + ' ' + (n === 1 ? uno : molti); }
+function maiuscolaIniziale(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
+function numeroWa(t) {
+  let d = String(t || '').trim();
+  if (!d) return '';
+  const piu = d.startsWith('+');
+  d = d.replace(/\D/g, '');
+  if (!piu) {
+    if (d.startsWith('00')) d = d.slice(2);
+    else if (/^3\d{8,9}$/.test(d) || /^0\d{5,10}$/.test(d)) d = '39' + d;
+  }
+  return /^\d{8,15}$/.test(d) ? d : '';
+}
+function numeroLeggibile(n) {   // 393281234567 -> +39 328 123 4567
+  const m = /^39(3\d{2})(\d{3})(\d{3,4})$/.exec(n);
+  return m ? '+39 ' + m[1] + ' ' + m[2] + ' ' + m[3] : '+' + n;
+}
+function linkWa(tel, messaggio) { return 'https://wa.me/' + numeroWa(tel) + '?text=' + encodeURIComponent(messaggio); }
+function distanza(a, b) {
+  const v = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    let prec = v[0];
+    v[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const t = v[j];
+      v[j] = Math.min(v[j] + 1, v[j - 1] + 1, prec + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prec = t;
+    }
+  }
+  return v[b.length];
+}
+
+/* ---------- modello: un documento per invito ---------- */
+function pulisci(id, d) {
+  d = d && typeof d === 'object' ? d : {};
+  return {
+    id,
+    testo: testo(d.testo, 120),
+    gruppo: testo(d.gruppo, 60),
+    telefono: testo(d.telefono, 40),
+    prevAdulti: d.prevAdulti == null || d.prevAdulti === '' ? null : numero(d.prevAdulti, null),
+    prevBambini: numero(d.prevBambini, 0),
+    inviato: dataOk(d.inviato),
+    risposta: d.risposta === 'si' || d.risposta === 'no' ? d.risposta : '',
+    rispostaIl: dataOk(d.rispostaIl),
+    nome: testo(d.nome, 120),
+    adulti: numero(d.adulti, 0),
+    bambini: numero(d.bambini, 0),
+    altri: testo(d.altri, 300),
+    allergie: testo(d.allergie, 300),
+    pensiero: testoLungo(d.pensiero, 2000),
+    note: testoLungo(d.note, 2000),
+    promemoria: dataOk(d.promemoria),
+    creato: Number.isFinite(d.creato) ? d.creato : 0
+  };
+}
+/* Saluto, link e messaggio come nella pagina «Crea i link personali» (stesse funzioni dell'invito). */
+function calcolaInvito(testoInvito) {
+  const r = riga(testoInvito);
+  if (!r) return null;
+  const codice = codiceOspite(r.completo);
+  const o = leggiOspite('#' + codice);
+  const link = URL_INVITO + '#' + codice;
+  const messaggio = (r.singolare ? TESTO_S : TESTO_P).split('[SALUTO]').join(r.completo).split('[LINK]').join(link);
+  return {
+    completo: r.completo,
+    singolare: r.singolare,
+    avvisi: r.avvisi,
+    codice,
+    link,
+    messaggio,
+    per: o ? 'per ' + (o.famiglia ? 'la ' + o.nomi.charAt(0).toLowerCase() + o.nomi.slice(1) : o.nomi) : '',
+    nomeAtteso: o ? maiuscolaIniziale(o.nomi) : '',
+    baseAdulti: o && !o.singolare ? 2 : 1
+  };
+}
+function testoPromemoria(x) {
+  const n = x.singolare ? 's' : 'p';
+  const entro = giorniDa(SCADENZA) > 0 ? ENTRO_DOPO[n] : ENTRO[n];
+  return (x.singolare ? PROMEMORIA_S : PROMEMORIA_P).split('[SALUTO]').join(x.completo).split('[LINK]').join(x.link).split('[ENTRO]').join(entro);
+}
+function arricchisci(inv) {
+  const x = calcolaInvito(inv.testo) || {
+    completo: inv.testo || 'Invito senza nome', singolare: true, avvisi: ['Manca il saluto con i nomi.'], codice: '',
+    link: URL_INVITO, messaggio: '', per: '', nomeAtteso: '', baseAdulti: 1
+  };
+  x.stato = inv.risposta || (inv.inviato ? 'attesa' : 'mandare');
+  x.prevAdulti = inv.prevAdulti == null ? x.baseAdulti : inv.prevAdulti;
+  x.prevBambini = inv.prevBambini;
+  x.chiaveNome = parole(x.nomeAtteso || x.completo).join(' ') || normalizza(x.completo);   // «zia Anna» sta sotto la A
+  x.cerca = normalizza([x.completo, inv.testo, inv.nome, inv.altri, inv.gruppo, inv.allergie, inv.note, inv.pensiero].join(' '));
+  x.promemoria = x.messaggio ? testoPromemoria(x) : '';
+  x.conAllergie = x.stato === 'si' && !nessuna(inv.allergie);
+  inv._ = x;
+  return inv;
+}
+function nomeBreve(inv) { return inv.nome || inv._.nomeAtteso || inv._.completo; }
+
+/* ---------- totali ---------- */
+function totali(lista) {
+  const t = { inviti: lista.length, mandati: 0, risposte: 0, si: 0, no: 0, attesa: 0, mandare: 0, adulti: 0, bambini: 0, allergie: 0, stimaA: 0, stimaB: 0 };
+  for (const inv of lista) {
+    const st = inv._.stato;
+    t[st]++;
+    if (st !== 'mandare') t.mandati++;
+    if (st === 'si' || st === 'no') t.risposte++;
+    if (st === 'si') {
+      t.adulti += inv.adulti;
+      t.bambini += inv.bambini;
+      t.stimaA += inv.adulti;
+      t.stimaB += inv.bambini;
+      if (inv._.conAllergie) t.allergie++;
+    } else if (st !== 'no') {
+      t.stimaA += inv._.prevAdulti;
+      t.stimaB += inv._.prevBambini;
+    }
+  }
+  return t;
+}
+
+/* ---------- lettura del messaggio di conferma (formato dell'invito) ---------- */
+const PREFISSI_WA = [
+  /^\[(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{2,4}),?\s+\d{1,2}[:.]\d{2}(?:[:.]\d{2})?(?:\s?[ap]\.?\s?m\.?)?\]\s*[^:\n]{1,80}:\s?/i,
+  /^\[\d{1,2}[:.]\d{2}(?:[:.]\d{2})?(?:\s?[ap]\.?\s?m\.?)?,?\s+(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{2,4})\]\s*[^:\n]{1,80}:\s?/i,
+  /^(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{2,4}),?\s+\d{1,2}[:.]\d{2}(?:[:.]\d{2})?(?:\s?[ap]\.?\s?m\.?)?\s+[-–]\s+[^:\n]{1,80}:\s?/i
+];
+const CHIAVI = [
+  ['nome', /^nome(?:\s+e\s+cognome)?\s*:\s*(.*)$/i],
+  ['presenza', /^presenza\s*:\s*(.*)$/i],
+  ['adulti', /^adulti\s*:\s*(.*)$/i],
+  ['altri', /^altri\s+adulti\s*:\s*(.*)$/i],
+  ['bambini', /^bambini\s*:\s*(.*)$/i],
+  ['allergie', /^allergie(?:\s+o\s+intolleranze)?\s*:\s*(.*)$/i]
+];
+function dataDaParti(g, m, a) {
+  let anno = +a;
+  if (anno < 100) anno += 2000;
+  const d = new Date(anno, +m - 1, +g);
+  return d.getFullYear() === anno && d.getMonth() === +m - 1 && d.getDate() === +g ? iso(d) : '';
+}
+function leggiRisposta(grezzo) {
+  const pulito = String(grezzo || '').replace(/\r\n?/g, '\n').replace(/[​-‏‪-‮⁠-⁩﻿]/g, '').replace(/ /g, ' ');
+  let data = '';
+  let primaPiena = true;
+  const righe = pulito.split('\n').map(r => {
+    const t = r.trim();
+    if (!t) return '';
+    let resto = null;
+    for (let i = 0; i < PREFISSI_WA.length && resto == null; i++) {
+      if (i === 2 && !primaPiena) continue;
+      const m = PREFISSI_WA[i].exec(t);
+      if (m) {
+        resto = t.slice(m[0].length).trim();
+        if (!data) data = dataDaParti(m[1], m[2], m[3]);
+      }
+    }
+    primaPiena = false;
+    return resto == null ? t : resto;
+  });
+  const chiave = r => r.replace(/^[*_~]+/, '').replace(/[*_~]+$/, '');
+  let inizio = 0;
+  righe.forEach((r, i) => { if (CHIAVI[0][1].test(chiave(r))) inizio = i; });
+  const campi = {};
+  let ultima = -1;
+  for (let i = inizio; i < righe.length; i++) {
+    const r = chiave(righe[i]);
+    for (const [nome, re] of CHIAVI) {
+      const m = re.exec(r);
+      if (m && !(nome in campi)) { campi[nome] = m[1].trim(); ultima = i; break; }
+    }
+  }
+  if (!('presenza' in campi) && !('nome' in campi)) return null;
+  const p = normalizza(campi.presenza || '');
+  let presenza = '';
+  if (/^no\b|purtroppo|non (ci )?sar/.test(p)) presenza = 'no';
+  else if (/^si\b|con gioia|ci sar/.test(p)) presenza = 'si';
+  else if ('adulti' in campi) presenza = 'si';
+  if (!presenza) return null;
+  const quanti = s => { const m = /\d+/.exec(s || ''); return m ? Math.min(MAX_NUM, +m[0]) : 0; };
+  const si = presenza === 'si';
+  const pensiero = righe.slice(ultima + 1).join('\n');
+  return {
+    nome: testo(campi.nome, 120),
+    presenza,
+    adulti: si ? quanti(campi.adulti) : 0,
+    bambini: si ? quanti(campi.bambini) : 0,
+    altri: si ? testo(campi.altri, 300) : '',
+    allergie: si && !nessuna(campi.allergie) ? testo(campi.allergie, 300) : '',
+    pensiero: testoLungo(pensiero, 2000),
+    data
+  };
+}
+function datiRisposta(r, data) {
+  return { risposta: r.presenza, rispostaIl: data || r.data || oggi(), nome: r.nome, adulti: r.adulti, bambini: r.bambini, altri: r.altri, allergie: r.allergie, pensiero: r.pensiero };
+}
+
+/* ---------- a quale invito appartiene una risposta ---------- */
+const PAROLE_VUOTE = new Set(['e', 'ed', 'di', 'del', 'della', 'dei', 'de', 'da', 'la', 'il', 'lo', 'i', 'gli', 'le', 'con', 'famiglia', 'fam',
+  'cari', 'care', 'caro', 'cara', 'carissimi', 'carissime', 'carissimo', 'carissima', 'gentile', 'gentili', 'ciao', 'zia', 'zio', 'zie', 'zii',
+  'nonna', 'nonno', 'nonni', 'cugina', 'cugino', 'cugini', 'cugine', 'signor', 'signora', 'signori', 'signore', 'sig', 'sigra', 'dott', 'dottor',
+  'dottore', 'dottoressa', 'amici', 'amico', 'amica', 'amiche', 'figli', 'bambini', 'ragazzi', 'ragazze']);
+function parole(s) { return normalizza(s).split(' ').filter(w => w && !PAROLE_VUOTE.has(w)); }
+function simili(a, b) { return a === b || (a.length >= 5 && b.length >= 5 && Math.abs(a.length - b.length) <= 1 && distanza(a, b) <= 1); }
+function punteggio(inv, nome) {
+  const B = parole(nome);
+  if (!B.length) return 0;
+  let meglio = 0;
+  for (const c of [inv._.nomeAtteso, inv.nome, inv.testo]) {
+    const A = parole(c);
+    if (!A.length) continue;
+    if (A.join(' ') === B.join(' ')) return 1;
+    const comuni = A.filter(a => B.some(b => simili(a, b))).length;
+    meglio = Math.max(meglio, 2 * comuni / (A.length + B.length));   // conta sia i nomi dell'invito sia quelli della risposta (cognomi)
+  }
+  return meglio;
+}
+function trovaInviti(nome) {
+  return [...S.inviti.values()]
+    .map(inv => ({ inv, punti: punteggio(inv, nome) + (inv._.stato === 'attesa' ? 0.02 : inv._.stato === 'mandare' ? 0.01 : 0) }))
+    .sort((a, b) => b.punti - a.punti || a.inv.creato - b.inv.creato);
+}
+
+/* ---------- stato della pagina ---------- */
+const S = {
+  db: null, utente: null, scaricamenti: null,
+  inviti: new Map(), foto: new Map(), caricato: false, solaLettura: false, problema: '',
+  filtro: 'tutti', cerca: '', ordine: 'aggiunti', gruppo: '',
+  apertoId: null, sporchi: new Set(), timer: {}, coda: new Map(), scritture: 0, errore: '', confermato: false, lento: false
+};
+function leggiPreferenze() {
+  try {
+    const p = JSON.parse(memoria.leggi('ij-lista-ui') || '{}');
+    if (['tutti', 'mandare', 'attesa', 'si', 'no', 'allergie'].includes(p.filtro)) S.filtro = p.filtro;
+    if (['aggiunti', 'nome', 'invio', 'stato'].includes(p.ordine)) S.ordine = p.ordine;
+    if (typeof p.gruppo === 'string') S.gruppo = p.gruppo.slice(0, 60);
+  } catch (e) { /* preferenze illeggibili: si riparte da capo */ }
+}
+function salvaPreferenze() { memoria.scrivi('ij-lista-ui', JSON.stringify({ filtro: S.filtro, ordine: S.ordine, gruppo: S.gruppo })); }
+
+/* ---------- archivio su Claude (db) ---------- */
+async function capacita(nome) {
+  for (let i = 0; i < 30 && !(window.claude && typeof window.claude.use === 'function'); i++) await attesa(100);
+  if (!(window.claude && typeof window.claude.use === 'function')) return null;
+  try { return await window.claude.use(nome); } catch (e) { return null; }
+}
+function rifStato() {
+  if (S.problema) return;
+  if (S.errore) return statoSync('errore', 'Non salvato');
+  if (S.scritture > 0) return statoSync('salvo', 'Salvo…');
+  if (S.lento && !S.confermato) return statoSync('errore', S.caricato ? 'Forse non aggiornata' : 'La lista non risponde');
+  if (!S.caricato) return statoSync('carico', 'Apro la lista…');
+  statoSync('ok', navigator.onLine === false ? 'Senza connessione' : 'Tutto salvato');
+}
+function statoSync(stato, testo) {
+  $('#sync').dataset.stato = stato;
+  $('#syncTesto').textContent = testo;
+}
+function erroreScrittura(e) {
+  const c = e && e.code;
+  if (c === 'invalid_argument' || c === 'not_granted') return 'Non riesco a salvare: forse non hai il permesso di modificare la lista.';
+  if (c === 'quota_exceeded') return 'Lo spazio della lista è pieno: elimina gli inviti che non servono.';
+  if (c === 'revoked') return 'La lista non è più raggiungibile da qui: ricarica la pagina.';
+  return 'Non riesco a salvare: controlla la connessione.';
+}
+async function scriviDoc(rif, verbo, dati) {
+  try { return await (verbo === 'delete' ? rif.delete() : rif[verbo](dati)); } catch (e) {
+    if (e && (e.code === 'unavailable' || !e.code)) {
+      await attesa(600 + Math.random() * 900);
+      return verbo === 'delete' ? rif.delete() : rif[verbo](dati);
+    }
+    throw e;
+  }
+}
+function salva(id, patch) {
+  const inv = S.inviti.get(id);
+  if (!inv || !S.db || S.solaLettura) return Promise.resolve(false);
+  Object.assign(inv, patch);
+  arricchisci(inv);
+  pianificaRender();
+  let c = S.coda.get(id);
+  if (!c) { c = { patch: {}, attivo: null }; S.coda.set(id, c); }
+  Object.assign(c.patch, patch);
+  if (!c.attivo) c.attivo = svuotaCoda(id, c);
+  return c.attivo;
+}
+async function svuotaCoda(id, c) {
+  let riuscita = true;
+  while (Object.keys(c.patch).length) {
+    const patch = Object.assign({}, c.patch, { modificato: Date.now() });
+    c.patch = {};
+    S.scritture++;
+    rifStato();
+    try {
+      await scriviDoc(S.db.collection('inviti').doc(id), 'update', patch);
+      S.errore = '';
+    } catch (e) {
+      riuscita = false;
+      if (S.inviti.has(id)) {   // se l'invito non c'è più (eliminato), non è un errore da mostrare
+        S.errore = erroreScrittura(e);
+        avviso(S.errore);
+        c.patch = {};
+        const vero = S.foto.get(id);   // la riga torna com'è davvero nell'archivio
+        if (vero) { S.inviti.set(id, arricchisci(pulisci(id, vero))); pianificaRender(); aggiornaSchedaAperta(); }
+      }
+    } finally {
+      S.scritture--;
+      rifStato();
+    }
+  }
+  c.attivo = null;
+  S.coda.delete(id);
+  if (id === S.apertoId) segnaSalvato(riuscita);
+  return riuscita;
+}
+async function crea(dati) {
+  const rif = S.db.collection('inviti').doc();
+  const doc = Object.assign({ creato: Date.now(), modificato: Date.now() }, dati);
+  S.scritture++;
+  rifStato();
+  try {
+    await scriviDoc(rif, 'set', doc);
+    S.errore = '';
+    return rif.id;
+  } catch (e) {
+    S.errore = erroreScrittura(e);
+    throw e;
+  } finally {
+    S.scritture--;
+    rifStato();
+  }
+}
+async function rimetti(id, dati) {
+  S.scritture++;
+  rifStato();
+  try { await scriviDoc(S.db.collection('inviti').doc(id), 'set', dati); S.errore = ''; } catch (e) { S.errore = erroreScrittura(e); avviso(S.errore); } finally { S.scritture--; rifStato(); }
+}
+async function elimina(id) {
+  const inv = S.inviti.get(id);
+  if (!inv) return;
+  const copia = datiDaSalvare(inv);
+  S.inviti.delete(id);
+  pianificaRender();
+  S.scritture++;
+  rifStato();
+  try {
+    await scriviDoc(S.db.collection('inviti').doc(id), 'delete');
+    S.errore = '';
+    avviso('Ho eliminato «' + inv._.completo + '».', 'Annulla', () => rimetti(id, copia));
+  } catch (e) {
+    S.errore = erroreScrittura(e);
+    avviso(S.errore);
+  } finally {
+    S.scritture--;
+    rifStato();
+  }
+}
+function datiDaSalvare(inv) {
+  const d = {};
+  for (const k of ['testo', 'gruppo', 'telefono', 'prevAdulti', 'prevBambini', 'inviato', 'risposta', 'rispostaIl', 'nome', 'adulti', 'bambini', 'altri', 'allergie', 'pensiero', 'note', 'promemoria', 'creato']) d[k] = inv[k];
+  d.modificato = Date.now();
+  return d;
+}
+function sottoscrivi() {
+  rifStato();
+  const timer = setTimeout(() => { S.lento = true; rifStato(); }, 10000);
+  S.db.collection('inviti').onSnapshot(snap => {
+    if (!snap.metadata || !snap.metadata.fromCache) { clearTimeout(timer); S.confermato = true; S.lento = false; }
+    const nuovi = new Map();
+    S.foto = new Map();
+    for (const d of snap.docs) {
+      if (!d.exists) continue;
+      S.foto.set(d.id, d.data());
+      nuovi.set(d.id, arricchisci(pulisci(d.id, d.data())));
+    }
+    for (const [id, c] of S.coda) {   // modifiche mie non ancora confermate: restano visibili
+      const inv = nuovi.get(id);
+      if (inv && Object.keys(c.patch).length) arricchisci(Object.assign(inv, c.patch));
+    }
+    S.inviti = nuovi;
+    S.caricato = true;
+    rifStato();
+    pianificaRender();
+    aggiornaSchedaAperta();
+  }, e => {
+    clearTimeout(timer);
+    S.caricato = true;
+    S.problema = 'errore';
+    statoSync('errore', 'Lista non raggiungibile');
+    mostraAvvisoPagina('Non riesco ad aprire la lista', e && e.code === 'revoked'
+      ? 'Questa pagina ha perso il collegamento alla lista. Ricaricala per riprovare.'
+      : 'Qualcosa non va con il collegamento. Ricarica la pagina tra poco.');
+  });
+}
+
+/* ---------- disegno della pagina ---------- */
+let renderPianificato = false;
+function pianificaRender() {
+  if (renderPianificato) return;
+  renderPianificato = true;
+  requestAnimationFrame(() => { renderPianificato = false; render(); });
+}
+function render() {
+  const tutti = [...S.inviti.values()];
+  renderTotali(tutti);
+  renderGruppi(tutti);
+  renderLista(tutti);
+}
+function renderTotali(tutti) {
+  const t = totali(tutti);
+  const pronto = S.caricato && !S.problema;
+  const metti = (id, v) => { $(id).textContent = pronto ? String(v) : '–'; };
+  metti('#tMandati', t.mandati);
+  metti('#tRisposte', t.risposte);
+  metti('#tAdulti', t.adulti);
+  metti('#tBambini', t.bambini);
+  $('#tMandatiDi').textContent = pronto && t.inviti ? 'di ' + t.inviti : '';
+  $('#tRisposteDi').textContent = pronto && t.mandati ? 'di ' + t.mandati : '';
+  $('#tMandatiL').textContent = t.mandati === 1 ? 'invito mandato' : 'inviti mandati';
+  $('#tRisposteL').textContent = t.risposte === 1 ? 'risposta arrivata' : 'risposte arrivate';
+  $('#tAdultiL').textContent = t.adulti === 1 ? 'adulto confermato' : 'adulti confermati';
+  $('#tBambiniL').textContent = t.bambini === 1 ? 'bambino confermato' : 'bambini confermati';
+  const quota = n => (t.inviti ? (n / t.inviti) * 100 : 0).toFixed(3) + '%';
+  $('#bSi').style.width = quota(t.si);
+  $('#bNo').style.width = quota(t.no);
+  $('#bAttesa').style.width = quota(t.attesa);
+  $('#lSi').textContent = t.si + ' sì';
+  $('#lNo').textContent = t.no + ' no';
+  $('#lAttesa').textContent = t.attesa + ' in attesa';
+  $('#lMandare').textContent = t.mandare + ' da mandare';
+  $('#barra').setAttribute('aria-label', 'Risposte: ' + t.si + ' sì, ' + t.no + ' no, ' + t.attesa + ' in attesa, ' + t.mandare + ' da mandare');
+  $('#lAllergieLi').hidden = !t.allergie;
+  $('#lAllergie').textContent = t.allergie + ' con allergie';
+  const restano = t.attesa + t.mandare;
+  const stima = $('#stima');
+  stima.hidden = !pronto || !restano;
+  if (restano) {
+    const parti = [plurale(t.stimaA, 'adulto', 'adulti')];
+    if (t.stimaB) parti.push(plurale(t.stimaB, 'bambino', 'bambini'));
+    stima.textContent = '';
+    stima.append('Contando anche chi deve ancora rispondere: circa ');
+    const forte = document.createElement('strong');
+    forte.textContent = parti.join(' e ');
+    stima.append(forte, '.');
+  }
+  $('#scadenza').innerHTML = testoScadenza();
+}
+function testoScadenza() {
+  const g = -giorniDa(SCADENZA);
+  const data = '<strong>lunedì 31 maggio 2027</strong>';
+  if (g > 1) return 'Risposte entro ' + data + ': mancano ' + g + ' giorni.';
+  if (g === 1) return 'Risposte entro ' + data + ': manca un giorno.';
+  if (g === 0) return 'Oggi, ' + data + ', è l’ultimo giorno per le risposte.';
+  const n = -giorniDa(NOZZE);
+  const coda = n > 1 ? ': mancano ' + n + ' giorni al matrimonio.' : n === 1 ? ': manca un giorno al matrimonio.' : n === 0 ? ': oggi è il giorno del matrimonio.' : '.';
+  return 'Il termine per le risposte, ' + data + ', è passato' + coda;
+}
+function renderGruppi(tutti) {
+  const usati = [...new Set(tutti.map(i => i.gruppo).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'it'));
+  const tuttiGruppi = [...new Set([...GRUPPI_BASE, ...usati])];
+  const dl = $('#gruppi');
+  const chiaveDl = tuttiGruppi.join('\n');
+  if (dl.dataset.chiave !== chiaveDl) {
+    dl.dataset.chiave = chiaveDl;
+    dl.replaceChildren(...tuttiGruppi.map(g => { const o = document.createElement('option'); o.value = g; return o; }));
+  }
+  const sel = $('#gruppo');
+  if (S.caricato && S.gruppo && !usati.includes(S.gruppo)) { S.gruppo = ''; salvaPreferenze(); }   // solo a lista caricata
+  sel.hidden = !usati.length;
+  const chiaveSel = usati.join('\n');
+  if (sel.dataset.chiave !== chiaveSel) {
+    sel.dataset.chiave = chiaveSel;
+    const prima = document.createElement('option');
+    prima.value = '';
+    prima.textContent = 'Tutti i gruppi';
+    sel.replaceChildren(prima, ...usati.map(g => { const o = document.createElement('option'); o.value = g; o.textContent = g; return o; }));
+  }
+  sel.value = S.gruppo;
+}
+function visibili(tutti) {
+  const q = normalizza(S.cerca);
+  let l = tutti;
+  if (S.gruppo) l = l.filter(i => i.gruppo === S.gruppo);
+  if (S.filtro === 'allergie') l = l.filter(i => i._.conAllergie);
+  else if (S.filtro !== 'tutti') l = l.filter(i => i._.stato === S.filtro);
+  if (q) l = l.filter(i => i._.cerca.includes(q));
+  const perNome = (a, b) => a._.chiaveNome.localeCompare(b._.chiaveNome, 'it') || a.creato - b.creato;
+  const confronti = {
+    aggiunti: (a, b) => a.creato - b.creato || a.id.localeCompare(b.id),
+    nome: perNome,
+    invio: (a, b) => (b.inviato || '').localeCompare(a.inviato || '') || a.creato - b.creato,
+    stato: (a, b) => ORDINE_STATO[a._.stato] - ORDINE_STATO[b._.stato] || perNome(a, b)
+  };
+  return l.slice().sort(confronti[S.ordine] || confronti.aggiunti);
+}
+function serveSollecito(inv) {
+  return inv._.stato === 'attesa' && giorniDa(inv.inviato) >= 7 && (!inv.promemoria || giorniDa(inv.promemoria) >= 7);
+}
+function htmlRiga(inv) {
+  const x = inv._;
+  const st = x.stato;
+  const si = st === 'si';
+  const trattino = '<span class="trattino">—</span>';
+  const chip = '<span class="chip ' + st + '">' + NOMI_STATO[st] + '</span>';
+  const altroNome = inv.nome && normalizza(inv.nome) !== normalizza(x.nomeAtteso) ? inv.nome : '';
+  const sottoNomi = [inv.gruppo, altroNome].filter(Boolean).map(esc).join(' · ');
+  const pens = inv.pensiero ? '<span class="pens">«' + esc(inv.pensiero) + '»</span>' : '';
+  const nota = inv.note ? '<span class="nota">' + esc(inv.note) + '</span>' : '';
+  const vt = '<span class="vt">'
+    + '<span class="t-nomi"><span class="saluto">' + esc(x.completo) + '</span>' + (sottoNomi ? '<span class="sotto">' + sottoNomi + '</span>' : '') + '</span>'
+    + '<span class="t-invio">' + (inv.inviato ? esc(dataBreve(inv.inviato)) + (inv.promemoria ? '<span class="sotto">promemoria ' + esc(dataBreve(inv.promemoria)) + '</span>' : '') : trattino) + '</span>'
+    + '<span class="t-risp">' + chip + (inv.risposta && inv.rispostaIl ? '<span class="sotto">' + esc(dataBreve(inv.rispostaIl)) + '</span>' : '') + '</span>'
+    + '<span class="num">' + (si ? inv.adulti : trattino) + '</span>'
+    + '<span class="num">' + (si ? inv.bambini : trattino) + '</span>'
+    + '<span class="t-all' + (x.conAllergie ? ' all' : '') + '">' + (x.conAllergie ? esc(inv.allergie) : trattino) + '</span>'
+    + '<span class="t-note">' + (pens + nota || trattino) + '</span>'
+    + '</span>';
+  const meta = [inv.gruppo, inv.inviato ? 'inviato ' + conData('il', inv.inviato) : '', inv.risposta && inv.rispostaIl ? 'risposta ' + conData('del', inv.rispostaIl) : '', altroNome].filter(Boolean);
+  const vc = '<span class="vc">'
+    + '<span class="vc-1"><span class="saluto">' + esc(x.completo) + '</span>' + chip + '</span>'
+    + (meta.length ? '<span class="meta">' + meta.map(esc).join(' · ') + '</span>' : '')
+    + (si ? '<span class="numeri">' + plurale(inv.adulti, 'adulto', 'adulti') + ' · ' + plurale(inv.bambini, 'bambino', 'bambini') + '</span>' : '')
+    + (x.conAllergie ? '<span class="all">Allergie: ' + esc(inv.allergie) + '</span>' : '')
+    + pens
+    + (inv.note ? '<span class="nota"><b>Note:</b> ' + esc(inv.note) + '</span>' : '')
+    + '</span>';
+  let rapida = '';
+  if (!S.solaLettura && st === 'mandare' && x.messaggio) {
+    rapida = '<a class="btn piccolo" href="' + esc(linkWa(inv.telefono, x.messaggio)) + '" target="_blank" rel="noopener" data-invia="' + esc(inv.id) + '">'
+      + ICONA_WA + '<span class="solo-tel">Invia su WhatsApp</span><span class="solo-pc">Invia</span></a>';
+  } else if (!S.solaLettura && serveSollecito(inv) && x.promemoria) {
+    rapida = '<a class="btn piccolo" href="' + esc(linkWa(inv.telefono, x.promemoria)) + '" target="_blank" rel="noopener" data-promemoria="' + esc(inv.id) + '">Promemoria</a>';
+  }
+  return '<li class="riga" data-id="' + esc(inv.id) + '"><button type="button" class="apri" data-apri="' + esc(inv.id) + '">' + vt + vc + '</button>'
+    + '<span class="rapida">' + rapida + '</span></li>';
+}
+function renderLista(tutti) {
+  const pronto = S.caricato && !S.problema && !S.solaLettura;
+  $('#caricamento').hidden = S.caricato || !!S.problema;
+  $$('.filtro').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filtro === S.filtro)));
+  $('#barra').hidden = $('.legenda').hidden = !pronto;
+  $('#ordine').value = S.ordine;
+  const vuota = pronto && !tutti.length;
+  $('#vuoto').hidden = !vuota;
+  $('#strumenti').hidden = $('#filtri').hidden = !pronto || vuota;
+  const l = pronto ? visibili(tutti) : [];
+  $('#intest').hidden = !l.length;
+  $('#nessuno').hidden = !pronto || vuota || l.length > 0;
+  const html = l.map(htmlRiga).join('');
+  const righe = $('#righe');
+  if (righe.dataset.html !== html) { righe.innerHTML = html; righe.dataset.html = html; }
+  const filtrata = S.filtro !== 'tutti' || S.cerca.trim() || S.gruppo;
+  $('#conteggio').textContent = !pronto || vuota ? '' : filtrata ? 'Ne mostro ' + l.length + ' su ' + plurale(tutti.length, 'invito', 'inviti') : plurale(tutti.length, 'invito', 'inviti');
+}
+function mostraAvvisoPagina(titolo, testoAvviso) {
+  const box = $('#avvisoPagina');
+  box.replaceChildren();
+  const t = document.createElement('strong');
+  t.textContent = titolo;
+  box.append(t, testoAvviso);
+  box.hidden = false;
+  $('#caricamento').hidden = true;
+  $('#strumenti').hidden = $('#filtri').hidden = $('#intest').hidden = true;
+  $('#vuoto').hidden = $('#nessuno').hidden = true;
+  $$('.comandi .btn').forEach(b => { b.disabled = true; });
+}
+
+/* ---------- avvisi in basso (con «Annulla») ---------- */
+let timerAvviso = 0;
+function avviso(testoAvviso, etichetta, azione) {
+  const t = $('#toast');
+  const aperto = $$('dialog[open]').pop();
+  const ospite = aperto || document.body;
+  if (t.parentNode !== ospite) ospite.append(t);
+  $('#toastTesto').textContent = testoAvviso;
+  const b = $('#toastAzione');
+  b.hidden = !azione;
+  b.textContent = etichetta || '';
+  b.onclick = azione ? () => { nascondiAvviso(); azione(); } : null;
+  t.classList.add('su');
+  clearTimeout(timerAvviso);
+  timerAvviso = setTimeout(nascondiAvviso, azione ? 7000 : 3800);
+}
+function nascondiAvviso() { $('#toast').classList.remove('su'); }
+
+/* ---------- copia negli appunti (con ripiego per i telefoni più vecchi) ---------- */
+function copiaVecchioStile(t) {
+  const area = document.createElement('textarea');
+  area.value = t;
+  area.setAttribute('readonly', '');
+  area.className = 'fuori-vista';
+  ($$('dialog[open]').pop() || document.body).append(area);
+  area.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+  area.remove();
+  return ok;
+}
+function copia(t) {
+  return new Promise((risolvi, rifiuta) => {
+    const ripiego = () => (copiaVecchioStile(t) ? risolvi() : rifiuta());
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(risolvi, ripiego);
+      else ripiego();
+    } catch (e) { ripiego(); }
+  });
+}
+function copiaConTasto(bottone, t, etichetta) {
+  copia(t).then(() => {
+    bottone.textContent = 'Copiato';
+    setTimeout(() => { bottone.textContent = etichetta; }, 1800);
+  }, () => { bottone.textContent = 'Copia non riuscita'; setTimeout(() => { bottone.textContent = etichetta; }, 2400); });
+}
+
+/* ---------- finestre ---------- */
+const finestre = { scheda: $('#dScheda'), aggiungi: $('#dAggiungi'), incolla: $('#dIncolla'), riepilogo: $('#dRiepilogo') };
+const ritornoFocus = new Map();
+function apri(d, daDove) {
+  ritornoFocus.set(d, daDove || document.activeElement);
+  document.documentElement.classList.add('modale');
+  if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', '');
+  const x = d.querySelector('.chiudi');   // il fuoco va sulla X: niente tastiera che si apre da sola
+  if (x) { try { x.focus({ preventScroll: true }); } catch (e) { /* niente */ } }
+}
+function chiudi(d) { if (d.open) { if (typeof d.close === 'function') d.close(); else { d.removeAttribute('open'); d.dispatchEvent(new Event('close')); } } }
+Object.values(finestre).forEach(d => {
+  d.addEventListener('close', () => {
+    if (!$$('dialog[open]').length) document.documentElement.classList.remove('modale');
+    const t = $('#toast');
+    if (t.parentNode === d) document.body.append(t);
+    if (d === finestre.scheda) chiudiScheda();
+    const f = ritornoFocus.get(d);
+    ritornoFocus.delete(d);
+    if (f && f.isConnected && typeof f.focus === 'function') { try { f.focus({ preventScroll: true }); } catch (e) { /* niente */ } }
+  });
+  d.addEventListener('click', e => { if (e.target === d) chiudi(d); });
+  $$('[data-chiudi]', d).forEach(b => b.addEventListener('click', () => chiudi(d)));
+});
+
+/* ---------- scheda di un invito ---------- */
+const campi = {
+  testo: $('#sTesto'), gruppo: $('#sGruppo'), telefono: $('#sTelefono'), prevAdulti: $('#sPrevAdulti'), prevBambini: $('#sPrevBambini'),
+  inviato: $('#sInviato'), rispostaIl: $('#sRispostaIl'), nome: $('#sNome'), adulti: $('#sAdulti'), bambini: $('#sBambini'),
+  altri: $('#sAltri'), allergie: $('#sAllergie'), pensiero: $('#sPensiero'), note: $('#sNote')
+};
+const NUMERICI = ['prevAdulti', 'prevBambini', 'adulti', 'bambini'];
+const LUNGHI = { pensiero: 2000, note: 2000 };
+const MAX_CAMPO = { testo: 120, gruppo: 60, telefono: 40, nome: 120, altri: 300, allergie: 300 };
+function apriScheda(id, daDove) {
+  const inv = S.inviti.get(id);
+  if (!inv) return;
+  S.apertoId = id;
+  S.sporchi.clear();
+  $('#sConferma').hidden = true;
+  $('#sElimina').hidden = S.solaLettura;
+  $('#sNotaInvio').hidden = true;
+  $('#sIncollaBox').open = false;
+  $('#sIncolla').value = '';
+  $('#sIncollaEsito').textContent = 'I campi qui sotto si compilano da soli.';
+  $('#sIncollaOk').hidden = true;
+  $('#sSalvato').textContent = '';
+  riempiScheda(inv, true);
+  apri(finestre.scheda, daDove);
+  finestre.scheda.querySelector('.f-corpo').scrollTop = 0;
+}
+function chiudiScheda() {
+  for (const k of Object.keys(S.timer)) { clearTimeout(S.timer[k]); salvaCampo(k); }
+  S.apertoId = null;
+}
+function valoreCampo(k, inv) {
+  if (k === 'prevAdulti') return String(inv._.prevAdulti);
+  const v = inv[k];
+  return v == null ? '' : String(v);
+}
+/* forza: true = tutti i campi; un elenco = solo quei campi; altrimenti si salta il campo che si sta scrivendo */
+function riempiScheda(inv, forza) {
+  for (const [k, el] of Object.entries(campi)) {
+    const forzato = forza === true || (Array.isArray(forza) && forza.includes(k));
+    if (!forzato && (document.activeElement === el || S.sporchi.has(k))) continue;
+    const v = valoreCampo(k, inv);
+    if (el.value !== v) el.value = v;
+    if (forzato) S.sporchi.delete(k);
+  }
+  $$('input[name=sRisposta]').forEach(r => { r.checked = r.value === inv.risposta; });
+  vistaScheda(inv);
+}
+function vistaScheda(inv) {
+  const x = inv._;
+  $('#sTitolo').textContent = x.completo;
+  const chip = $('#sChip');
+  chip.className = 'chip ' + x.stato;
+  chip.textContent = NOMI_STATO[x.stato];
+  anteprimaTesto(campi.testo.value);
+  $('#sNotaInviato').hidden = !inv.inviato;
+  const valido = !!x.messaggio;
+  const wa = $('#sWa');
+  wa.href = valido ? linkWa(campi.telefono.value, x.messaggio) : 'https://wa.me/';
+  wa.setAttribute('aria-disabled', String(!valido));
+  $('#sGuarda').href = x.link;
+  $('#sLink').textContent = valido ? x.link : '';
+  const tel = campi.telefono.value.trim();
+  $('#sTelAiuto').textContent = !tel ? 'Con il numero, WhatsApp apre subito la chat giusta.'
+    : numeroWa(tel) ? 'WhatsApp aprirà la chat con ' + numeroLeggibile(numeroWa(tel)) + '.' : 'Numero non valido: WhatsApp si aprirà senza contatto.';
+  const prom = $('#sPromBox');
+  prom.hidden = x.stato !== 'attesa' || !valido || S.solaLettura;
+  $('#sProm').href = valido ? linkWa(tel, x.promemoria) : 'https://wa.me/';
+  $('#sPromData').textContent = inv.promemoria ? 'Ultimo promemoria: ' + dataLunga(inv.promemoria) + '.' : 'Un messaggio gentile con il link dell’invito, per chi non ha ancora risposto.';
+  $('#sSeRisposta').hidden = !inv.risposta;
+  $('#sSeSi').hidden = inv.risposta !== 'si';
+}
+function anteprimaTesto(valore) {
+  const x = calcolaInvito(valore);
+  $('#sComeSaluto').textContent = x ? x.completo + ',' : '';
+  $('#sComePer').textContent = x ? 'Sotto la busta: «' + x.per + '». ' + (x.singolare ? 'Invito per una persona.' : 'Invito per più persone.') : '';
+  const av = $('#sAvvisi');
+  av.replaceChildren(...(x ? x.avvisi : ['Scrivi il saluto con i nomi, per esempio «Cari Mario e Lucia».']).map(a => { const p = document.createElement('p'); p.textContent = a; return p; }));
+}
+function aggiornaSchedaAperta() {
+  if (!S.apertoId || !finestre.scheda.open) return;
+  const inv = S.inviti.get(S.apertoId);
+  if (!inv) {
+    S.apertoId = null;
+    chiudi(finestre.scheda);
+    avviso('Questo invito è stato eliminato.');
+    return;
+  }
+  riempiScheda(inv, false);
+}
+function valoreDa(k, el) {
+  if (NUMERICI.includes(k)) return numero(el.value, 0);
+  if (k === 'inviato' || k === 'rispostaIl') return dataOk(el.value);
+  if (LUNGHI[k]) return testoLungo(el.value, LUNGHI[k]);
+  return testo(el.value, MAX_CAMPO[k]);
+}
+function salvaCampo(k, daCambio) {
+  clearTimeout(S.timer[k]);
+  delete S.timer[k];
+  const inv = S.inviti.get(S.apertoId);
+  const el = campi[k];
+  if (!inv || !el) return;
+  const v = valoreDa(k, el);
+  if (k === 'testo' && !calcolaInvito(v)) {   // un saluto vuoto non si salva; lasciando il campo torna quello di prima
+    if (daCambio) { el.value = inv.testo; anteprimaTesto(inv.testo); S.sporchi.delete(k); }
+    return;
+  }
+  const attuale = k === 'prevAdulti' ? inv._.prevAdulti : inv[k];   // posti previsti: vuoto = dal saluto (1 o 2)
+  if (v === attuale) { S.sporchi.delete(k); return; }
+  $('#sSalvato').textContent = 'Salvo…';
+  const scrittura = salva(inv.id, { [k]: v });
+  vistaScheda(S.inviti.get(inv.id) || inv);
+  scrittura.then(() => {
+    if (!S.timer[k]) S.sporchi.delete(k);
+    const agg = S.inviti.get(inv.id);
+    if (agg && inv.id === S.apertoId) vistaScheda(agg);
+  });
+}
+function segnaSalvato(ok) { $('#sSalvato').textContent = ok ? 'Salvato' : 'Non salvato'; }
+Object.entries(campi).forEach(([k, el]) => {
+  el.addEventListener('input', () => {
+    S.sporchi.add(k);
+    if (k === 'testo') anteprimaTesto(el.value);
+    if (k === 'telefono') { const inv = S.inviti.get(S.apertoId); if (inv) vistaScheda(inv); }
+    clearTimeout(S.timer[k]);
+    S.timer[k] = setTimeout(() => salvaCampo(k), NUMERICI.includes(k) || k === 'inviato' || k === 'rispostaIl' ? 250 : 800);
+  });
+  el.addEventListener('change', () => salvaCampo(k, true));
+});
+$$('#dScheda [data-passo]').forEach(b => b.addEventListener('click', () => {
+  const k = b.dataset.campo;
+  const el = campi[k];
+  el.value = String(Math.max(0, Math.min(MAX_NUM, numero(el.value, 0) + Number(b.dataset.passo))));
+  S.sporchi.add(k);
+  salvaCampo(k);
+}));
+$$('input[name=sRisposta]').forEach(r => r.addEventListener('change', () => {
+  const inv = S.inviti.get(S.apertoId);
+  if (!inv || !r.checked) return;
+  const patch = { risposta: r.value };
+  if (r.value && !inv.rispostaIl) patch.rispostaIl = oggi();
+  if (!r.value) patch.rispostaIl = '';
+  if (r.value === 'si' && !inv.adulti && !inv.bambini) { patch.adulti = inv._.prevAdulti; patch.bambini = inv._.prevBambini; }
+  if (r.value && !inv.nome && inv._.nomeAtteso) patch.nome = inv._.nomeAtteso;
+  salva(inv.id, patch);
+  riempiScheda(inv, Object.keys(patch));
+}));
+function notaInvio(testoNota, etichetta, azione) {
+  $('#sNotaInvio').hidden = false;
+  $('#sNotaInvioTesto').textContent = testoNota;
+  const b = $('#sNotaInvioAzione');
+  b.textContent = etichetta;
+  b.onclick = azione;
+}
+function segnaInviatoDaScheda() {
+  const inv = S.inviti.get(S.apertoId);
+  if (!inv || inv.inviato) return;
+  const id = inv.id;
+  salva(id, { inviato: oggi() });
+  riempiScheda(S.inviti.get(id) || inv, ['inviato']);
+  notaInvio('Segnato come inviato oggi.', 'Annulla', () => {
+    salva(id, { inviato: '' });
+    const agg = S.inviti.get(id);   // sempre l'invito aggiornato, mai una copia vecchia
+    if (agg && id === S.apertoId) riempiScheda(agg, ['inviato']);
+    $('#sNotaInvio').hidden = true;
+  });
+}
+$('#sWa').addEventListener('click', e => {
+  const inv = S.inviti.get(S.apertoId);
+  if (!inv || !inv._.messaggio) { e.preventDefault(); return; }
+  if (!S.solaLettura) segnaInviatoDaScheda();
+});
+$('#sCopiaMsg').addEventListener('click', () => {
+  const inv = S.inviti.get(S.apertoId);
+  if (!inv || !inv._.messaggio) return;
+  copiaConTasto($('#sCopiaMsg'), inv._.messaggio, 'Copia il messaggio');
+  if (!inv.inviato && !S.solaLettura) notaInvio('Quando l’hai mandato:', 'segna come inviato oggi', segnaInviatoDaScheda);
+});
+$('#sCopiaLink').addEventListener('click', () => {
+  const inv = S.inviti.get(S.apertoId);
+  if (inv && inv._.messaggio) copiaConTasto($('#sCopiaLink'), inv._.link, 'Copia il link');
+});
+$('#sOggi').addEventListener('click', () => { campi.inviato.value = oggi(); S.sporchi.add('inviato'); salvaCampo('inviato'); });
+$('#sTogli').addEventListener('click', () => { campi.inviato.value = ''; S.sporchi.add('inviato'); salvaCampo('inviato'); $('#sNotaInvio').hidden = true; });
+$('#sProm').addEventListener('click', e => {
+  const inv = S.inviti.get(S.apertoId);
+  if (!inv || !inv._.promemoria) { e.preventDefault(); return; }
+  if (!S.solaLettura) { salva(inv.id, { promemoria: oggi() }); vistaScheda(inv); }
+});
+$('#sIncolla').addEventListener('input', () => {
+  const inv = S.inviti.get(S.apertoId);
+  const v = $('#sIncolla').value;
+  const esito = $('#sIncollaEsito');
+  if (!inv || !v.trim()) return;
+  const r = leggiRisposta(v);
+  if (!r) { esito.textContent = 'Non riconosco una risposta dell’invito: incolla il messaggio intero.'; return; }
+  const dati = datiRisposta(r, '');
+  salva(inv.id, dati);
+  riempiScheda(inv, Object.keys(dati));
+  $('#sIncolla').value = '';
+  esito.textContent = 'I campi qui sotto si compilano da soli.';
+  $('#sIncollaBox').open = false;
+  const ok = $('#sIncollaOk');
+  ok.textContent = 'Fatto: ' + descriviRisposta(r) + '. Controlla qui sotto.';
+  ok.hidden = false;
+});
+function descriviRisposta(r) {
+  if (r.presenza === 'no') return (r.nome || 'la risposta') + ', purtroppo no';
+  return (r.nome || 'la risposta') + ', sì con ' + plurale(r.adulti, 'adulto', 'adulti') + ' e ' + plurale(r.bambini, 'bambino', 'bambini');
+}
+$('#sElimina').addEventListener('click', () => { $('#sElimina').hidden = true; $('#sConferma').hidden = false; $('#sEliminaNo').focus(); });
+$('#sEliminaNo').addEventListener('click', () => { $('#sConferma').hidden = true; $('#sElimina').hidden = false; $('#sElimina').focus(); });
+$('#sEliminaSi').addEventListener('click', () => {
+  const id = S.apertoId;
+  Object.values(S.timer).forEach(clearTimeout);
+  S.timer = {};
+  S.sporchi.clear();
+  S.apertoId = null;
+  chiudi(finestre.scheda);
+  elimina(id);
+});
+
+/* ---------- aggiungere inviti ---------- */
+function righeDaAggiungere() {
+  const esistenti = new Set([...S.inviti.values()].map(i => normalizza(i._.completo)));
+  const viste = new Set();
+  return $('#aNomi').value.split('\n').map(l => l.trim()).filter(Boolean).map(l => {
+    const x = calcolaInvito(l);
+    if (!x) return null;
+    const chiave = normalizza(x.completo);
+    const doppio = esistenti.has(chiave) ? 'lista' : viste.has(chiave) ? 'sopra' : '';
+    viste.add(chiave);
+    return { testo: testo(l, 120), x, doppio };
+  }).filter(Boolean);
+}
+function anteprimaAggiungi() {
+  const righe = righeDaAggiungere();
+  const ul = $('#aAnteprima');
+  ul.replaceChildren(...righe.map(r => {
+    const li = document.createElement('li');
+    if (r.doppio) li.className = 'doppio';
+    const s = document.createElement('p');
+    s.className = 'come-saluto';
+    s.textContent = r.x.completo + ',';
+    const p = document.createElement('p');
+    p.className = 'come-per';
+    p.textContent = r.doppio === 'lista' ? 'È già nella lista: non lo aggiungo. Per due inviti con lo stesso nome, aggiungi il cognome.'
+      : r.doppio === 'sopra' ? 'È già scritto sopra: lo aggiungo una volta sola.'
+      : 'Sotto la busta: «' + r.x.per + '» · ' + plurale(r.x.baseAdulti, 'adulto previsto', 'adulti previsti');
+    li.append(s, p);
+    if (!r.doppio) r.x.avvisi.forEach(a => { const n = document.createElement('p'); n.className = 'errore'; n.textContent = a; li.append(n); });
+    return li;
+  }));
+  const nuovi = righe.filter(r => !r.doppio).length;
+  const b = $('#aAggiungi');
+  b.disabled = !nuovi || S.solaLettura;
+  b.textContent = nuovi ? 'Aggiungi ' + plurale(nuovi, 'invito', 'inviti') : 'Aggiungi';
+}
+let timerAnteprima = 0;
+$('#aNomi').addEventListener('input', () => { clearTimeout(timerAnteprima); timerAnteprima = setTimeout(anteprimaAggiungi, 120); });
+$('#aAggiungi').addEventListener('click', async () => {
+  const righe = righeDaAggiungere().filter(r => !r.doppio);
+  if (!righe.length || !S.db) return;
+  const b = $('#aAggiungi');
+  b.disabled = true;
+  const gruppo = testo($('#aGruppo').value, 60);
+  const base = Date.now();
+  let prossimo = 0;
+  let fatti = 0;
+  let errore = null;
+  const fatte = new Set();
+  b.textContent = 'Aggiungo…';
+  const lavora = async () => {   // quattro scritture alla volta, ognuna sul proprio documento
+    while (prossimo < righe.length && !errore) {
+      const i = prossimo++;
+      try {
+        await crea({ testo: righe[i].testo, gruppo, telefono: '', prevAdulti: null, prevBambini: 0, inviato: '', risposta: '', rispostaIl: '', nome: '', adulti: 0, bambini: 0, altri: '', allergie: '', pensiero: '', note: '', promemoria: '', creato: base + i });
+        fatti++;
+        fatte.add(righe[i].testo);
+        b.textContent = 'Aggiungo ' + fatti + ' di ' + righe.length + '…';
+      } catch (e) { errore = errore || e; }
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(4, righe.length) }, lavora));
+  if (fatti) $('#aNomi').value = $('#aNomi').value.split('\n').filter(l => !fatte.has(testo(l, 120))).join('\n').trim();
+  anteprimaAggiungi();
+  if (errore) { avviso(erroreScrittura(errore)); return; }
+  chiudi(finestre.aggiungi);
+  avviso(fatti === 1 ? 'Ho aggiunto un invito.' : 'Ho aggiunto ' + fatti + ' inviti.');
+});
+
+/* ---------- incollare una risposta ---------- */
+let letta = null;
+function opzione(valore, etichetta) { const o = document.createElement('option'); o.value = valore; o.textContent = etichetta; return o; }
+function aggiornaIncolla() {
+  const v = $('#rTesto').value;
+  const esito = $('#rEsito');
+  letta = v.trim() ? leggiRisposta(v) : null;
+  esito.replaceChildren();
+  $('#rScelta').hidden = !letta;
+  if (!v.trim()) { $('#rRegistra').disabled = true; return; }
+  if (!letta) {
+    const p = document.createElement('p');
+    p.className = 'errore';
+    p.textContent = 'Non riconosco una risposta dell’invito. Incolla il messaggio intero, da «Ciao Ivan e Jessica!» in giù. Se la risposta è scritta a mano, apri l’invito dalla lista e compila tu i campi.';
+    esito.append(p);
+    $('#rRegistra').disabled = true;
+    return;
+  }
+  const dl = document.createElement('dl');
+  dl.className = 'letto';
+  const voce = (k, val) => { const dt = document.createElement('dt'); dt.textContent = k; const dd = document.createElement('dd'); dd.textContent = val; dl.append(dt, dd); };
+  voce('Nome', letta.nome || '—');
+  voce('Risposta', letta.presenza === 'si' ? 'Sì, con gioia' : 'Purtroppo no');
+  if (letta.presenza === 'si') {
+    voce('Adulti', String(letta.adulti));
+    if (letta.altri) voce('Altri adulti', letta.altri);
+    voce('Bambini', String(letta.bambini));
+    voce('Allergie', letta.allergie || 'nessuna');
+  }
+  if (letta.pensiero) voce('Pensiero', letta.pensiero);
+  esito.append(dl);
+  const candidati = trovaInviti(letta.nome);
+  const sel = $('#rInvito');
+  const primo = candidati[0];
+  const sicuro = primo && primo.punti >= 0.5 && (!candidati[1] || candidati[1].punti < primo.punti - 0.12);
+  const probabili = candidati.filter(c => c.punti >= 0.2).slice(0, 5);
+  const gp = document.createElement('optgroup');
+  gp.label = 'Più probabili';
+  probabili.forEach(c => gp.append(opzione(c.inv.id, c.inv._.completo + ' · ' + NOMI_STATO[c.inv._.stato])));
+  const gt = document.createElement('optgroup');
+  gt.label = 'Tutti gli inviti';
+  [...S.inviti.values()].sort((a, b) => a._.chiaveNome.localeCompare(b._.chiaveNome, 'it')).forEach(inv => gt.append(opzione(inv.id, inv._.completo + ' · ' + NOMI_STATO[inv._.stato])));
+  sel.replaceChildren(opzione('', 'Scegli l’invito…'), ...(probabili.length ? [gp] : []), gt, opzione('nuovo', 'Nuovo invito: ' + (letta.nome || 'senza nome')));
+  sel.value = sicuro ? primo.inv.id : '';
+  $('#rData').value = letta.data || oggi();
+  controllaScelta();
+}
+function controllaScelta() {
+  const v = $('#rInvito').value;
+  const av = $('#rAvviso');
+  const inv = S.inviti.get(v);
+  av.hidden = true;
+  if (inv && inv.risposta) {
+    av.hidden = false;
+    av.textContent = 'Questo invito ha già una risposta (' + NOMI_STATO[inv.risposta] + (inv.rispostaIl ? ', ' + dataLunga(inv.rispostaIl) : '') + '): la sostituisco con questa.';
+  }
+  if (v === 'nuovo' && !letta.nome) { av.hidden = false; av.textContent = 'Nel messaggio manca il nome: scegli un invito della lista.'; }
+  $('#rRegistra').disabled = !letta || !v || (v === 'nuovo' && !letta.nome) || S.solaLettura;
+}
+$('#rTesto').addEventListener('input', aggiornaIncolla);
+$('#rInvito').addEventListener('change', controllaScelta);
+$('#rRegistra').addEventListener('click', async () => {
+  if (!letta) return;
+  const scelta = $('#rInvito').value;
+  const dati = datiRisposta(letta, dataOk($('#rData').value));
+  $('#rRegistra').disabled = true;
+  try {
+    if (scelta === 'nuovo') {
+      const id = await crea(Object.assign({ testo: letta.nome, gruppo: '', telefono: '', prevAdulti: null, prevBambini: 0, inviato: '', note: '', promemoria: '', creato: Date.now() }, dati));
+      chiudi(finestre.incolla);
+      avviso('Ho registrato la risposta in un invito nuovo.', 'Apri', () => apriScheda(id));
+      return;
+    }
+    const inv = S.inviti.get(scelta);
+    if (!inv) return;
+    const prima = {};
+    Object.keys(dati).forEach(k => { prima[k] = inv[k]; });
+    salva(inv.id, dati);
+    chiudi(finestre.incolla);
+    avviso('Risposta registrata: ' + inv._.completo + '.', 'Annulla', () => salva(inv.id, prima));
+  } catch (e) {
+    avviso(erroreScrittura(e));
+    controllaScelta();
+  }
+});
+
+/* ---------- riepilogo ---------- */
+function testoRiepilogo(tipo) {
+  const tutti = [...S.inviti.values()];
+  const t = totali(tutti);
+  const conAllergie = tutti.filter(i => i._.conAllergie).sort((a, b) => nomeBreve(a).localeCompare(nomeBreve(b), 'it'));
+  const righe = [];
+  const allergie = () => {
+    if (conAllergie.length) { righe.push('Allergie e intolleranze:'); conAllergie.forEach(i => righe.push('- ' + nomeBreve(i) + ': ' + i.allergie)); }
+    else righe.push('Nessuna allergia o intolleranza segnalata.');
+  };
+  const restano = t.attesa + t.mandare;
+  if (tipo === 'ristorante') {
+    righe.push('Matrimonio di Ivan e Jessica, sabato 26 giugno 2027', '');
+    righe.push('Adulti: ' + t.adulti, 'Bambini: ' + t.bambini, 'Totale: ' + plurale(t.adulti + t.bambini, 'persona', 'persone'), '');
+    allergie();
+    if (restano) righe.push('', 'Mancano ancora ' + plurale(restano, 'risposta', 'risposte') + ': i numeri possono cambiare.');
+  } else {
+    righe.push('Lista degli invitati di Ivan e Jessica', 'Situazione ' + conData('al', oggi(), true), '');
+    righe.push('Inviti in lista: ' + t.inviti, 'Inviti mandati: ' + t.mandati);
+    righe.push('Risposte arrivate: ' + t.risposte + (t.risposte ? ' (' + t.si + ' sì, ' + t.no + ' no)' : ''));
+    righe.push('In attesa di risposta: ' + t.attesa, 'Da mandare: ' + t.mandare, '');
+    righe.push('Adulti confermati: ' + t.adulti, 'Bambini confermati: ' + t.bambini, 'Persone confermate: ' + (t.adulti + t.bambini));
+    if (restano) righe.push('Stima con chi deve ancora rispondere: ' + plurale(t.stimaA, 'adulto', 'adulti') + ' e ' + plurale(t.stimaB, 'bambino', 'bambini'));
+    righe.push('');
+    allergie();
+  }
+  return righe.join('\n');
+}
+function aggiornaRiepilogo() {
+  const tipo = ($('input[name=qTipo]:checked') || {}).value || 'situazione';
+  const t = testoRiepilogo(tipo);
+  $('#qTesto').textContent = t;
+  $('#qWa').href = linkWa('', t);
+}
+$$('input[name=qTipo]').forEach(r => r.addEventListener('change', aggiornaRiepilogo));
+$('#qCopia').addEventListener('click', () => copiaConTasto($('#qCopia'), $('#qTesto').textContent, 'Copia'));
+
+/* ---------- Excel (.xlsx scritto qui, senza librerie) ---------- */
+const COLONNE = [
+  ['Saluto e nomi', 30], ['Data di invio', 13], ['Risposta', 12], ['Adulti', 8], ['Bambini', 9], ['Allergie o intolleranze', 26],
+  ['Note', 34], ['Nome e cognome', 26], ['Nomi degli altri adulti', 26], ['Un pensiero', 42], ['Data della risposta', 13],
+  ['Gruppo', 20], ['Telefono', 16], ['Adulti previsti', 10], ['Bambini previsti', 10], ['Promemoria', 13], ['Link personale', 56]
+];
+const STATO_EXCEL = { mandare: 'Da mandare', attesa: 'In attesa', si: 'Sì', no: 'No' };
+const PRIMA_RIGA = 7;
+const ULTIMA_RIGA_FORMULE = 1000;
+const TAB_CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+function crc32(b) { let c = 0xFFFFFFFF; for (let i = 0; i < b.length; i++) c = TAB_CRC[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+function zip(file) {
+  const enc = new TextEncoder();
+  const ora = new Date();
+  const tempo = (ora.getHours() << 11) | (ora.getMinutes() << 5) | Math.floor(ora.getSeconds() / 2);
+  const giorno = ((ora.getFullYear() - 1980) << 9) | ((ora.getMonth() + 1) << 5) | ora.getDate();
+  const parti = [];
+  const centrale = [];
+  let pos = 0;
+  for (const f of file) {
+    const nome = enc.encode(f.nome);
+    const dati = typeof f.dati === 'string' ? enc.encode(f.dati) : f.dati;
+    const crc = crc32(dati);
+    const loc = new DataView(new ArrayBuffer(30));
+    loc.setUint32(0, 0x04034b50, true); loc.setUint16(4, 20, true); loc.setUint16(6, 0, true); loc.setUint16(8, 0, true);
+    loc.setUint16(10, tempo, true); loc.setUint16(12, giorno, true); loc.setUint32(14, crc, true);
+    loc.setUint32(18, dati.length, true); loc.setUint32(22, dati.length, true); loc.setUint16(26, nome.length, true); loc.setUint16(28, 0, true);
+    parti.push(new Uint8Array(loc.buffer), nome, dati);
+    const cen = new DataView(new ArrayBuffer(46));
+    cen.setUint32(0, 0x02014b50, true); cen.setUint16(4, 20, true); cen.setUint16(6, 20, true); cen.setUint16(8, 0, true); cen.setUint16(10, 0, true);
+    cen.setUint16(12, tempo, true); cen.setUint16(14, giorno, true); cen.setUint32(16, crc, true); cen.setUint32(20, dati.length, true);
+    cen.setUint32(24, dati.length, true); cen.setUint16(28, nome.length, true); cen.setUint16(30, 0, true); cen.setUint16(32, 0, true);
+    cen.setUint16(34, 0, true); cen.setUint16(36, 0, true); cen.setUint32(38, 0, true); cen.setUint32(42, pos, true);
+    centrale.push(new Uint8Array(cen.buffer), nome);
+    pos += 30 + nome.length + dati.length;
+  }
+  const lungCentrale = centrale.reduce((s, p) => s + p.length, 0);
+  const fine = new DataView(new ArrayBuffer(22));
+  fine.setUint32(0, 0x06054b50, true); fine.setUint16(4, 0, true); fine.setUint16(6, 0, true);
+  fine.setUint16(8, file.length, true); fine.setUint16(10, file.length, true); fine.setUint32(12, lungCentrale, true); fine.setUint32(16, pos, true); fine.setUint16(20, 0, true);
+  const tutte = [...parti, ...centrale, new Uint8Array(fine.buffer)];
+  const out = new Uint8Array(tutte.reduce((s, p) => s + p.length, 0));
+  let o = 0;
+  for (const p of tutte) { out.set(p, o); o += p.length; }
+  return out;
+}
+function xml(s) { return String(s).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f￾￿]/g, '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+function colonna(i) { let s = ''; i += 1; while (i > 0) { const r = (i - 1) % 26; s = String.fromCharCode(65 + r) + s; i = Math.floor((i - 1) / 26); } return s; }
+function seriale(s) { const d = daIso(s); return d ? Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(1899, 11, 30)) / 864e5) : null; }
+function righeTabella() {
+  return visibiliPerExport().map(inv => {
+    const x = inv._;
+    const si = x.stato === 'si';
+    return [
+      { t: x.completo }, { d: inv.inviato }, { t: STATO_EXCEL[x.stato], s: 10 }, { n: si ? inv.adulti : null }, { n: si ? inv.bambini : null },
+      { t: si ? inv.allergie : '' }, { t: inv.note }, { t: inv.nome }, { t: si ? inv.altri : '' }, { t: inv.pensiero }, { d: inv.rispostaIl },
+      { t: inv.gruppo }, { t: inv.telefono }, { n: x.prevAdulti }, { n: x.prevBambini }, { d: inv.promemoria }, { l: x.messaggio ? x.link : '' }
+    ];
+  });
+}
+function visibiliPerExport() {
+  const salvo = { filtro: S.filtro, cerca: S.cerca, gruppo: S.gruppo };
+  S.filtro = 'tutti'; S.cerca = ''; S.gruppo = '';
+  const l = visibili([...S.inviti.values()]);
+  Object.assign(S, salvo);
+  return l;
+}
+function creaXlsx() {
+  const tutti = [...S.inviti.values()];
+  const t = totali(tutti);
+  const dati = righeTabella();
+  const ultima = PRIMA_RIGA - 1 + Math.max(dati.length, 1);
+  const r1 = 'C' + PRIMA_RIGA + ':C' + ULTIMA_RIGA_FORMULE;
+  const cS = (rif, s, v) => (v === '' || v == null) ? '<c r="' + rif + '" s="' + s + '"/>' : '<c r="' + rif + '" s="' + s + '" t="inlineStr"><is><t xml:space="preserve">' + xml(v) + '</t></is></c>';
+  const cN = (rif, s, v) => (v === '' || v == null) ? '<c r="' + rif + '" s="' + s + '"/>' : '<c r="' + rif + '" s="' + s + '"><v>' + v + '</v></c>';
+  const cF = (rif, s, f, v) => '<c r="' + rif + '" s="' + s + '"><f>' + xml(f) + '</f><v>' + v + '</v></c>';
+  const conta = v => 'COUNTIF(' + r1 + ',"' + v + '")';
+  const somma = c => 'SUMIF(' + r1 + ',"Sì",' + c + PRIMA_RIGA + ':' + c + ULTIMA_RIGA_FORMULE + ')';
+  const etichette = ['Inviti in lista', 'Inviti mandati', 'Risposte arrivate', 'Sì', 'No', 'Adulti confermati', 'Bambini confermati', 'Persone confermate'];
+  const formule = [
+    ['COUNTA(A' + PRIMA_RIGA + ':A' + ULTIMA_RIGA_FORMULE + ')', t.inviti],
+    [conta('Sì') + '+' + conta('No') + '+' + conta('In attesa'), t.mandati],
+    [conta('Sì') + '+' + conta('No'), t.risposte],
+    [conta('Sì'), t.si],
+    [conta('No'), t.no],
+    [somma('D'), t.adulti],
+    [somma('E'), t.bambini],
+    ['F4+G4', t.adulti + t.bambini]
+  ];
+  const righe = [];
+  righe.push('<row r="1" ht="24" customHeight="1">' + cS('A1', 2, 'Lista degli invitati · Ivan & Jessica') + '</row>');
+  righe.push('<row r="2">' + cS('A2', 3, 'Matrimonio di sabato 26 giugno 2027 · aggiornata ' + conData('il', oggi(), true) + ' · risposte entro lunedì 31 maggio 2027') + '</row>');
+  righe.push('<row r="3" ht="32" customHeight="1">' + etichette.map((e, i) => cS(colonna(i) + '3', 4, e)).join('') + '</row>');
+  righe.push('<row r="4" ht="28" customHeight="1">' + formule.map((f, i) => cF(colonna(i) + '4', 5, f[0], f[1])).join('') + '</row>');
+  righe.push('<row r="6" ht="32" customHeight="1">' + COLONNE.map((c, i) => cS(colonna(i) + '6', 1, c[0])).join('') + '</row>');
+  dati.forEach((riga, j) => {
+    const n = PRIMA_RIGA + j;
+    righe.push('<row r="' + n + '">' + riga.map((c, i) => {
+      const rif = colonna(i) + n;
+      if ('d' in c) return cN(rif, 7, seriale(c.d));
+      if ('n' in c) return cN(rif, 8, c.n);
+      if ('l' in c) {
+        if (!c.l) return cS(rif, 9, '');
+        return c.l.length <= 250 ? '<c r="' + rif + '" s="9" t="str"><f>' + xml('HYPERLINK("' + c.l + '","' + c.l + '")') + '</f><v>' + xml(c.l) + '</v></c>' : cS(rif, 9, c.l);
+      }
+      return cS(rif, c.s || 6, c.t);
+    }).join('') + '</row>');
+  });
+  const ultCol = colonna(COLONNE.length - 1);
+  const foglio = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+    + '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">'
+    + '<sheetPr><pageSetUpPr fitToPage="1"/></sheetPr>'
+    + '<dimension ref="A1:' + ultCol + ultima + '"/>'
+    + '<sheetViews><sheetView workbookViewId="0"><pane xSplit="1" ySplit="6" topLeftCell="B7" activePane="bottomRight" state="frozen"/>'
+    + '<selection pane="topRight" activeCell="B1" sqref="B1"/><selection pane="bottomLeft" activeCell="A7" sqref="A7"/><selection pane="bottomRight" activeCell="B7" sqref="B7"/></sheetView></sheetViews>'
+    + '<sheetFormatPr defaultRowHeight="15"/>'
+    + '<cols>' + COLONNE.map((c, i) => '<col min="' + (i + 1) + '" max="' + (i + 1) + '" width="' + c[1] + '" customWidth="1"/>').join('') + '</cols>'
+    + '<sheetData>' + righe.join('') + '</sheetData>'
+    + '<autoFilter ref="A6:' + ultCol + ultima + '"/>'
+    + '<mergeCells count="2"><mergeCell ref="A1:H1"/><mergeCell ref="A2:H2"/></mergeCells>'
+    + '<conditionalFormatting sqref="' + r1 + '">'
+    + ['Sì', 'No', 'In attesa', 'Da mandare'].map((v, i) => '<cfRule type="cellIs" dxfId="' + i + '" priority="' + (i + 1) + '" operator="equal"><formula>"' + xml(v) + '"</formula></cfRule>').join('')
+    + '</conditionalFormatting>'
+    + '<dataValidations count="2">'
+    + '<dataValidation type="list" allowBlank="1" showErrorMessage="1" errorTitle="Risposta" error="Scegli una voce dall’elenco." sqref="' + r1 + '"><formula1>"Sì,No,In attesa,Da mandare"</formula1></dataValidation>'
+    + '<dataValidation type="whole" operator="between" allowBlank="1" showErrorMessage="1" errorTitle="Numero" error="Scrivi un numero da 0 a 20." sqref="D' + PRIMA_RIGA + ':E' + ULTIMA_RIGA_FORMULE + ' N' + PRIMA_RIGA + ':O' + ULTIMA_RIGA_FORMULE + '"><formula1>0</formula1><formula2>20</formula2></dataValidation>'
+    + '</dataValidations>'
+    + '<pageMargins left="0.4" right="0.4" top="0.5" bottom="0.5" header="0.3" footer="0.3"/>'
+    + '<pageSetup paperSize="9" orientation="landscape" fitToWidth="1" fitToHeight="0"/>'
+    + '</worksheet>';
+  const font = (extra, sz, col) => '<font>' + extra + '<sz val="' + sz + '"/><color rgb="' + col + '"/><name val="Calibri"/><family val="2"/></font>';
+  const xf = (attr, al) => '<xf numFmtId="' + (attr.num || 0) + '" fontId="' + (attr.font || 0) + '" fillId="' + (attr.fill || 0) + '" borderId="' + (attr.bordo || 0) + '" xfId="0"'
+    + (attr.num ? ' applyNumberFormat="1"' : '') + ' applyFont="1"' + (attr.fill ? ' applyFill="1"' : '') + (attr.bordo ? ' applyBorder="1"' : '') + (al ? ' applyAlignment="1"><alignment ' + al + '/></xf>' : '/>');
+  const stili = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+    + '<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
+    + '<numFmts count="1"><numFmt numFmtId="164" formatCode="dd/mm/yyyy"/></numFmts>'
+    + '<fonts count="6">' + font('', 11, 'FF2A1C1F') + font('<b/>', 11, 'FFFFFFFF') + font('<b/>', 16, 'FF6E1427') + font('<i/>', 11, 'FF6F5F62') + font('<b/>', 16, 'FF6E1427') + font('<u/>', 11, 'FF6E1427') + '</fonts>'
+    + '<fills count="4"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill>'
+    + '<fill><patternFill patternType="solid"><fgColor rgb="FF6E1427"/><bgColor indexed="64"/></patternFill></fill>'
+    + '<fill><patternFill patternType="solid"><fgColor rgb="FFF8F2EA"/><bgColor indexed="64"/></patternFill></fill></fills>'
+    + '<borders count="3"><border><left/><right/><top/><bottom/><diagonal/></border>'
+    + '<border><left/><right/><top/><bottom style="thin"><color rgb="FFDCC9A6"/></bottom><diagonal/></border>'
+    + '<border><left style="thin"><color rgb="FFDCC9A6"/></left><right style="thin"><color rgb="FFDCC9A6"/></right><top style="thin"><color rgb="FFDCC9A6"/></top><bottom style="thin"><color rgb="FFDCC9A6"/></bottom><diagonal/></border></borders>'
+    + '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>'
+    + '<cellXfs count="11">'
+    + xf({}, '') + xf({ font: 1, fill: 2 }, 'vertical="center" wrapText="1"') + xf({ font: 2 }, 'vertical="center"') + xf({ font: 3 }, '')
+    + xf({ font: 3, fill: 3, bordo: 2 }, 'horizontal="center" vertical="center" wrapText="1"') + xf({ font: 4, fill: 3, bordo: 2 }, 'horizontal="center" vertical="center"')
+    + xf({ bordo: 1 }, 'vertical="top" wrapText="1"') + xf({ num: 164, bordo: 1 }, 'horizontal="center" vertical="top"') + xf({ num: 1, bordo: 1 }, 'horizontal="center" vertical="top"')
+    + xf({ font: 5, bordo: 1 }, 'vertical="top"') + xf({ bordo: 1 }, 'horizontal="center" vertical="top"')
+    + '</cellXfs>'
+    + '<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>'
+    + '<dxfs count="4">'
+    + '<dxf><font><b/><color rgb="FF6E1427"/></font><fill><patternFill patternType="solid"><bgColor rgb="FFF8EEF0"/></patternFill></fill></dxf>'
+    + '<dxf><font><color rgb="FF8A7B7E"/></font><fill><patternFill patternType="solid"><bgColor rgb="FFF1ECE8"/></patternFill></fill></dxf>'
+    + '<dxf><font><color rgb="FF8A6427"/></font><fill><patternFill patternType="solid"><bgColor rgb="FFFBF4E4"/></patternFill></fill></dxf>'
+    + '<dxf><font><i/><color rgb="FF8A7B7E"/></font></dxf>'
+    + '</dxfs></styleSheet>';
+  const libro = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
+    + '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">'
+    + '<bookViews><workbookView/></bookViews><sheets><sheet name="Invitati" sheetId="1" r:id="rId1"/></sheets>'
+    + '<definedNames><definedName name="_xlnm._FilterDatabase" localSheetId="0" hidden="1">Invitati!$A$6:$' + ultCol + '$' + ultima + '</definedName>'
+    + '<definedName name="_xlnm.Print_Area" localSheetId="0">Invitati!$A$1:$H$' + ultima + '</definedName>'
+    + '<definedName name="_xlnm.Print_Titles" localSheetId="0">Invitati!$6:$6</definedName></definedNames>'
+    + '<calcPr calcId="191029" fullCalcOnLoad="1"/></workbook>';
+  const rel = (id, tipo, dove) => '<Relationship Id="' + id + '" Type="' + tipo + '" Target="' + dove + '"/>';
+  const R = 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/';
+  const file = [
+    { nome: '[Content_Types].xml', dati: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
+      + '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>'
+      + '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>'
+      + '<Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>'
+      + '<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>'
+      + '<Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/>'
+      + '<Override PartName="/docProps/app.xml" ContentType="application/vnd.openxmlformats-officedocument.extended-properties+xml"/></Types>' },
+    { nome: '_rels/.rels', dati: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+      + rel('rId1', R + 'officeDocument', 'xl/workbook.xml') + rel('rId2', 'http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties', 'docProps/core.xml')
+      + rel('rId3', R + 'extended-properties', 'docProps/app.xml') + '</Relationships>' },
+    { nome: 'docProps/core.xml', dati: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">'
+      + '<dc:title>Lista degli invitati</dc:title><dc:creator>Ivan &amp; Jessica</dc:creator>'
+      + '<dcterms:created xsi:type="dcterms:W3CDTF">' + new Date().toISOString().replace(/\.\d+Z$/, 'Z') + '</dcterms:created></cp:coreProperties>' },
+    { nome: 'docProps/app.xml', dati: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"><Application>Ivan &amp; Jessica · Lista degli invitati</Application></Properties>' },
+    { nome: 'xl/workbook.xml', dati: libro },
+    { nome: 'xl/_rels/workbook.xml.rels', dati: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+      + rel('rId1', R + 'worksheet', 'worksheets/sheet1.xml') + rel('rId2', R + 'styles', 'styles.xml') + '</Relationships>' },
+    { nome: 'xl/styles.xml', dati: stili },
+    { nome: 'xl/worksheets/sheet1.xml', dati: foglio }
+  ];
+  return zip(file);
+}
+function tabellaTesto() {
+  const data = s => { const d = daIso(s); return d ? due(d.getDate()) + '/' + due(d.getMonth() + 1) + '/' + d.getFullYear() : ''; };
+  const righe = [COLONNE.map(c => c[0])].concat(righeTabella().map(r => r.map(c => 'd' in c ? data(c.d) : 'n' in c ? (c.n == null ? '' : String(c.n)) : 'l' in c ? c.l : c.t || '')));
+  return righe.map(r => r.map(v => String(v).replace(/[\t\n\r]+/g, ' ')).join('\t')).join('\n');
+}
+async function scaricaExcel() {
+  const b = $('#bExcel');
+  const copiaTabella = (motivo) => copia(tabellaTesto()).then(() => avviso(motivo + ' Ho copiato la tabella: incollala in Excel o in Fogli Google.'), () => avviso(motivo + ' Apri la pagina dal computer per scaricare l’Excel.'));
+  if (!S.scaricamenti) { copiaTabella('Qui non posso scaricare file.'); return; }
+  b.disabled = true;
+  try {
+    const dati = creaXlsx();
+    const nome = 'Lista invitati Ivan e Jessica ' + oggi() + '.xlsx';
+    await S.scaricamenti.save({ filename: nome, data: new Blob([dati]) });
+    avviso('Excel pronto: ' + nome);
+  } catch (e) {
+    const c = e && e.code;
+    if (c === 'declined') { /* l'ha annullato */ } else if (c === 'host_unavailable') avviso('Da qui non posso salvare file: apri la pagina dal browser o dal computer.');
+    else if (c === 'rate_limited') avviso('Un salvataggio è già in corso: riprova tra poco.');
+    else copiaTabella('Il file non si è scaricato.');
+  } finally { b.disabled = false; }
+}
+
+/* ---------- comandi ---------- */
+function apriAggiungi(daDove) {
+  if (!S.db || S.solaLettura) return;
+  anteprimaAggiungi();
+  apri(finestre.aggiungi, daDove);
+}
+$('#bAggiungi').addEventListener('click', e => apriAggiungi(e.currentTarget));
+$('#bPrimi').addEventListener('click', e => apriAggiungi(e.currentTarget));
+$('#bIncolla').addEventListener('click', e => {
+  if (!S.db || S.solaLettura) return;
+  $('#rTesto').value = '';
+  aggiornaIncolla();
+  apri(finestre.incolla, e.currentTarget);
+});
+$('#bRiepilogo').addEventListener('click', e => { aggiornaRiepilogo(); apri(finestre.riepilogo, e.currentTarget); });
+$('#bExcel').addEventListener('click', scaricaExcel);
+$('#lAllergie').addEventListener('click', () => { S.filtro = 'allergie'; salvaPreferenze(); render(); $('#tElenco').scrollIntoView({ block: 'start' }); });
+$('#filtri').addEventListener('click', e => {
+  const b = e.target.closest('[data-filtro]');
+  if (!b) return;
+  S.filtro = b.dataset.filtro;
+  salvaPreferenze();
+  render();
+});
+$('#ordine').addEventListener('change', e => { S.ordine = e.target.value; salvaPreferenze(); render(); });
+$('#gruppo').addEventListener('change', e => { S.gruppo = e.target.value; salvaPreferenze(); render(); });
+let timerCerca = 0;
+$('#cerca').addEventListener('input', e => { clearTimeout(timerCerca); timerCerca = setTimeout(() => { S.cerca = e.target.value; render(); }, 120); });
+$('#bAzzera').addEventListener('click', () => { S.filtro = 'tutti'; S.cerca = ''; S.gruppo = ''; $('#cerca').value = ''; salvaPreferenze(); render(); });
+$('#righe').addEventListener('click', e => {
+  const invia = e.target.closest('[data-invia]');
+  if (invia) {
+    const inv = S.inviti.get(invia.dataset.invia);
+    if (inv && !inv.inviato) {
+      salva(inv.id, { inviato: oggi() });
+      avviso('«' + inv._.completo + '»: segnato come inviato oggi.', 'Annulla', () => salva(inv.id, { inviato: '' }));
+    }
+    return;
+  }
+  const prom = e.target.closest('[data-promemoria]');
+  if (prom) {
+    const inv = S.inviti.get(prom.dataset.promemoria);
+    if (inv) { salva(inv.id, { promemoria: oggi() }); avviso('Promemoria segnato per «' + inv._.completo + '».'); }
+    return;
+  }
+  const b = e.target.closest('[data-apri]');
+  if (b) apriScheda(b.dataset.apri, b);
+});
+window.addEventListener('online', rifStato);
+window.addEventListener('offline', rifStato);
+
+/* ---------- avvio ---------- */
+async function avvia() {
+  leggiPreferenze();
+  render();
+  const [db, utente, scaricamenti] = await Promise.all([capacita('db'), capacita('user'), capacita('downloads')]);
+  S.db = db;
+  S.utente = utente;
+  S.scaricamenti = scaricamenti;
+  if (!db) {
+    S.problema = 'senza-db';
+    statoSync('errore', 'Lista non disponibile');
+    mostraAvvisoPagina('Questa lista si apre solo da Claude', 'La lista è salvata nella pagina su Claude. Aprila da Claude, con l’account di Ivan o con quello di chi l’ha ricevuta per modificarla.');
+    render();
+    return;
+  }
+  if (utente && typeof utente.can === 'function') {
+    let puo = null;
+    try { puo = await utente.can('data.write'); } catch (e) { puo = null; }
+    if (puo === false) {
+      S.solaLettura = true;
+      S.problema = 'privata';
+      statoSync('ok', 'Solo lettura');
+      mostraAvvisoPagina('Questa lista è privata', 'La vedono e la aggiornano solo Ivan e Jessica.');
+      render();
+      return;
+    }
+  }
+  sottoscrivi();
+}
+if (window.__PROVE__) window.__lista = { S, leggiRisposta, trovaInviti, totali, calcolaInvito, creaXlsx, testoRiepilogo, tabellaTesto, numeroWa, testoPromemoria, conData };
+avvia();
+})();
+</script>
+</body>
+</html>
