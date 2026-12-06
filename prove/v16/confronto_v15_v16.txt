@@ -1,0 +1,146 @@
+OK      (senza nome) a 390px, tema chiaro: busta identica pixel per pixel
+OK      (senza nome) a 390px, tema chiaro: invito aperto identica pixel per pixel
+OK      (senza nome) a 390px, tema chiaro: busta, testo identici
+OK      (senza nome) a 390px, tema chiaro: busta, link identici
+OK      (senza nome) a 390px, tema chiaro: busta, etichette identici
+OK      (senza nome) a 390px, tema chiaro: invito aperto, testo identici
+OK      (senza nome) a 390px, tema chiaro: invito aperto, link identici
+OK      (senza nome) a 390px, tema chiaro: invito aperto, etichette identici
+OK      (senza nome) a 390px, tema scuro: busta identica pixel per pixel
+OK      (senza nome) a 390px, tema scuro: invito aperto identica pixel per pixel
+OK      (senza nome) a 390px, tema scuro: busta, testo identici
+OK      (senza nome) a 390px, tema scuro: busta, link identici
+OK      (senza nome) a 390px, tema scuro: busta, etichette identici
+OK      (senza nome) a 390px, tema scuro: invito aperto, testo identici
+OK      (senza nome) a 390px, tema scuro: invito aperto, link identici
+OK      (senza nome) a 390px, tema scuro: invito aperto, etichette identici
+OK      (senza nome) a 1366px, tema chiaro: busta identica pixel per pixel
+OK      (senza nome) a 1366px, tema chiaro: invito aperto identica pixel per pixel
+OK      (senza nome) a 1366px, tema chiaro: busta, testo identici
+OK      (senza nome) a 1366px, tema chiaro: busta, link identici
+OK      (senza nome) a 1366px, tema chiaro: busta, etichette identici
+OK      (senza nome) a 1366px, tema chiaro: invito aperto, testo identici
+OK      (senza nome) a 1366px, tema chiaro: invito aperto, link identici
+OK      (senza nome) a 1366px, tema chiaro: invito aperto, etichette identici
+OK      #cari-mario-e-lucia a 390px, tema chiaro: busta identica pixel per pixel
+OK      #cari-mario-e-lucia a 390px, tema chiaro: invito aperto identica pixel per pixel
+OK      #cari-mario-e-lucia a 390px, tema chiaro: busta, testo identici
+OK      #cari-mario-e-lucia a 390px, tema chiaro: busta, link identici
+OK      #cari-mario-e-lucia a 390px, tema chiaro: busta, etichette identici
+OK      #cari-mario-e-lucia a 390px, tema chiaro: invito aperto, testo identici
+OK      #cari-mario-e-lucia a 390px, tema chiaro: invito aperto, link identici
+OK      #cari-mario-e-lucia a 390px, tema chiaro: invito aperto, etichette identici
+OK      #cari-mario-e-lucia a 390px, tema scuro: busta identica pixel per pixel
+OK      #cari-mario-e-lucia a 390px, tema scuro: invito aperto identica pixel per pixel
+OK      #cari-mario-e-lucia a 390px, tema scuro: busta, testo identici
+OK      #cari-mario-e-lucia a 390px, tema scuro: busta, link identici
+OK      #cari-mario-e-lucia a 390px, tema scuro: busta, etichette identici
+OK      #cari-mario-e-lucia a 390px, tema scuro: invito aperto, testo identici
+OK      #cari-mario-e-lucia a 390px, tema scuro: invito aperto, link identici
+OK      #cari-mario-e-lucia a 390px, tema scuro: invito aperto, etichette identici
+OK      #cari-mario-e-lucia a 1366px, tema chiaro: busta identica pixel per pixel
+OK      #cari-mario-e-lucia a 1366px, tema chiaro: invito aperto identica pixel per pixel
+OK      #cari-mario-e-lucia a 1366px, tema chiaro: busta, testo identici
+OK      #cari-mario-e-lucia a 1366px, tema chiaro: busta, link identici
+OK      #cari-mario-e-lucia a 1366px, tema chiaro: busta, etichette identici
+OK      #cari-mario-e-lucia a 1366px, tema chiaro: invito aperto, testo identici
+OK      #cari-mario-e-lucia a 1366px, tema chiaro: invito aperto, link identici
+OK      #cari-mario-e-lucia a 1366px, tema chiaro: invito aperto, etichette identici
+OK      #caro-marco a 390px, tema chiaro: busta identica pixel per pixel
+OK      #caro-marco a 390px, tema chiaro: invito aperto identica pixel per pixel
+OK      #caro-marco a 390px, tema chiaro: busta, testo identici
+OK      #caro-marco a 390px, tema chiaro: busta, link identici
+OK      #caro-marco a 390px, tema chiaro: busta, etichette identici
+OK      #caro-marco a 390px, tema chiaro: invito aperto, testo identici
+OK      #caro-marco a 390px, tema chiaro: invito aperto, link identici
+OK      #caro-marco a 390px, tema chiaro: invito aperto, etichette identici
+OK      #caro-marco a 390px, tema scuro: busta identica pixel per pixel
+OK      #caro-marco a 390px, tema scuro: invito aperto identica pixel per pixel
+OK      #caro-marco a 390px, tema scuro: busta, testo identici
+OK      #caro-marco a 390px, tema scuro: busta, link identici
+OK      #caro-marco a 390px, tema scuro: busta, etichette identici
+OK      #caro-marco a 390px, tema scuro: invito aperto, testo identici
+OK      #caro-marco a 390px, tema scuro: invito aperto, link identici
+OK      #caro-marco a 390px, tema scuro: invito aperto, etichette identici
+OK      #caro-marco a 1366px, tema chiaro: busta identica pixel per pixel
+OK      #caro-marco a 1366px, tema chiaro: invito aperto identica pixel per pixel
+OK      #caro-marco a 1366px, tema chiaro: busta, testo identici
+OK      #caro-marco a 1366px, tema chiaro: busta, link identici
+OK      #caro-marco a 1366px, tema chiaro: busta, etichette identici
+OK      #caro-marco a 1366px, tema chiaro: invito aperto, testo identici
+OK      #caro-marco a 1366px, tema chiaro: invito aperto, link identici
+OK      #caro-marco a 1366px, tema chiaro: invito aperto, etichette identici
+OK      #cara-famiglia-rossi a 390px, tema chiaro: busta identica pixel per pixel
+OK      #cara-famiglia-rossi a 390px, tema chiaro: invito aperto identica pixel per pixel
+OK      #cara-famiglia-rossi a 390px, tema chiaro: busta, testo identici
+OK      #cara-famiglia-rossi a 390px, tema chiaro: busta, link identici
+OK      #cara-famiglia-rossi a 390px, tema chiaro: busta, etichette identici
+OK      #cara-famiglia-rossi a 390px, tema chiaro: invito aperto, testo identici
+OK      #cara-famiglia-rossi a 390px, tema chiaro: invito aperto, link identici
+OK      #cara-famiglia-rossi a 390px, tema chiaro: invito aperto, etichette identici
+OK      #cara-famiglia-rossi a 390px, tema scuro: busta identica pixel per pixel
+OK      #cara-famiglia-rossi a 390px, tema scuro: invito aperto identica pixel per pixel
+OK      #cara-famiglia-rossi a 390px, tema scuro: busta, testo identici
+OK      #cara-famiglia-rossi a 390px, tema scuro: busta, link identici
+OK      #cara-famiglia-rossi a 390px, tema scuro: busta, etichette identici
+OK      #cara-famiglia-rossi a 390px, tema scuro: invito aperto, testo identici
+OK      #cara-famiglia-rossi a 390px, tema scuro: invito aperto, link identici
+OK      #cara-famiglia-rossi a 390px, tema scuro: invito aperto, etichette identici
+OK      #cara-famiglia-rossi a 1366px, tema chiaro: busta identica pixel per pixel
+OK      #cara-famiglia-rossi a 1366px, tema chiaro: invito aperto identica pixel per pixel
+OK      #cara-famiglia-rossi a 1366px, tema chiaro: busta, testo identici
+OK      #cara-famiglia-rossi a 1366px, tema chiaro: busta, link identici
+OK      #cara-famiglia-rossi a 1366px, tema chiaro: busta, etichette identici
+OK      #cara-famiglia-rossi a 1366px, tema chiaro: invito aperto, testo identici
+OK      #cara-famiglia-rossi a 1366px, tema chiaro: invito aperto, link identici
+OK      #cara-famiglia-rossi a 1366px, tema chiaro: invito aperto, etichette identici
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema chiaro: busta identica pixel per pixel
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema chiaro: invito aperto identica pixel per pixel
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema chiaro: busta, testo identici
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema chiaro: busta, link identici
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema chiaro: busta, etichette identici
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema chiaro: invito aperto, testo identici
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema chiaro: invito aperto, link identici
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema chiaro: invito aperto, etichette identici
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema scuro: busta identica pixel per pixel
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema scuro: invito aperto identica pixel per pixel
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema scuro: busta, testo identici
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema scuro: busta, link identici
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema scuro: busta, etichette identici
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema scuro: invito aperto, testo identici
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema scuro: invito aperto, link identici
+OK      #Care-Anna-e-Giulia-De-Santis a 390px, tema scuro: invito aperto, etichette identici
+OK      #Care-Anna-e-Giulia-De-Santis a 1366px, tema chiaro: busta identica pixel per pixel
+OK      #Care-Anna-e-Giulia-De-Santis a 1366px, tema chiaro: invito aperto identica pixel per pixel
+OK      #Care-Anna-e-Giulia-De-Santis a 1366px, tema chiaro: busta, testo identici
+OK      #Care-Anna-e-Giulia-De-Santis a 1366px, tema chiaro: busta, link identici
+OK      #Care-Anna-e-Giulia-De-Santis a 1366px, tema chiaro: busta, etichette identici
+OK      #Care-Anna-e-Giulia-De-Santis a 1366px, tema chiaro: invito aperto, testo identici
+OK      #Care-Anna-e-Giulia-De-Santis a 1366px, tema chiaro: invito aperto, link identici
+OK      #Care-Anna-e-Giulia-De-Santis a 1366px, tema chiaro: invito aperto, etichette identici
+OK      #x-4e69636f6cc3b2 a 390px, tema chiaro: busta identica pixel per pixel
+OK      #x-4e69636f6cc3b2 a 390px, tema chiaro: invito aperto identica pixel per pixel
+OK      #x-4e69636f6cc3b2 a 390px, tema chiaro: busta, testo identici
+OK      #x-4e69636f6cc3b2 a 390px, tema chiaro: busta, link identici
+OK      #x-4e69636f6cc3b2 a 390px, tema chiaro: busta, etichette identici
+OK      #x-4e69636f6cc3b2 a 390px, tema chiaro: invito aperto, testo identici
+OK      #x-4e69636f6cc3b2 a 390px, tema chiaro: invito aperto, link identici
+OK      #x-4e69636f6cc3b2 a 390px, tema chiaro: invito aperto, etichette identici
+OK      #x-4e69636f6cc3b2 a 390px, tema scuro: busta identica pixel per pixel
+OK      #x-4e69636f6cc3b2 a 390px, tema scuro: invito aperto identica pixel per pixel
+OK      #x-4e69636f6cc3b2 a 390px, tema scuro: busta, testo identici
+OK      #x-4e69636f6cc3b2 a 390px, tema scuro: busta, link identici
+OK      #x-4e69636f6cc3b2 a 390px, tema scuro: busta, etichette identici
+OK      #x-4e69636f6cc3b2 a 390px, tema scuro: invito aperto, testo identici
+OK      #x-4e69636f6cc3b2 a 390px, tema scuro: invito aperto, link identici
+OK      #x-4e69636f6cc3b2 a 390px, tema scuro: invito aperto, etichette identici
+OK      #x-4e69636f6cc3b2 a 1366px, tema chiaro: busta identica pixel per pixel
+OK      #x-4e69636f6cc3b2 a 1366px, tema chiaro: invito aperto identica pixel per pixel
+OK      #x-4e69636f6cc3b2 a 1366px, tema chiaro: busta, testo identici
+OK      #x-4e69636f6cc3b2 a 1366px, tema chiaro: busta, link identici
+OK      #x-4e69636f6cc3b2 a 1366px, tema chiaro: busta, etichette identici
+OK      #x-4e69636f6cc3b2 a 1366px, tema chiaro: invito aperto, testo identici
+OK      #x-4e69636f6cc3b2 a 1366px, tema chiaro: invito aperto, link identici
+OK      #x-4e69636f6cc3b2 a 1366px, tema chiaro: invito aperto, etichette identici
+
+144/144 confronti uguali, 0 diversi

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ivan e Jessica//Invito di matrimonio//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:matrimonio-ivan-jessica-20270626@invito
+SEQUENCE:1
+DTSTAMP:20261202T111046Z
+DTSTART:20270626T090000Z
+DTEND:20270626T210000Z
+SUMMARY:Matrimonio di Ivan & Jessica
+LOCATION:Palazzo comunale di Capannori\, Piazza Aldo Moro 1\, Capannori (LU
+ )
+GEO:43.8493275;10.5751441
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Piazza Aldo Moro 1, Capann
+ ori";X-APPLE-RADIUS=120;X-TITLE="Palazzo comunale di Capannori":geo:43.849
+ 3275,10.5751441
+DESCRIPTION:Per il maltempo il rito civile delle 11 si terrà nella sala de
+ l Palazzo comunale di Capannori\, Piazza Aldo Moro 1.\nA seguire pranzo e 
+ festa al Bardotto\, Via delle Pinete\, Nozzano (Lucca).\nConferme entro il
+  31 maggio: Ivan 328 966 7303\, Jessica 348 324 1927.\nInvito: https://iva
+ n-ava.github.io/matrimonio/
+URL:https://ivan-ava.github.io/matrimonio/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Domani il matrimonio di Ivan & Jessica
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oggi alle 11 il matrimonio di Ivan & Jessica
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

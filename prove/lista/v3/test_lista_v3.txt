@@ -1,0 +1,307 @@
+OK      file: dimensione ragionevole
+OK      file: titolo della pagina
+OK      file: viewport per il telefono
+OK      file: nessun segnaposto rimasto
+OK      file: i link portano al sito ufficiale
+OK      file: niente «IBAN»
+OK      file: niente «IT72»
+OK      file: niente «fonts.googleapis»
+OK      file: niente «<script src»
+OK      file: niente «<link rel="stylesheet"»
+OK      file: funzioni del link prese dall'invito
+OK      file: blocco dell'invito riconoscibile
+OK      file: quattro caratteri incorporati
+OK      file: niente autofocus (nella cornice di Claude il browser lo blocca e scrive errori)
+OK      link: stesso numero di inviti del generatore
+OK      link: saluto, link, messaggio WhatsApp e avvisi identici a «Crea i link personali» (21 nomi)
+OK      link: famiglia senza saluto diventa «Cara famiglia Rossi»
+OK      link: lettere accentate con codice x-
+OK      link: riga vuota non è un invito
+OK      risposta: letta la conferma vera di «cari-mario-e-lucia»
+OK      risposta: «cari-mario-e-lucia» senza data di WhatsApp
+OK      risposta: letta la conferma vera di «caro-marco»
+OK      risposta: «caro-marco» senza data di WhatsApp
+OK      risposta: letta la conferma vera di «cari-paolo-e-chiara»
+OK      risposta: «cari-paolo-e-chiara» senza data di WhatsApp
+OK      risposta: letta la conferma vera di «cara-zia-anna»
+OK      risposta: «cara-zia-anna» senza data di WhatsApp
+OK      risposta: invito con lettere accentate (codice x-)
+OK      risposta: iPhone, più messaggi
+OK      risposta: Android, più messaggi
+OK      risposta: chat esportata
+OK      risposta: a capo di Windows e spazi strani
+OK      risposta: grassetti di WhatsApp
+OK      risposta: con due messaggi incollati vale l'ultimo
+OK      risposta: testo non valido rifiutato ('')
+OK      risposta: testo non valido rifiutato ('Ciao! Ci saremo in t')
+OK      risposta: testo non valido rifiutato ('Nome: \nPresenza: for')
+OK      risposta: testo non valido rifiutato ("Grazie mille per l'i")
+OK      date: «il 15 dic» con l'articolo giusto
+OK      date: «l’8 dic» con l'articolo giusto
+OK      date: «il 1° dic» con l'articolo giusto
+OK      date: «dell’11 nov» con l'articolo giusto
+OK      date: «dell’8 mar» con l'articolo giusto
+OK      date: «del 26 giu» con l'articolo giusto
+OK      date: «l’8 gen 2027» con l'articolo giusto
+OK      date: «al 1° dicembre 2026»
+OK      date: «all’8 gennaio 2027»
+OK      date: «all’11 maggio 2027»
+OK      date: «il 31 maggio 2027»
+OK      telefono: «328 123 4567» diventa «393281234567»
+OK      telefono: «+39 328 1234567» diventa «393281234567»
+OK      telefono: «0039 3281234567» diventa «393281234567»
+OK      telefono: «393281234567» diventa «393281234567»
+OK      telefono: «0583 123456» diventa «390583123456»
+OK      telefono: «+44 20 7946 0958» diventa «442079460958»
+OK      telefono: «123» diventa «nessun numero»
+OK      telefono: «» diventa «nessun numero»
+OK      date: scadenza il 05/12/2026
+OK      promemoria: testo per più persone
+OK      promemoria: testo per una persona
+OK      date: scadenza il 30/05/2027
+OK      date: scadenza il 31/05/2027
+OK      date: scadenza il 01/06/2027
+OK      promemoria: dopo il 31 maggio non cita più la scadenza
+OK      date: scadenza il 25/06/2027
+OK      date: scadenza il 26/06/2027
+OK      date: scadenza il 02/07/2027
+OK      vuota: si vede l'invito a cominciare
+OK      vuota: totali a zero
+OK      vuota: stato «Tutto salvato»
+OK      aggiungi: all'apertura non parte la tastiera (fuoco sulla X)
+OK      aggiungi: anteprima di ogni riga piena (righe vuote saltate)
+OK      aggiungi: saluto, busta e posti previsti
+OK      aggiungi: famiglia
+OK      aggiungi: lo stesso nome scritto due volte (anche minuscolo) entra una volta
+OK      aggiungi: avviso sulle maiuscole (come il generatore)
+OK      aggiungi: avviso sul saluto al singolare
+OK      aggiungi: spazi tolti, singolare
+OK      aggiungi: tasto con il numero
+OK      aggiungi: quattro documenti, nell'ordine, con il gruppo
+OK      aggiungi: campi iniziali vuoti
+OK      aggiungi: righe in lista
+OK      aggiungi: avviso in basso
+OK      aggiungi: totali aggiornati
+OK      aggiungi: un nome già in lista non si aggiunge
+OK      aggiungi: Esc chiude e sblocca la pagina
+OK      aggiungi: nessun errore e nessuna richiesta esterna
+OK      scheda: titolo e stato
+OK      scheda: come lo vedrà l'invitato
+OK      scheda: il fuoco va sulla X, niente tastiera
+OK      scheda: WhatsApp alla chat giusta con il messaggio singolare
+OK      scheda: numero riconosciuto e scritto in chiaro
+OK      scheda: «Guarda l'invito» e link
+OK      scheda: «Invia su WhatsApp» segna la data di oggi
+OK      scheda: WhatsApp si apre fuori dalla pagina
+OK      scheda: nota con «Annulla»
+OK      scheda: «Annulla» toglie la data
+OK      scheda: «Copia il messaggio»
+OK      scheda: dopo la copia propone di segnare l'invio
+OK      scheda: segnato dopo la copia
+OK      scheda: gruppo, note e posti previsti salvati
+OK      scheda: «Salvato» in alto
+OK      scheda: «Sì» a mano riprende i posti previsti, il nome e la data
+OK      scheda: adulti, allergie e pensiero salvati
+OK      scheda: un saluto vuoto non si salva
+OK      scheda: lasciando il campo vuoto torna il saluto di prima
+OK      scheda: cambiando i nomi l'anteprima segue e avvisa che il link cambia
+OK      scheda: nuovo saluto salvato, anche nella lista
+OK      scheda: una modifica fatta altrove arriva, senza toccare il campo che stai scrivendo
+OK      scheda: chiudendo si salva quello che stavi scrivendo
+OK      elimina: chiede conferma
+OK      elimina: «No» non elimina
+OK      elimina: eliminato, con avviso
+OK      elimina: «Annulla» lo rimette com'era, stesso posto
+OK      scheda: se l'invito viene eliminato altrove, la scheda si chiude e lo dice
+OK      scheda: nessun errore e nessuna richiesta esterna
+OK      lista: «Invia su WhatsApp» sulle righe da mandare
+OK      lista: messaggio plurale, contatto da scegliere
+OK      lista: avviso con «Annulla»
+OK      lista: la riga passa a «In attesa»
+OK      lista: «Annulla» toglie la data e chi l'ha mandato
+OK      lista: «Promemoria» per chi aspetta da più di 7 giorni
+OK      lista: niente promemoria dopo soli 3 giorni
+OK      lista: niente promemoria se ne è appena partito uno
+OK      lista: testo del promemoria
+OK      lista: dopo il promemoria il tasto sparisce per una settimana
+OK      incolla: tasto spento finché non c'è un messaggio
+OK      incolla: mostra cosa ha letto
+OK      incolla: trova da sola l'invito giusto (famiglia Rossi)
+OK      incolla: data presa dal messaggio di WhatsApp
+OK      incolla: registrata, con avviso
+OK      incolla: totali aggiornati subito
+OK      incolla: «Annulla» rimette com'era
+OK      incolla: «Anna De Santis» porta a «Care Anna e Giulia De Santis»
+OK      incolla: senza data di WhatsApp vale oggi
+OK      incolla: «Purtroppo no» registrato
+OK      incolla: avvisa se sostituisce una risposta già arrivata
+OK      incolla: si riapre vuota
+OK      incolla: se il nome non c'è, chiede di scegliere
+OK      incolla: si può creare un invito nuovo
+OK      incolla: invito nuovo creato con la risposta
+OK      incolla: «Apri» porta alla scheda del nuovo invito
+OK      incolla: un messaggio scritto a mano non si registra da solo
+OK      incolla nella scheda: compila i campi, richiude il riquadro e lo dice
+OK      incolla: nessun errore e nessuna richiesta esterna
+OK      elenco: dal sito parte verso Ivan, nel formato atteso
+OK      elenco: il tasto si chiama «Incolla un messaggio»
+OK      elenco: finestra «Incolla un messaggio»
+OK      elenco: anteprima invito per invito (già segnati, da segnare, nuovi)
+OK      elenco: «Mandati da» già su Jessica
+OK      elenco: il tasto dice quanti ne registra
+OK      elenco: chi era già segnato resta com'è, l'invito nuovo è aggiunto
+OK      elenco: avviso dopo la registrazione
+OK      elenco: «Annulla» rimette tutto com'era, anche l'invito aggiunto
+OK      elenco: nella riga «inviato … da Jessica»
+OK      elenco: compare il filtro «Da Jessica»
+OK      elenco: il filtro mostra gli inviti di Jessica
+OK      elenco: il riepilogo dice quanti ne ha mandati Jessica
+OK      elenco: incollato due volte non cambia niente
+OK      elenco: scegliendo Ivan non sovrascrive gli inviti di Jessica
+OK      scheda: «Mandato da» con Jessica scelta
+OK      scheda: «Mandato da» si può cambiare
+OK      scheda: «Togli» toglie anche chi l'ha mandato
+OK      scheda: «Oggi» segna Ivan, che usa la lista
+OK      elenco: sul computer «da Jessica» sotto la data
+OK      excel: colonna «Mandato da»
+OK      elenco: nessun errore e nessuna richiesta esterna
+OK      invio: se la lista la usa Jessica (da Editor), l'invio risulta suo
+OK      elenco: lettura, caso 1
+OK      elenco: lettura, caso 2
+OK      elenco: lettura, caso 3
+OK      elenco: lettura, caso 4
+OK      elenco: lettura, caso 5
+OK      elenco: un elenco vuoto non si registra e lo dice
+OK      elenco: lettura senza errori
+OK      totali: inviti mandati, risposte, adulti e bambini confermati
+OK      totali: etichette
+OK      totali: stima con i posti previsti
+OK      totali: barra proporzionata
+OK      totali: barra leggibile anche a voce
+OK      lista: conteggio
+OK      filtri: «Sì»
+OK      filtri: «In attesa» mostra i mandati senza risposta
+OK      filtri: «Da mandare»
+OK      filtri: «No»
+OK      filtri: «2 con allergie» dai totali
+OK      ricerca: «rossi» trova saluto e nome della risposta
+OK      ricerca: nessun risultato, con «Mostra tutti»
+OK      ricerca: «Mostra tutti» azzera
+OK      ricerca: accenti indifferenti
+OK      ordine: per nome, senza saluto e senza «zia», «nonni», «famiglia», «signori»
+OK      ordine: per risposta
+OK      ordine: per data di invio, i più recenti in cima e quelli da mandare in fondo
+OK      gruppi: compare il filtro per gruppo
+OK      gruppi: «Colleghi»
+OK      preferenze: filtro e ordine ricordati su questo telefono
+OK      riepilogo: situazione completa
+OK      riepilogo: per il ristorante
+OK      riepilogo: lo stesso testo su WhatsApp
+OK      riepilogo: «Copia»
+OK      tempo reale: un invito aggiunto da Jessica compare subito
+OK      dati strani: puliti e mostrati come testo, senza rompere niente
+OK      totali: nessun errore e nessuna richiesta esterna
+OK      excel: nome del file
+OK      excel: avviso
+OK      excel: archivio integro
+OK      excel: titolo e sottotitolo
+OK      excel: colonne nell'ordine giusto
+OK      excel: una riga per invito
+OK      excel: totali con formule vere
+OK      excel: valori dei totali già calcolati
+OK      excel: riga completa, con date vere
+OK      excel: link personale cliccabile
+OK      excel: in attesa senza numeri, con i previsti
+OK      excel: stati
+OK      excel: telefono come testo
+OK      excel: intestazione bloccata e filtri
+OK      excel: in stampa le prime 9 colonne su A4 orizzontale
+OK      excel: tendina sulla risposta
+OK      excel: tendina su «Mandato da»
+OK      excel: numeri da 0 a 20 su adulti, bambini e previsti
+OK      excel: colori per la risposta
+OK      excel: intestazione bordeaux
+OK      excel: LibreOffice lo apre
+OK      excel: LibreOffice calcola dalle formule gli stessi totali
+OK      excel: si stampa (PDF da LibreOffice)
+OK      excel: dove non si scaricano file, copia la tabella
+OK      excel: e lo dice
+OK      excel: anche con la lista vuota
+OK      stati: fuori da Claude lo spiega e non fa finta di salvare
+OK      stati: stato in alto
+OK      stati: chi non ha il permesso non vede i dati
+OK      stati: se il salvataggio non riesce lo dice
+OK      stati: riprova una volta da sola prima di arrendersi
+OK      stati: se non si salva, la riga torna «Da mandare»
+OK      stati: se Claude non dice i permessi, si prova a usare la lista
+OK      stati: mentre apre lo dice
+OK      stati: dopo 10 secondi senza risposta lo dice
+OK      larghezze 320px: niente esce dallo schermo
+OK      larghezze 320px: una scheda per invito
+OK      larghezze 320px: i totali stanno nel primo schermo
+OK      larghezze 320px: la scheda dell'invito sta nello schermo
+OK      larghezze 320px: la scheda scorre solo in verticale
+OK      larghezze 320px: «Incolla un messaggio» sta nello schermo
+OK      larghezze 320px: nessun errore e nessuna richiesta esterna
+OK      larghezze 360px: niente esce dallo schermo
+OK      larghezze 360px: una scheda per invito
+OK      larghezze 360px: i totali stanno nel primo schermo
+OK      larghezze 360px: nessun errore e nessuna richiesta esterna
+OK      larghezze 375px: niente esce dallo schermo
+OK      larghezze 375px: una scheda per invito
+OK      larghezze 375px: i totali stanno nel primo schermo
+OK      larghezze 375px: nessun errore e nessuna richiesta esterna
+OK      larghezze 390px: niente esce dallo schermo
+OK      larghezze 390px: una scheda per invito
+OK      larghezze 390px: i totali stanno nel primo schermo
+OK      larghezze 390px: la scheda dell'invito sta nello schermo
+OK      larghezze 390px: la scheda scorre solo in verticale
+OK      larghezze 390px: «Incolla un messaggio» sta nello schermo
+OK      larghezze 390px: nessun errore e nessuna richiesta esterna
+OK      larghezze 414px: niente esce dallo schermo
+OK      larghezze 414px: una scheda per invito
+OK      larghezze 414px: i totali stanno nel primo schermo
+OK      larghezze 414px: nessun errore e nessuna richiesta esterna
+OK      larghezze 600px: niente esce dallo schermo
+OK      larghezze 600px: una scheda per invito
+OK      larghezze 600px: nessun errore e nessuna richiesta esterna
+OK      larghezze 700px: niente esce dallo schermo
+OK      larghezze 700px: una scheda per invito
+OK      larghezze 700px: la scheda dell'invito sta nello schermo
+OK      larghezze 700px: la scheda scorre solo in verticale
+OK      larghezze 700px: «Incolla un messaggio» sta nello schermo
+OK      larghezze 700px: nessun errore e nessuna richiesta esterna
+OK      larghezze 768px: niente esce dallo schermo
+OK      larghezze 768px: una scheda per invito
+OK      larghezze 768px: nessun errore e nessuna richiesta esterna
+OK      larghezze 1024px: niente esce dallo schermo
+OK      larghezze 1024px: una scheda per invito
+OK      larghezze 1024px: nessun errore e nessuna richiesta esterna
+OK      larghezze 1040px: niente esce dallo schermo
+OK      larghezze 1040px: foglio a colonne
+OK      larghezze 1040px: nessun errore e nessuna richiesta esterna
+OK      larghezze 1280px: niente esce dallo schermo
+OK      larghezze 1280px: foglio a colonne
+OK      larghezze 1280px: nessun errore e nessuna richiesta esterna
+OK      larghezze 1366px: niente esce dallo schermo
+OK      larghezze 1366px: foglio a colonne
+OK      larghezze 1366px: la scheda dell'invito sta nello schermo
+OK      larghezze 1366px: la scheda scorre solo in verticale
+OK      larghezze 1366px: «Incolla un messaggio» sta nello schermo
+OK      larghezze 1366px: nessun errore e nessuna richiesta esterna
+OK      larghezze 1440px: niente esce dallo schermo
+OK      larghezze 1440px: foglio a colonne
+OK      larghezze 1440px: nessun errore e nessuna richiesta esterna
+OK      larghezze 390px: «Aggiungi inviti» sta nello schermo
+OK      temi: di notte fondo bordeaux scuro e cartoncini bianchi
+OK      temi: di giorno titolo e numeri bordeaux
+OK      temi: segue anche il tema scelto in Claude (data-theme)
+OK      movimento ridotto: niente animazioni
+OK      caratteri: Cormorant Garamond e Pinyon Script caricati
+OK      accessibilità: ogni comando ha un nome
+OK      accessibilità: comandi grandi almeno 40 px
+OK      accessibilità: niente testo sotto i 14 px
+OK      accessibilità: campi da 16 px o più (niente zoom su iPhone)
+OK      accessibilità: si naviga con la tastiera
+OK      testi: estratti in testi_lista_v3.txt
+306/306 prove superate, 0 non superate

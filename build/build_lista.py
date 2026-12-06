@@ -1,6 +1,7 @@
 """Costruisce la pagina «Ivan & Jessica · Lista degli invitati» a partire dal suo modello.
 
-Uso: python3 -I build_lista.py <versione> --template ../src/lista_template_v1.html [--invito ../src/invito_template_v15.html] [--url URL]
+Uso: python3 -I build_lista.py <versione> --template ../src/lista_template_v1.html [--invito ../src/invito_template_v15.html]
+     [--generatore ../out/v15/generatore/crea_link_ivan_jessica_v15.html] [--url URL]
 Scrive out/lista/<versione>/lista_invitati_<versione>.html. Niente viene sovrascritto.
 
 Le funzioni che creano saluto, link personale e messaggio WhatsApp NON sono riscritte: vengono prese con grab()
@@ -70,7 +71,7 @@ def font_lista():
     return "\n".join(scelti)
 
 
-def costruisci(versione, template, invito, url, out=None):
+def costruisci(versione, template, invito, url, out=None, generatore=None):
     t = C.leggi(template)
     inv = C.leggi(invito)
     blocco = funzioni_link(inv)
@@ -85,15 +86,16 @@ def costruisci(versione, template, invito, url, out=None):
         i = t.index("@@")
         raise SystemExit(f"segnaposto non sostituito vicino a: {t[i - 40:i + 40]!r}")
 
-    # controllo: ogni funzione presa dall'invito c'e' identica anche nella pagina «Crea i link personali» v15
-    gen = os.path.join(C.RADICE, "out", "v15", "generatore", "crea_link_ivan_jessica_v15.html")
+    # controllo: ogni funzione presa dall'invito c'e' identica anche nella pagina «Crea i link personali»
+    gen = generatore or os.path.join(C.RADICE, "out", "v15", "generatore", "crea_link_ivan_jessica_v15.html")
+    nome_gen = os.path.basename(gen)
     if os.path.exists(gen):
         g = C.leggi(gen)
         for firma in FUNZIONI:
             corpo = firma + " " + C.grab(inv, firma)
             if corpo not in g:
-                raise SystemExit(f"[controllo] {firma} diversa da quella di «Crea i link personali» v15")
-        print("funzioni del link identiche a «Crea i link personali» v15")
+                raise SystemExit(f"[controllo] {firma} diversa da quella di {nome_gen}")
+        print(f"funzioni del link identiche a {nome_gen}")
 
     out = out or os.path.join(C.RADICE, "out", "lista")
     percorso = os.path.join(out, versione, f"lista_invitati_{versione}.html")
@@ -109,5 +111,6 @@ if __name__ == "__main__":
     a.add_argument("--invito", default=os.path.join(C.RADICE, "src", "invito_template_v15.html"))
     a.add_argument("--url", default=URL_UFFICIALE)
     a.add_argument("--out")
+    a.add_argument("--generatore", default=None, help="pagina «Crea i link personali» con cui confrontare le funzioni del link")
     x = a.parse_args()
-    costruisci(x.versione, x.template, x.invito, x.url, x.out)
+    costruisci(x.versione, x.template, x.invito, x.url, x.out, x.generatore)

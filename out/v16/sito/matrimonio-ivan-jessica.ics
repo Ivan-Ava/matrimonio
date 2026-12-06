@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ivan e Jessica//Invito di matrimonio//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:matrimonio-ivan-jessica-20270626@invito
+SEQUENCE:0
+DTSTAMP:20261202T111046Z
+DTSTART:20270626T090000Z
+DTEND:20270626T210000Z
+SUMMARY:Matrimonio di Ivan & Jessica
+LOCATION:Parco Pandora\, Via Nuova 29\, Segromigno in Monte\, Capannori (LU
+ )
+GEO:43.8800387;10.5942133
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Via Nuova 29, Segromigno i
+ n Monte, Capannori";X-APPLE-RADIUS=120;X-TITLE="Parco Pandora":geo:43.8800
+ 387,10.5942133
+DESCRIPTION:Rito civile alle 11 al Parco Pandora\, Via Nuova 29\, Segromign
+ o in Monte (Capannori).\nA seguire pranzo e festa al Bardotto\, Via delle 
+ Pinete\, Nozzano (Lucca).\nSe piove\, il rito si terrà nella sala del Pal
+ azzo comunale di Capannori\, Piazza Aldo Moro 1.\nConferme entro il 31 mag
+ gio: Ivan 328 966 7303\, Jessica 348 324 1927.\nInvito: https://ivan-ava.g
+ ithub.io/matrimonio/
+URL:https://ivan-ava.github.io/matrimonio/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Domani il matrimonio di Ivan & Jessica
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oggi alle 11 il matrimonio di Ivan & Jessica
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

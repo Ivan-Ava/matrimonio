@@ -75,11 +75,11 @@
   }
   const db = Object.freeze({ doc: rifDoc, collection: rifColl });
   const user = Object.freeze({
-    isOwner: async () => true,
+    isOwner: async () => !opz.nonProprietario,
     canEdit: async () => !!opz.puoScrivere,
     can: async nome => (nome === 'data.write' ? (opz.canNull ? null : !!opz.puoScrivere) : null),
     id: async () => 'u_prova',
-    me: async () => ({ id: 'u_prova', name: '', avatarUrl: 'data:,', color: '#888', email: null, isOwner: true, canEdit: !!opz.puoScrivere })
+    me: async () => ({ id: 'u_prova', name: '', avatarUrl: 'data:,', color: '#888', email: null, isOwner: !opz.nonProprietario, canEdit: !!opz.puoScrivere })
   });
   const downloads = Object.freeze({
     async save({ filename, data }) {
