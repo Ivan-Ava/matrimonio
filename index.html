@@ -198,6 +198,18 @@ legend{padding:0}
 .spiega strong{color:var(--bordeaux);font-weight:600}
 .esempio{font-weight:600;color:var(--bordeaux);white-space:nowrap}
 .g-lista li.g-avviso{background:var(--rosa);border-color:transparent;font-size:16.5px;line-height:1.45;color:var(--inchiostro2)}
+.g-stato{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--filo);font:600 16.5px/1.35 var(--serif);color:var(--oro)}
+.g-stato:empty{display:none}
+.g-piccolo{min-height:44px;padding:6px 2px;background:none;border:0;font:600 16.5px/1.25 var(--serif);color:var(--bordeaux);text-decoration:underline;text-decoration-color:rgba(110,20,39,.4);text-underline-offset:3px;cursor:pointer}
+.g-riferisci{margin-top:22px;border:1px solid var(--filo);border-radius:14px;padding:16px;background:#fffdfa}
+.g-riferisci h3{font:600 20px/1.25 var(--serif);color:var(--bordeaux);margin:0 0 6px}
+.g-conto{font-size:17px;line-height:1.45;color:var(--inchiostro2);margin:0 0 14px}
+.g-chi{margin:0 0 14px}
+.g-chi legend{display:block;font:600 16px/1.3 var(--serif);color:var(--tenue);margin-bottom:8px}
+.g-riferisci .g-azioni .btn{flex:1 1 200px}
+.g-esito{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;font-size:16.5px;line-height:1.45;color:var(--inchiostro2);margin-top:12px}
+.g-esito:empty{display:none}
+.g-tutti{text-align:center;margin-top:6px}
 
 /* ---------- busta ---------- */
 .busta{position:fixed;inset:0;z-index:50;display:grid;place-items:center;overflow:auto;padding:max(20px,env(safe-area-inset-top)) 16px max(20px,env(safe-area-inset-bottom));background:radial-gradient(130% 85% at 50% 30%,#7d1932 0%,#5a1022 46%,#33060f 100%);transition:opacity .7s ease,visibility 0s linear .7s}
@@ -307,6 +319,23 @@ legend{padding:0}
     </div>
     <button type="button" class="btn primario" id="gCrea">Crea i link</button>
     <ol class="g-lista" id="gLista"></ol>
+    <div class="g-riferisci" id="gRiferisci" hidden>
+      <h3 id="tRiferisci">Inviti mandati</h3>
+      <p class="g-conto" id="gConto"></p>
+      <fieldset class="g-chi">
+        <legend>Chi li manda da qui</legend>
+        <div class="pillole">
+          <label class="pillola"><input type="radio" name="gChi" value="Jessica"><span>Jessica</span></label>
+          <label class="pillola"><input type="radio" name="gChi" value="Ivan"><span>Ivan</span></label>
+        </div>
+      </fieldset>
+      <div class="g-azioni">
+        <a class="btn primario" id="gManda" href="https://wa.me/" target="_blank" rel="noopener">Manda l’elenco a Ivan</a>
+        <button type="button" class="btn" id="gCopiaElenco">Copia l’elenco</button>
+      </div>
+      <p class="g-esito" id="gEsito" role="status" aria-live="polite"></p>
+      <p class="g-tutti"><a class="g-piccolo" id="gTutto" href="https://wa.me/" target="_blank" rel="noopener">Rimanda a Ivan l’elenco completo</a><button type="button" class="g-piccolo" id="gTuttoCopia" hidden>Copia l’elenco completo</button></p>
+    </div>
   </section>
 
   <div class="avviso" data-sede="comune" role="status" hidden>
@@ -743,6 +772,178 @@ function creaElemento(tag, classe, testo) {
   if (testo != null) el.textContent = testo;
   return el;
 }
+/* ---------- inviti mandati da qui: segni ed elenco per Ivan (dalla v16) ---------- */
+const CHIAVE_MANDATI = 'ij-gen-mandati';   // { codice: { t: saluto, d: data di invio, r: data dell'elenco riferito, n: ordine } }
+const CHIAVE_CHI = 'ij-gen-chi';           // 'Jessica' o 'Ivan': chi manda gli inviti da qui
+const MESI_G = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
+let mandati = null;          // letti una volta dalla memoria; se la memoria non c'è, valgono finché la pagina è aperta
+let chiScelto = '';
+let ultimoElenco = [];       // codici dell'ultimo elenco riferito, per «Annulla»
+let riferisciPronto = false;
+function isoDi(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+function oggiIso() { return isoDi(new Date()); }
+function dataValida(s) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || ''));
+  return m && isoDi(new Date(+m[1], +m[2] - 1, +m[3])) === s ? s : '';
+}
+function caricaMandati() {
+  if (mandati) return mandati;
+  mandati = {};
+  try {
+    const o = JSON.parse(memoria.leggi(CHIAVE_MANDATI) || '{}');
+    if (o && typeof o === 'object' && !Array.isArray(o)) {
+      for (const [k, v] of Object.entries(o)) {
+        const saluto = v && typeof v.t === 'string' ? v.t.replace(/\s+/g, ' ').trim().slice(0, 120) : '';
+        const d = v ? dataValida(v.d) : '';
+        if (/^[A-Za-z0-9-]{1,800}$/.test(k) && saluto && d) mandati[k] = { t: saluto, d, r: dataValida(v.r), n: Number.isFinite(v.n) ? v.n : 0 };
+      }
+    }
+  } catch (e) { /* memoria illeggibile: si riparte da capo */ }
+  return mandati;
+}
+function salvaMandati() { memoria.scrivi(CHIAVE_MANDATI, JSON.stringify(mandati)); }
+function chiManda() {
+  if (!chiScelto) {
+    const s = memoria.leggi(CHIAVE_CHI);
+    chiScelto = s === 'Ivan' || s === 'Jessica' ? s : (CONFIG.apriGeneratore === true ? 'Ivan' : 'Jessica');
+  }
+  return chiScelto;
+}
+function conIl(iso) {   // «il 6 dicembre», «l’8 dicembre», «il 1° dicembre»; l'anno solo se non è quello di oggi
+  const d = new Date(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10));
+  const g = d.getDate();
+  const resto = MESI_G[d.getMonth()] + (d.getFullYear() !== new Date().getFullYear() ? ' ' + d.getFullYear() : '');
+  if (g === 1) return 'il 1° ' + resto;
+  if (g === 8 || g === 11) return 'l’' + g + ' ' + resto;
+  return 'il ' + g + ' ' + resto;
+}
+function dataElenco(iso) { return +iso.slice(8, 10) + '/' + +iso.slice(5, 7) + '/' + iso.slice(0, 4); }
+function quantiInviti(n) { return n + (n === 1 ? ' invito' : ' inviti'); }
+function vociMandate(soloNuove) {
+  return Object.entries(caricaMandati()).filter(([, v]) => !soloNuove || !v.r)
+    .sort((a, b) => a[1].d.localeCompare(b[1].d) || a[1].n - b[1].n);
+}
+function testoElenco(voci) {   // formato fisso: la Lista degli invitati lo legge così com'è
+  return 'Inviti mandati da ' + chiManda() + ' (' + voci.length + ')\n'
+    + voci.map(([, v]) => '• ' + v.t + ' · ' + dataElenco(v.d)).join('\n')
+    + '\nDa incollare nella Lista degli invitati';
+}
+function segnaMandato(codice, saluto) {
+  const m = caricaMandati();
+  if (m[codice]) return;
+  m[codice] = { t: saluto, d: oggiIso(), r: '', n: Date.now() };
+  salvaMandati();
+}
+function statoRiga(p) {
+  const v = caricaMandati()[p.dataset.codice];
+  p.replaceChildren();
+  const tasto = (testo, azione) => {
+    const b = creaElemento('button', 'g-piccolo', testo);
+    b.type = 'button';
+    b.addEventListener('click', azione);
+    p.append(b);
+  };
+  if (v) {
+    const gia = chiManda() === 'Ivan' ? ', già copiato per la lista' : ', già riferito a Ivan';
+    p.append(creaElemento('span', null, 'Mandato ' + conIl(v.d) + (v.r ? gia : '')));
+    if (!v.r) tasto('Annulla', () => { delete caricaMandati()[p.dataset.codice]; salvaMandati(); aggiornaSegni(); });
+  } else if (p.dataset.copiato === '1') {
+    tasto('Segna come mandato', () => { segnaMandato(p.dataset.codice, p.dataset.saluto); aggiornaSegni(); });
+  }
+}
+function contoMandati(tot, nuove, perIvan) {
+  const dove = perIvan ? 'riferire a Ivan' : 'copiare nella lista';
+  const fatto = n => (perIvan ? (n === 1 ? 'riferito' : 'riferiti') + ' a Ivan' : (n === 1 ? 'copiato' : 'copiati') + ' nella lista');
+  const inizio = (tot === 1 ? '1 invito mandato' : tot + ' inviti mandati') + ' da qui, ';
+  if (!nuove) return inizio + (tot === 1 ? 'già ' : 'tutti già ') + fatto(tot) + '.';
+  if (nuove === tot) return inizio + (tot === 1 ? '' : 'tutti ') + 'ancora da ' + dove + '.';
+  return inizio + nuove + ' ancora da ' + dove + '.';
+}
+function aggiornaRiferisci() {
+  const box = $('#gRiferisci');
+  const tutte = vociMandate(false);
+  const nuove = vociMandate(true);
+  box.hidden = !tutte.length;
+  if (!tutte.length) return;
+  const chi = chiManda();
+  const perIvan = chi !== 'Ivan';
+  $$('input[name=gChi]').forEach(r => { r.checked = r.value === chi; });
+  $('#gConto').textContent = contoMandati(tutte.length, nuove.length, perIvan);
+  const manda = $('#gManda');
+  manda.hidden = !perIvan || !nuove.length;
+  manda.href = 'https://wa.me/' + CONFIG.telefoni.ivan + '?text=' + encodeURIComponent(testoElenco(nuove));
+  const copia = $('#gCopiaElenco');
+  copia.hidden = !nuove.length;
+  copia.className = perIvan ? 'btn' : 'btn primario';
+  copia.textContent = perIvan ? 'Copia l’elenco' : 'Copia l’elenco per la lista';
+  const tutto = $('#gTutto');
+  tutto.hidden = !perIvan;
+  tutto.href = 'https://wa.me/' + CONFIG.telefoni.ivan + '?text=' + encodeURIComponent(testoElenco(tutte));
+  $('#gTuttoCopia').hidden = perIvan;
+}
+function aggiornaSegni() {
+  $$('#gLista .g-stato').forEach(statoRiga);
+  aggiornaRiferisci();
+}
+function esitoElenco(testo, conAnnulla) {
+  const p = $('#gEsito');
+  p.replaceChildren(creaElemento('span', null, testo));
+  if (!conAnnulla) return;
+  const b = creaElemento('button', 'g-piccolo', 'Annulla');
+  b.type = 'button';
+  b.addEventListener('click', () => {
+    const m = caricaMandati();
+    ultimoElenco.forEach(k => { if (m[k]) m[k].r = ''; });
+    ultimoElenco = [];
+    salvaMandati();
+    p.replaceChildren();
+    aggiornaSegni();
+  });
+  p.append(b);
+}
+function segnaRiferiti(voci) {
+  const oggi = oggiIso();
+  const m = caricaMandati();
+  ultimoElenco = voci.map(([k]) => k);
+  ultimoElenco.forEach(k => { if (m[k]) m[k].r = oggi; });
+  salvaMandati();
+  aggiornaSegni();
+}
+function preparaRiferisci() {
+  if (riferisciPronto) return;
+  riferisciPronto = true;
+  $$('input[name=gChi]').forEach(r => r.addEventListener('change', () => {
+    if (!r.checked) return;
+    chiScelto = r.value;
+    memoria.scrivi(CHIAVE_CHI, r.value);
+    $('#gEsito').replaceChildren();
+    aggiornaSegni();
+  }));
+  $('#gManda').addEventListener('click', () => {   // il link apre WhatsApp: qui si segna soltanto che l'elenco è partito
+    const nuove = vociMandate(true);
+    if (!nuove.length) return;
+    segnaRiferiti(nuove);
+    esitoElenco('Ho aperto WhatsApp con l’elenco di ' + quantiInviti(nuove.length) + ' per Ivan. Se non l’hai mandato:', true);
+  });
+  $('#gCopiaElenco').addEventListener('click', () => {
+    const nuove = vociMandate(true);
+    if (!nuove.length) return;
+    const perIvan = chiManda() !== 'Ivan';
+    copiaTesto(testoElenco(nuove)).then(() => {
+      segnaRiferiti(nuove);
+      esitoElenco('Elenco di ' + quantiInviti(nuove.length) + ' copiato: '
+        + (perIvan ? 'incollalo nella chat con Ivan.' : 'incollalo nella Lista degli invitati, con «Incolla un messaggio».'), true);
+    }, () => esitoElenco('Non riesco a copiare l’elenco' + (perIvan ? ': usa «Manda l’elenco a Ivan».' : '.'), false));
+  });
+  $('#gTutto').addEventListener('click', () => {
+    esitoElenco('Ho aperto WhatsApp con l’elenco completo per Ivan: ' + quantiInviti(vociMandate(false).length) + '.', false);
+  });
+  $('#gTuttoCopia').addEventListener('click', () => {
+    const tutte = vociMandate(false);
+    copiaTesto(testoElenco(tutte)).then(() => esitoElenco('Elenco completo copiato: ' + quantiInviti(tutte.length) + '.', false),
+      () => esitoElenco('Non riesco a copiare l’elenco.', false));
+  });
+}
 function creaLink() {
   const base = baseInvito();
   const conIndirizzo = /^https?:\/\/\S+$/i.test(base);
@@ -767,6 +968,7 @@ function creaLink() {
     li.append(creaElemento('p', 'g-saluto', r.completo));
     r.avvisi.forEach(a => li.append(creaElemento('p', 'g-nota', a)));
     const az = creaElemento('div', 'g-azioni');
+    let stato = null;
     if (conIndirizzo) {
       const link = base + '#' + codice;
       const modello = r.singolare ? $('#gTestoS').value : $('#gTestoP').value;
@@ -780,8 +982,17 @@ function creaLink() {
       wa.href = 'https://wa.me/?text=' + encodeURIComponent(messaggio); wa.target = '_blank'; wa.rel = 'noopener';
       const copia = creaElemento('button', 'btn', 'Copia il messaggio');
       copia.type = 'button';
+      const segno = creaElemento('p', 'g-stato');
+      segno.dataset.codice = codice;
+      segno.dataset.saluto = r.completo;
+      stato = segno;
+      wa.addEventListener('click', () => { segnaMandato(codice, r.completo); aggiornaSegni(); });
       copia.addEventListener('click', () => {
-        const fatto = () => { copia.textContent = 'Copiato'; setTimeout(() => { copia.textContent = 'Copia il messaggio'; }, 1800); };
+        const fatto = () => {
+          copia.textContent = 'Copiato'; setTimeout(() => { copia.textContent = 'Copia il messaggio'; }, 1800);
+          segno.dataset.copiato = '1';
+          statoRiga(segno);
+        };
         copiaTesto(messaggio).then(fatto, () => { copia.textContent = 'Copia non riuscita'; });
       });
       az.append(wa, copia);
@@ -795,8 +1006,10 @@ function creaLink() {
     });
     az.append(prova);
     li.append(az);
+    if (stato) { li.append(stato); statoRiga(stato); }
     lista.append(li);
   });
+  aggiornaRiferisci();
 }
 function preparaGeneratore(attivo) {
   const sezione = $('#crea');
@@ -818,6 +1031,8 @@ function preparaGeneratore(attivo) {
   $('#gTestoP').value = salvatoP && salvatoP !== VECCHIO_P ? salvatoP : TESTO_P;
   $('#gTestoS').value = salvatoS && salvatoS !== VECCHIO_S ? salvatoS : TESTO_S;
   $('#gCrea').addEventListener('click', creaLink);
+  preparaRiferisci();
+  if ($('#gNomi').value.trim()) creaLink(); else aggiornaRiferisci();   // con i nomi salvati, i link (e i segni) compaiono da soli
 }
 
 /* ---------- avvio: ogni parte e' indipendente, un errore in una non blocca le altre ---------- */
